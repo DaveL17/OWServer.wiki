@@ -13,132 +13,113 @@ fields with attributes of ‘Writable=”True”’ may be written, (e.g., XML: 
 `VALUE` — the new decimal value to write to the 1-Wire device
 
 - *Activity Latch A*  
-XML: `<ActivityLatch_A>`   
-State: `['owsActivityLatch_A']`    
-  DS2406
+
+| Category | Value  |
+|---|---|
+| XML | `<ActivityLatch_A>` |
+| State | `['owsActivityLatch_A']` |  
+| Sensors | DS2406 |
 
 - *Activity Latch B*  
 XML: `<ActivityLatch_B>`  
 State: `['owsActivityLatch_B']`  
-  DS2406
+Sensors: DS2406
 
 - *Activity Latch Reset*  
 XML: `<ActivityLatchReset>`  
 State: `['owsActivityLatchReset']`  
-  DS2406 [W]  
+Sensors: DS2406 [W]  
 
 - *Barometric Pressure (Hg)*  
 XML: `<BarometricPressureHg>`  
 State: `['owsBarometricPressureHg']`  
-  EDS0066  
-  EDS0068
+Sensors: EDS0066, EDS0068
 
 - *Barometric Pressure High Alarm State (Hg)*  
 XML: `<BarometricPressureHgHighAlarmState>`  
 State: `['owsBarometricPressureHgHighAlarmState']`  
-  EDS0066  
-  EDS0068
+Sensors: EDS0066, EDS0068
 
 - *Barometric Pressure High Alarm Value (Hg)*  
 Alarms are programmed as signed integers.
 XML: `<BarometricPressureHgHighAlarmValue>`  
 State: `['owsBarometricPressureHgHighAlarmValue']`  
-  EDS0066 [W]  
-  EDS0068 [W]  
+Sensors: EDS0066 [W], EDS0068 [W]  
 
 - *Barometric Pressure High Conditional Search State (Hg)*  
 XML: `<BarometricPressureHgHighConditionalSearchState>`  
 State: `['owsBarometricPressureHgHighConditionalSearchState']`  
-  EDS0066 [W]  
-  EDS0068 [W]  
+Sensors: EDS0066 [W], EDS0068 [W]  
 
 - *Barometric Pressure Low Alarm State (Hg)*  
 XML: `<BarometricPressureHgLowAlarmState>`  
 State: `['owsBarometricPressureHgLowAlarmState']`  
-  EDS0066  
-  EDS0068
+Sensors: EDS0066, EDS0068
 
 - *Barometric Pressure Low Alarm Value (Hg)*  
 Alarms are programmed as signed integers.  
 XML: `<BarometricPressureHgLowAlarmValue>`  
 State: `['owsBarometricPressureHgLowAlarmValue']`  
-  EDS0066 [W]  
-  EDS0068 [W]  
+Sensors: EDS0066 [W], EDS0068 [W]  
 
 - *Barometric Pressure Low Conditional Search State (Hg)*  
 XML: `<BarometricPressureHgLowConditionalSearchState>`  
 State: `['owsBarometricPressureHgLowConditionalSearchState']`  
-  EDS0066 [W]  
-  EDS0068 [W]  
+Sensors: EDS0066 [W], EDS0068 [W]  
 
 - *Barometric Pressure (Mb)*  
 XML: `<BarometricPressureMb>`  
 State: `['owsBarometricPressureMb']`  
-  EDS0066  
-  EDS0068
+Sensors: EDS0066, EDS0068
 
 - *Barometric Pressure High Alarm State (Mb)*  
 XML: `<BarometricPressureMbHighAlarmState>`  
 State: `['owsBarometricPressureMbHighAlarmState']`  
-  EDS0066  
-  EDS0068
+Sensors: EDS0066, EDS0068
 
 - *Barometric Pressure High Alarm Value (Mb)*  
 Alarms are programmed as signed integers.  
 XML: `<BarometricPressureMbHighAlarmValue>`  
 State: `['owsBarometricPressureMbHighAlarmValue']`  
-  EDS0066 [W]  
-  EDS0068 [W]  
+Sensors: EDS0066 [W], EDS0068 [W]  
 
 - *Barometric Pressure High Conditional Search State (Mb)*  
 XML: `<BarometricPressureMbHighConditionalSearchState>`  
 State: `['owsBarometricPressureMbHighConditionalSearchState']`  
-  EDS0066 [W]  
-  EDS0068 [W]  
+Sensors: EDS0066 [W], EDS0068 [W]  
 
 - *Barometric Pressure Low Alarm State (Mb)*  
 XML: `<BarometricPressureMbLowAlarmState>`  
 State: `['owsBarometricPressureMbLowAlarmState']`  
-  EDS0066  
-  EDS0068
+Sensors: EDS0066, EDS0068
 
 - *Barometric Pressure Low Alarm Value (Mb)*  
 Alarms are programmed as signed integers.  
 XML: `<BarometricPressureMbLowAlarmValue>`  
 State: `['owsBarometricPressureMbLowAlarmValue']`  
-  EDS0066 [W]  
-  EDS0068 [W]  
+Sensors: EDS0066 [W], EDS0068 [W]  
 
 - *Barometric Pressure Low Conditional Search State*  
 XML: `<BarometricPressureMbLowConditionalSearchState>`  
 State: `['owsBarometricPressureMbLowConditionalSearchState']`  
-  EDS0066 [W]  
-  EDS0068 [W]  
+Sensors: EDS0066 [W], EDS0068 [W]  
 
 - *Calibration Key*  
 XML: `<CalibrationKey>`  
 State: `['owsCalibrationKey']`  
-  EDS0071 [W]  
+Sensors: EDS0071 [W]  
 
 - *Calibration Value*  
 XML: `<CalibrationValue>`  
 State: `['owsCalibrationValue']`  
-  EDS0071
+Sensors: EDS0071
 
 - *Channel*  
 The channel location of the sensor (i.e., 1, 2, or 3). (Applies only when connected to 
 OW-SERVER-ENET2, OW-SERVER-WiFi-2G.)  
 XML: `<Channel>`  
 State: `['owsChannel']`  
-  DS18B20  
-  DS2406  
-  DS2423  
-  DS2450  
-  EDS0064  
-  EDS0065  
-  EDS0066  
-  EDS0067  
-  EDS0068  
+Sensors: DS18B20, DS2406, DS2423, DS2450, EDS0064, EDS0065, EDS0066, EDS0067, EDS0068  
   EDS0070  
   EDS0071  
   EDS0080  
