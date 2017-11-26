@@ -1,144 +1,135 @@
-Key:*  
-`<VariableName>`  
-`['OWServer state name']`  
-units (if applicable)
-  Sensors and /or devices supporting variable.
-  [W]  
-Writable variable.
+#### Key:
+- *Name (units if applicable)*  
+XML: `<VariableName>`  
+State: `['OWServer state name']`  
+  Sensors and /or devices supporting variable.  [W if writable]
 
 Read URL: `http://IP-ADDRESS/details.xml`  
 Write URL: `http://IP-ADDRESS/devices.htm?rom=ROM-ID-NUMBER&variable=VARIABLE-NAME&value=VALUE-TO-WRITE`
    
-ROM — the ROM ID of the device to modify, alpha characters must be upper case
-   
-VARIABLE — the name of the variable to modify. The name is the same as the XML field name, only XML 
-fields with attributes of ‘Writable=”True”’ may be written, (e.g., `<UserByte....)
-   
-VALUE — the new decimal value to write to the 1-Wire device
+`ROM` — the ROM ID of the device to modify, alpha characters must be upper case  
+`VARIABLE` — the name of the variable to modify. The name is the same as the XML field name, only XML 
+fields with attributes of ‘Writable=”True”’ may be written, (e.g., XML: `<UserByte....)`  
+`VALUE` — the new decimal value to write to the 1-Wire device
 
 - *Activity Latch A*  
-`<ActivityLatch_A>`   
-`['owsActivityLatch_A']`    
+XML: `<ActivityLatch_A>`   
+State: `['owsActivityLatch_A']`    
   DS2406
 
 - *Activity Latch B*  
-`<ActivityLatch_B>`  
-`['owsActivityLatch_B']`  
+XML: `<ActivityLatch_B>`  
+State: `['owsActivityLatch_B']`  
   DS2406
 
 - *Activity Latch Reset*  
-`<ActivityLatchReset>`  
-`['owsActivityLatchReset']`  
+XML: `<ActivityLatchReset>`  
+State: `['owsActivityLatchReset']`  
   DS2406 [W]  
 
-- *Barometric Pressure (Hg - Inches of mercury)*  
-`<BarometricPressureHg>`  
-`['owsBarometricPressureHg']`  
+- *Barometric Pressure (Hg)*  
+XML: `<BarometricPressureHg>`  
+State: `['owsBarometricPressureHg']`  
   EDS0066  
   EDS0068
 
 - *Barometric Pressure High Alarm State (Hg)*  
-`<BarometricPressureHgHighAlarmState>`  
-`['owsBarometricPressureHgHighAlarmState']`  
+XML: `<BarometricPressureHgHighAlarmState>`  
+State: `['owsBarometricPressureHgHighAlarmState']`  
   EDS0066  
   EDS0068
 
 - *Barometric Pressure High Alarm Value (Hg)*  
-Inches of Mercury
 Alarms are programmed as signed integers.
-`<BarometricPressureHgHighAlarmValue>`  
-`['owsBarometricPressureHgHighAlarmValue']`  
+XML: `<BarometricPressureHgHighAlarmValue>`  
+State: `['owsBarometricPressureHgHighAlarmValue']`  
   EDS0066 [W]  
   EDS0068 [W]  
 
 - *Barometric Pressure High Conditional Search State (Hg)*  
-`<BarometricPressureHgHighConditionalSearchState>`  
-`['owsBarometricPressureHgHighConditionalSearchState']`  
+XML: `<BarometricPressureHgHighConditionalSearchState>`  
+State: `['owsBarometricPressureHgHighConditionalSearchState']`  
   EDS0066 [W]  
   EDS0068 [W]  
 
 - *Barometric Pressure Low Alarm State (Hg)*  
-`<BarometricPressureHgLowAlarmState>`  
-`['owsBarometricPressureHgLowAlarmState']`  
+XML: `<BarometricPressureHgLowAlarmState>`  
+State: `['owsBarometricPressureHgLowAlarmState']`  
   EDS0066  
   EDS0068
 
-- *Barometric Pressure Low Alarm Value (Hg)
-Inches of Mercury
-Alarms are programmed as signed integers.*  
-`<BarometricPressureHgLowAlarmValue>`  
-`['owsBarometricPressureHgLowAlarmValue']`  
+- *Barometric Pressure Low Alarm Value (Hg)*  
+Alarms are programmed as signed integers.  
+XML: `<BarometricPressureHgLowAlarmValue>`  
+State: `['owsBarometricPressureHgLowAlarmValue']`  
   EDS0066 [W]  
   EDS0068 [W]  
 
 - *Barometric Pressure Low Conditional Search State (Hg)*  
-`<BarometricPressureHgLowConditionalSearchState>`  
-`['owsBarometricPressureHgLowConditionalSearchState']`  
+XML: `<BarometricPressureHgLowConditionalSearchState>`  
+State: `['owsBarometricPressureHgLowConditionalSearchState']`  
   EDS0066 [W]  
   EDS0068 [W]  
 
-- *Barometric Pressure (Mb)
-Millibars*  
-`<BarometricPressureMb>`  
-`['owsBarometricPressureMb']`  
+- *Barometric Pressure (Mb)*  
+XML: `<BarometricPressureMb>`  
+State: `['owsBarometricPressureMb']`  
   EDS0066  
   EDS0068
 
 - *Barometric Pressure High Alarm State (Mb)*  
-`<BarometricPressureMbHighAlarmState>`  
-`['owsBarometricPressureMbHighAlarmState']`  
+XML: `<BarometricPressureMbHighAlarmState>`  
+State: `['owsBarometricPressureMbHighAlarmState']`  
   EDS0066  
   EDS0068
 
-- *Barometric Pressure High Alarm Value (Mb)
-Millibars
-Alarms are programmed as signed integers.*  
-`<BarometricPressureMbHighAlarmValue>`  
-`['owsBarometricPressureMbHighAlarmValue']`  
+- *Barometric Pressure High Alarm Value (Mb)*  
+Alarms are programmed as signed integers.  
+XML: `<BarometricPressureMbHighAlarmValue>`  
+State: `['owsBarometricPressureMbHighAlarmValue']`  
   EDS0066 [W]  
   EDS0068 [W]  
 
 - *Barometric Pressure High Conditional Search State (Mb)*  
-`<BarometricPressureMbHighConditionalSearchState>`  
-`['owsBarometricPressureMbHighConditionalSearchState']`  
+XML: `<BarometricPressureMbHighConditionalSearchState>`  
+State: `['owsBarometricPressureMbHighConditionalSearchState']`  
   EDS0066 [W]  
   EDS0068 [W]  
 
 - *Barometric Pressure Low Alarm State (Mb)*  
-`<BarometricPressureMbLowAlarmState>`  
-`['owsBarometricPressureMbLowAlarmState']`  
+XML: `<BarometricPressureMbLowAlarmState>`  
+State: `['owsBarometricPressureMbLowAlarmState']`  
   EDS0066  
   EDS0068
 
-- *Barometric Pressure Low Alarm Value (Mb)
-Millibars
-Alarms are programmed as signed integers.*  
-`<BarometricPressureMbLowAlarmValue>`  
-`['owsBarometricPressureMbLowAlarmValue']`  
+- *Barometric Pressure Low Alarm Value (Mb)*  
+Alarms are programmed as signed integers.  
+XML: `<BarometricPressureMbLowAlarmValue>`  
+State: `['owsBarometricPressureMbLowAlarmValue']`  
   EDS0066 [W]  
   EDS0068 [W]  
 
 - *Barometric Pressure Low Conditional Search State*  
-`<BarometricPressureMbLowConditionalSearchState>`  
-`['owsBarometricPressureMbLowConditionalSearchState']`  
+XML: `<BarometricPressureMbLowConditionalSearchState>`  
+State: `['owsBarometricPressureMbLowConditionalSearchState']`  
   EDS0066 [W]  
   EDS0068 [W]  
 
 - *Calibration Key*  
-`<CalibrationKey>`  
-`['owsCalibrationKey']`  
+XML: `<CalibrationKey>`  
+State: `['owsCalibrationKey']`  
   EDS0071 [W]  
 
 - *Calibration Value*  
-`<CalibrationValue>`  
-`['owsCalibrationValue']`  
+XML: `<CalibrationValue>`  
+State: `['owsCalibrationValue']`  
   EDS0071
 
 - *Channel*  
-`<Channel>`  
-`['owsChannel']`  
-The channel location of the sensor (i.e., 1, 2, or 3).
-(Applies only when connected to OW-SERVER-ENET2, OW-SERVER-WiFi-2G.)
+The channel location of the sensor (i.e., 1, 2, or 3). (Applies only when connected to 
+OW-SERVER-ENET2, OW-SERVER-WiFi-2G.)
+XML: `<Channel>`  
+State: `['owsChannel']`  
   DS18B20  
   DS2406  
   DS2423  
@@ -156,69 +147,66 @@ The channel location of the sensor (i.e., 1, 2, or 3).
   EDS0085  
   EDS0090  
 
-- *Channel Conversion Value (A-D)
-Volts*  
-`<ChannelAConversionValue>`  
-`['owsChannelAConversionValue']`  
-`<ChannelBConversionValue>`  
-`['owsChannelBConversionValue']`  
-`<ChannelCConversionValue>`  
-`['owsChannelCConversionValue']`  
-`<ChannelDConversionValue>`  
-`['owsChannelDConversionValue']`  
+- *Channel Conversion Value (A-D) (Volts)*    
+XML: `<ChannelAConversionValue>`  
+State: `['owsChannelAConversionValue']`  
+XML: `<ChannelBConversionValue>`  
+State: `['owsChannelBConversionValue']`  
+XML: `<ChannelCConversionValue>`  
+State: `['owsChannelCConversionValue']`  
+XML: `<ChannelDConversionValue>`  
+State: `['owsChannelDConversionValue']`  
   DS2450
 
 - *Channel Conversion Range (A-D)*  
-`<ChannelAConversionRange>`  
-`['owsChannelAConversionRange']`  
-`<ChannelBConversionRange>`  
-`['owsChannelBConversionRange']`  
-`<ChannelCConversionRange>`  
-`['owsChannelCConversionRange']`  
-`<ChannelDConversionRange>`  
-`['owsChannelDConversionRange']`  
+XML: `<ChannelAConversionRange>`  
+State: `['owsChannelAConversionRange']`  
+XML: `<ChannelBConversionRange>`  
+State: `['owsChannelBConversionRange']`  
+XML: `<ChannelCConversionRange>`  
+State: `['owsChannelCConversionRange']`  
+XML: `<ChannelDConversionRange>`  
+State: `['owsChannelDConversionRange']`  
   DS2450 [W]  
 
-- *Channel Conversion Resolution (A-D)
-Bits*  
-`<ChannelAConversionResolution>`  
-`['owsChannelAConversionResolution']`  
-`<ChannelBConversionResolution>`  
-`['owsChannelBConversionResolution']`  
-`<ChannelCConversionResolution>`  
-`['owsChannelCConversionResolution']`  
-`<ChannelDConversionResolution>`  
-`['owsChannelDConversionResolution']`  
+- *Channel Conversion Resolution (A-D) (Bits)*    
+XML: `<ChannelAConversionResolution>`  
+State: `['owsChannelAConversionResolution']`  
+XML: `<ChannelBConversionResolution>`  
+State: `['owsChannelBConversionResolution']`  
+XML: `<ChannelCConversionResolution>`  
+State: `['owsChannelCConversionResolution']`  
+XML: `<ChannelDConversionResolution>`  
+State: `['owsChannelDConversionResolution']`  
   DS2450 [W]  
 
 - *Channel Output Control (A-D)*  
-`<ChannelAOutputControl>`  
-`['owsChannelAOutputControl']`  
-`<ChannelBOutputControl>`  
-`['owsChannelBOutputControl']`  
-`<ChannelCOutputControl>`  
-`['owsChannelCOutputControl']`  
-`<ChannelDOutputControl>`  
-`['owsChannelDOutputControl']`  
+XML: `<ChannelAOutputControl>`  
+State: `['owsChannelAOutputControl']`  
+XML: `<ChannelBOutputControl>`  
+State: `['owsChannelBOutputControl']`  
+XML: `<ChannelCOutputControl>`  
+State: `['owsChannelCOutputControl']`  
+XML: `<ChannelDOutputControl>`  
+State: `['owsChannelDOutputControl']`  
   DS2450 [W]  
 
 - *Channel Output Enable (A-D)*  
-`<ChannelAOutputEnable>`  
-`['owsChannelAOutputEnable']`  
-`<ChannelAOutputEnable>`  
-`['owsChannelBOutputEnable']`  
-`<ChannelAOutputEnable>`  
-`['owsChannelCOutputEnable']`  
-`<ChannelAOutputEnable>`  
-`['owsChannelDOutputEnable']`  
+XML: `<ChannelAOutputEnable>`  
+State: `['owsChannelAOutputEnable']`  
+XML: `<ChannelAOutputEnable>`  
+State: `['owsChannelBOutputEnable']`  
+XML: `<ChannelAOutputEnable>`  
+State: `['owsChannelCOutputEnable']`  
+XML: `<ChannelAOutputEnable>`  
+State: `['owsChannelDOutputEnable']`  
   DS2450 [W]  
 
-- *Clear Alarms
-Alarm bits can only be cleared by sending the clear alarms command,
-which clears all alarm bits. No provision is made to clear
-individually selected alarm bits.*  
-`<ClearAlarms>`  
-`['owsClearAlarms']`  
+- *Clear Alarms*  
+Alarm bits can only be cleared by sending the clear alarms command, which clears all alarm bits. 
+No provision is made to clear individually selected alarm bits.  
+XML: `<ClearAlarms>`  
+State: `['owsClearAlarms']`  
   EDS0064 [W]  
   EDS0065 [W]  
   EDS0066 [W]  
@@ -232,13 +220,13 @@ individually selected alarm bits.*
   EDS0090 [W]  
 
 - *Conversion Counter*  
-`<ConversionCounter>`  
-`['owsConversionCounter']`  
+XML: `<ConversionCounter>`  
+State: `['owsConversionCounter']`  
   EDS0071
 
 - *Counter*  
-`<Counter>`  
-`['owsCounter']`  
+XML: `<Counter>`  
+State: `['owsCounter']`  
   EDS0070  
   EDS0071  
   EDS0080  
@@ -247,31 +235,29 @@ individually selected alarm bits.*
   EDS0090
 
 - *Counter A*  
-`<CounterA>`  
-`['owsCounterA']`  
+XML: `<CounterA>`  
+State: `['owsCounterA']`  
   DS2423
 
 - *Counter B*  
-`<CounterB>`  
-`['owsCounterB']`  
+XML: `<CounterB>`  
+State: `['owsCounterB']`  
   DS2423
 
-- *Counter 1
-These counters are set to zero at power up, and increment approximately
-once per second.*  
-`<Counter1>`  
-`['owsCounter1']`  
+- *Counter 1*  
+These counters are set to zero at power up, and increment approximately once per second.  
+XML: `<Counter1>`  
+State: `['owsCounter1']`  
   EDS0064  
   EDS0065  
   EDS0066  
   EDS0067  
   EDS0068  
 
-- *Counter 2
-These counters are set to zero at power up, and increment approximately
-once per second.*  
-`<Counter2>`  
-`['owsCounter2']`  
+- *Counter 2*  
+These counters are set to zero at power up, and increment approximately once per second.  
+XML: `<Counter2>`  
+State: `['owsCounter2']`  
   EDS0064  
   EDS0065  
   EDS0066  
@@ -279,365 +265,363 @@ once per second.*
   EDS0068
 
 - *Data Errors*  
-`<DataErrors>`  
-`['owsDataErrors']`  
+XML: `<DataErrors>`  
+State: `['owsDataErrors']`  
   OWSERVER-ENET
 
 - *Data Errors Channels (1-3)*  
-`<DataErrorsChannel1>`  
-`['owsDataErrorsChannel1']`  
-`<DataErrorsChannel2>`  
-`['owsDataErrorsChannel2']`  
-`<DataErrorsChannel3>`  
-`['owsDataErrorsChannel3']`  
+XML: `<DataErrorsChannel1>`  
+State: `['owsDataErrorsChannel1']`  
+XML: `<DataErrorsChannel2>`  
+State: `['owsDataErrorsChannel2']`  
+XML: `<DataErrorsChannel3>`  
+State: `['owsDataErrorsChannel3']`  
   OWSERVER-ENET2  
   OWServer_v2G-WiFi
 
-- *Date / Time
-Date and Time are not available in all firmware versions.  Therefore,
-we can't use this as a valid value for all installations.*  
-`<DateTime>` 
-`['owsDateTime']`  
+- *Date / Time*  
+Date and Time are not available in all firmware versions. Therefore, we can't use this as a 
+valid value for all installations.  
+XML: `<DateTime>` 
+State: `['owsDateTime']`  
   OWSERVER-ENET  
   OWSERVER-ENET2  
   OWServer_v2G-WiFi
 
 - *Device Name*  
-`<DeviceName>`  
-`['owsDeviceName']`  
+XML: `<DeviceName>`  
+State: `['owsDeviceName']`  
   OWSERVER-ENET  
   OWSERVER-ENET2  
   OWServer_v2G-WiFi
 
 - *Devices Connected*  
-`<DevicesConnected>`  
-`['owsDevicesConnected']`  
+XML: `<DevicesConnected>`  
+State: `['owsDevicesConnected']`  
   OWSERVER-ENET  
   OWSERVER-ENET2
 
-- *Devices Connected Channel (1-3)
-The Total number of devices connected to the EDS Server.*  
-`<DevicesConnectedChannel1>`  
-`['owsDevicesConnectedChannel1']`  
-`<DevicesConnectedChannel2>`  
-`['owsDevicesConnectedChannel2']`  
-`<DevicesConnectedChannel3>`  
-`['owsDevicesConnectedChannel3']`  
+- *Devices Connected Channel (1-3)*  
+The Total number of devices connected to the EDS Server.  
+XML: `<DevicesConnectedChannel1>`  
+State: `['owsDevicesConnectedChannel1']`  
+XML: `<DevicesConnectedChannel2>`  
+State: `['owsDevicesConnectedChannel2']`  
+XML: `<DevicesConnectedChannel3>`  
+State: `['owsDevicesConnectedChannel3']`  
   OWSERVER-ENET2  
   OWServer_v2G-WiFi
 
-- *Dew Point
-Degrees centigrade*  
-`<DewPoint>` -`['owsDewPoint']`  
+- *Dew Point*  
+Degrees centigrade  
+XML: `<DewPoint>` -State: `['owsDewPoint']`  
   EDS0065  
   EDS0068
 
 - *DewPoint High Alarm State*  
-`<DewPointHighAlarmState>`  
-`['owsDewPointHighAlarmState']`  
+XML: `<DewPointHighAlarmState>`  
+State: `['owsDewPointHighAlarmState']`  
   EDS0065  
   EDS0068
 
-- *Dew Point High Alarm Value
-Degrees centigrade
-Alarms are programmed as signed integers.*  
-`<DewPointHighAlarmValue>`  
-`['owsDewPointHighAlarmValue']`  
+- *Dew Point High Alarm Value (Degrees centigrade)*  
+Alarms are programmed as signed integers.  
+XML: `<DewPointHighAlarmValue>`  
+State: `['owsDewPointHighAlarmValue']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Dew Point High Conditional Search State*  
-`<DewPointHighConditionalSearchState>`  
-`['owsDewPointHighConditionalSearchState']`  
+XML: `<DewPointHighConditionalSearchState>`  
+State: `['owsDewPointHighConditionalSearchState']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Dew Point Low Alarm State*  
-`<DewPointLowAlarmState>`  
-`['owsDewPointLowAlarmState']`  
+XML: `<DewPointLowAlarmState>`  
+State: `['owsDewPointLowAlarmState']`  
   EDS0065  
   EDS0068
 
-- *Dew Point Low Alarm Value
-Degrees centigrade
-Alarms are programmed as signed integers.*  
-`<DewPointLowAlarmValue>`  
-`['owsDewPointLowAlarmValue']`  
+- *Dew Point Low Alarm Value (Degrees centigrade)*  
+Alarms are programmed as signed integers.  
+XML: `<DewPointLowAlarmValue>`  
+State: `['owsDewPointLowAlarmValue']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Dew Point Low Conditional Search State*  
-`<DewPointLowConditionalSearchState>`  
-`['owsDewPointLowConditionalSearchState']`  
+XML: `<DewPointLowConditionalSearchState>`  
+State: `['owsDewPointLowConditionalSearchState']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Discrete IO Activity Latch*  
-`<DiscreteIO1ActivityLatch>`  
-`['owsDiscreteIO1ActivityLatch']`  
-`<DiscreteIO2ActivityLatch>`  
-`['owsDiscreteIO2ActivityLatch']`  
-`<DiscreteIO3ActivityLatch>`  
-`['owsDiscreteIO3ActivityLatch']`  
-`<DiscreteIO4ActivityLatch>`  
-`['owsDiscreteIO4ActivityLatch']`  
-`<DiscreteIO5ActivityLatch>`  
-`['owsDiscreteIO5ActivityLatch']`  
-`<DiscreteIO6ActivityLatch>`  
-`['owsDiscreteIO6ActivityLatch']`  
-`<DiscreteIO7ActivityLatch>`  
-`['owsDiscreteIO7ActivityLatch']`  
-`<DiscreteIO8ActivityLatch>`  
-`['owsDiscreteIO8ActivityLatch']`  
+XML: `<DiscreteIO1ActivityLatch>`  
+State: `['owsDiscreteIO1ActivityLatch']`  
+XML: `<DiscreteIO2ActivityLatch>`  
+State: `['owsDiscreteIO2ActivityLatch']`  
+XML: `<DiscreteIO3ActivityLatch>`  
+State: `['owsDiscreteIO3ActivityLatch']`  
+XML: `<DiscreteIO4ActivityLatch>`  
+State: `['owsDiscreteIO4ActivityLatch']`  
+XML: `<DiscreteIO5ActivityLatch>`  
+State: `['owsDiscreteIO5ActivityLatch']`  
+XML: `<DiscreteIO6ActivityLatch>`  
+State: `['owsDiscreteIO6ActivityLatch']`  
+XML: `<DiscreteIO7ActivityLatch>`  
+State: `['owsDiscreteIO7ActivityLatch']`  
+XML: `<DiscreteIO8ActivityLatch>`  
+State: `['owsDiscreteIO8ActivityLatch']`  
   EDS0090
 
 - *Discrete IO Activity Latch Reset*  
-`<DiscreteIO1ActivityLatchReset>`  
-`['owsDiscreteIO1ActivityLatchReset']`  
-`<DiscreteIO2ActivityLatchReset>`  
-`['owsDiscreteIO2ActivityLatchReset']`  
-`<DiscreteIO3ActivityLatchReset>`  
-`['owsDiscreteIO3ActivityLatchReset']`  
-`<DiscreteIO4ActivityLatchReset>`  
-`['owsDiscreteIO4ActivityLatchReset']`  
-`<DiscreteIO5ActivityLatchReset>`  
-`['owsDiscreteIO5ActivityLatchReset']`  
-`<DiscreteIO6ActivityLatchReset>`  
-`['owsDiscreteIO6ActivityLatchReset']`  
-`<DiscreteIO7ActivityLatchReset>`  
-`['owsDiscreteIO7ActivityLatchReset']`  
-`<DiscreteIO8ActivityLatchReset>`  
-`['owsDiscreteIO8ActivityLatchReset']`  
+XML: `<DiscreteIO1ActivityLatchReset>`  
+State: `['owsDiscreteIO1ActivityLatchReset']`  
+XML: `<DiscreteIO2ActivityLatchReset>`  
+State: `['owsDiscreteIO2ActivityLatchReset']`  
+XML: `<DiscreteIO3ActivityLatchReset>`  
+State: `['owsDiscreteIO3ActivityLatchReset']`  
+XML: `<DiscreteIO4ActivityLatchReset>`  
+State: `['owsDiscreteIO4ActivityLatchReset']`  
+XML: `<DiscreteIO5ActivityLatchReset>`  
+State: `['owsDiscreteIO5ActivityLatchReset']`  
+XML: `<DiscreteIO6ActivityLatchReset>`  
+State: `['owsDiscreteIO6ActivityLatchReset']`  
+XML: `<DiscreteIO7ActivityLatchReset>`  
+State: `['owsDiscreteIO7ActivityLatchReset']`  
+XML: `<DiscreteIO8ActivityLatchReset>`  
+State: `['owsDiscreteIO8ActivityLatchReset']`  
   EDS0090 [W]  
 
 - *Discrete IO High Alarm State*  
-`<DiscreteIO1HighAlarmState>`  
-`['owsDiscreteIO1HighAlarmState']`  
-`<DiscreteIO2HighAlarmState>`  
-`['owsDiscreteIO2HighAlarmState']`  
-`<DiscreteIO3HighAlarmState>`  
-`['owsDiscreteIO3HighAlarmState']`  
-`<DiscreteIO4HighAlarmState>`  
-`['owsDiscreteIO4HighAlarmState']`  
-`<DiscreteIO5HighAlarmState>`  
-`['owsDiscreteIO5HighAlarmState']`  
-`<DiscreteIO6HighAlarmState>`  
-`['owsDiscreteIO6HighAlarmState']`  
-`<DiscreteIO7HighAlarmState>`  
-`['owsDiscreteIO7HighAlarmState']`  
-`<DiscreteIO8HighAlarmState>`  
-`['owsDiscreteIO8HighAlarmState']`  
+XML: `<DiscreteIO1HighAlarmState>`  
+State: `['owsDiscreteIO1HighAlarmState']`  
+XML: `<DiscreteIO2HighAlarmState>`  
+State: `['owsDiscreteIO2HighAlarmState']`  
+XML: `<DiscreteIO3HighAlarmState>`  
+State: `['owsDiscreteIO3HighAlarmState']`  
+XML: `<DiscreteIO4HighAlarmState>`  
+State: `['owsDiscreteIO4HighAlarmState']`  
+XML: `<DiscreteIO5HighAlarmState>`  
+State: `['owsDiscreteIO5HighAlarmState']`  
+XML: `<DiscreteIO6HighAlarmState>`  
+State: `['owsDiscreteIO6HighAlarmState']`  
+XML: `<DiscreteIO7HighAlarmState>`  
+State: `['owsDiscreteIO7HighAlarmState']`  
+XML: `<DiscreteIO8HighAlarmState>`  
+State: `['owsDiscreteIO8HighAlarmState']`  
   EDS0090
 
-- *Discrete IO High Alarm Value
-Alarms are programmed as signed integers.*  
-`<DiscreteIO1HighAlarmValue>`  
-`['owsDiscreteIO1HighAlarmValue']`  
-`<DiscreteIO2HighAlarmValue>`  
-`['owsDiscreteIO2HighAlarmValue']`  
-`<DiscreteIO3HighAlarmValue>`  
-`['owsDiscreteIO3HighAlarmValue']`  
-`<DiscreteIO4HighAlarmValue>`  
-`['owsDiscreteIO4HighAlarmValue']`  
-`<DiscreteIO5HighAlarmValue>`  
-`['owsDiscreteIO5HighAlarmValue']`  
-`<DiscreteIO6HighAlarmValue>`  
-`['owsDiscreteIO6HighAlarmValue']`  
-`<DiscreteIO7HighAlarmValue>`  
-`['owsDiscreteIO7HighAlarmValue']`  
-`<DiscreteIO8HighAlarmValue>`  
-`['owsDiscreteIO8HighAlarmValue']`  
+- *Discrete IO High Alarm Value*  
+Alarms are programmed as signed integers.    
+XML: `<DiscreteIO1HighAlarmValue>`  
+State: `['owsDiscreteIO1HighAlarmValue']`  
+XML: `<DiscreteIO2HighAlarmValue>`  
+State: `['owsDiscreteIO2HighAlarmValue']`  
+XML: `<DiscreteIO3HighAlarmValue>`  
+State: `['owsDiscreteIO3HighAlarmValue']`  
+XML: `<DiscreteIO4HighAlarmValue>`  
+State: `['owsDiscreteIO4HighAlarmValue']`  
+XML: `<DiscreteIO5HighAlarmValue>`  
+State: `['owsDiscreteIO5HighAlarmValue']`  
+XML: `<DiscreteIO6HighAlarmValue>`  
+State: `['owsDiscreteIO6HighAlarmValue']`  
+XML: `<DiscreteIO7HighAlarmValue>`  
+State: `['owsDiscreteIO7HighAlarmValue']`  
+XML: `<DiscreteIO8HighAlarmValue>`  
+State: `['owsDiscreteIO8HighAlarmValue']`  
   EDS0090 [W]  
 
 - *Discrete IO High Conditional Search State*  
-`<DiscreteIO1HighConditionalSearchState>`  
-`['owsDiscreteIO1HighConditionalSearchState']`  
-`<DiscreteIO2HighConditionalSearchState>`  
-`['owsDiscreteIO2HighConditionalSearchState']`  
-`<DiscreteIO3HighConditionalSearchState>`  
-`['owsDiscreteIO3HighConditionalSearchState']`  
-`<DiscreteIO4HighConditionalSearchState>`  
-`['owsDiscreteIO4HighConditionalSearchState']`  
-`<DiscreteIO5HighConditionalSearchState>`  
-`['owsDiscreteIO5HighConditionalSearchState']`  
-`<DiscreteIO6HighConditionalSearchState>`  
-`['owsDiscreteIO6HighConditionalSearchState']`  
-`<DiscreteIO7HighConditionalSearchState>`  
-`['owsDiscreteIO7HighConditionalSearchState']`  
-`<DiscreteIO8HighConditionalSearchState>`  
-`['owsDiscreteIO8HighConditionalSearchState']`  
+XML: `<DiscreteIO1HighConditionalSearchState>`  
+State: `['owsDiscreteIO1HighConditionalSearchState']`  
+XML: `<DiscreteIO2HighConditionalSearchState>`  
+State: `['owsDiscreteIO2HighConditionalSearchState']`  
+XML: `<DiscreteIO3HighConditionalSearchState>`  
+State: `['owsDiscreteIO3HighConditionalSearchState']`  
+XML: `<DiscreteIO4HighConditionalSearchState>`  
+State: `['owsDiscreteIO4HighConditionalSearchState']`  
+XML: `<DiscreteIO5HighConditionalSearchState>`  
+State: `['owsDiscreteIO5HighConditionalSearchState']`  
+XML: `<DiscreteIO6HighConditionalSearchState>`  
+State: `['owsDiscreteIO6HighConditionalSearchState']`  
+XML: `<DiscreteIO7HighConditionalSearchState>`  
+State: `['owsDiscreteIO7HighConditionalSearchState']`  
+XML: `<DiscreteIO8HighConditionalSearchState>`  
+State: `['owsDiscreteIO8HighConditionalSearchState']`  
   EDS0090 [W]  
 
 - *Discrete IO Input State*  
-`<DiscreteIO1InputState>`  
-`['owsDiscreteIO1InputState']`  
-`<DiscreteIO2InputState>`  
-`['owsDiscreteIO2InputState']`  
-`<DiscreteIO3InputState>`  
-`['owsDiscreteIO3InputState']`  
-`<DiscreteIO4InputState>`  
-`['owsDiscreteIO4InputState']`  
-`<DiscreteIO5InputState>`  
-`['owsDiscreteIO5InputState']`  
-`<DiscreteIO6InputState>`  
-`['owsDiscreteIO6InputState']`  
-`<DiscreteIO7InputState>`  
-`['owsDiscreteIO7InputState']`  
-`<DiscreteIO8InputState>`  
-`['owsDiscreteIO8InputState']`  
+XML: `<DiscreteIO1InputState>`  
+State: `['owsDiscreteIO1InputState']`  
+XML: `<DiscreteIO2InputState>`  
+State: `['owsDiscreteIO2InputState']`  
+XML: `<DiscreteIO3InputState>`  
+State: `['owsDiscreteIO3InputState']`  
+XML: `<DiscreteIO4InputState>`  
+State: `['owsDiscreteIO4InputState']`  
+XML: `<DiscreteIO5InputState>`  
+State: `['owsDiscreteIO5InputState']`  
+XML: `<DiscreteIO6InputState>`  
+State: `['owsDiscreteIO6InputState']`  
+XML: `<DiscreteIO7InputState>`  
+State: `['owsDiscreteIO7InputState']`  
+XML: `<DiscreteIO8InputState>`  
+State: `['owsDiscreteIO8InputState']`  
   EDS0090
 
 - *Discrete IO Low Alarm State*  
-`<DiscreteIO1LowAlarmState>`  
-`['owsDiscreteIO1LowAlarmState']`  
-`<DiscreteIO2LowAlarmState>`  
-`['owsDiscreteIO2LowAlarmState']`  
-`<DiscreteIO3LowAlarmState>`  
-`['owsDiscreteIO3LowAlarmState']`  
-`<DiscreteIO4LowAlarmState>`  
-`['owsDiscreteIO4LowAlarmState']`  
-`<DiscreteIO5LowAlarmState>`  
-`['owsDiscreteIO5LowAlarmState']`  
-`<DiscreteIO6LowAlarmState>`  
-`['owsDiscreteIO6LowAlarmState']`  
-`<DiscreteIO7LowAlarmState>`  
-`['owsDiscreteIO7LowAlarmState']`  
-`<DiscreteIO8LowAlarmState>`  
-`['owsDiscreteIO8LowAlarmState']`  
+XML: `<DiscreteIO1LowAlarmState>`  
+State: `['owsDiscreteIO1LowAlarmState']`  
+XML: `<DiscreteIO2LowAlarmState>`  
+State: `['owsDiscreteIO2LowAlarmState']`  
+XML: `<DiscreteIO3LowAlarmState>`  
+State: `['owsDiscreteIO3LowAlarmState']`  
+XML: `<DiscreteIO4LowAlarmState>`  
+State: `['owsDiscreteIO4LowAlarmState']`  
+XML: `<DiscreteIO5LowAlarmState>`  
+State: `['owsDiscreteIO5LowAlarmState']`  
+XML: `<DiscreteIO6LowAlarmState>`  
+State: `['owsDiscreteIO6LowAlarmState']`  
+XML: `<DiscreteIO7LowAlarmState>`  
+State: `['owsDiscreteIO7LowAlarmState']`  
+XML: `<DiscreteIO8LowAlarmState>`  
+State: `['owsDiscreteIO8LowAlarmState']`  
   EDS0090
 
-- *Discrete IO Low Alarm Value
-Alarms are programmed as signed integers.*  
-`<DiscreteIO1LowAlarmValue>`  
-`['owsDiscreteIO1LowAlarmValue']`  
-`<DiscreteIO2LowAlarmValue>`  
-`['owsDiscreteIO2LowAlarmValue']`  
-`<DiscreteIO3LowAlarmValue>`  
-`['owsDiscreteIO3LowAlarmValue']`  
-`<DiscreteIO4LowAlarmValue>`  
-`['owsDiscreteIO4LowAlarmValue']`  
-`<DiscreteIO5LowAlarmValue>`  
-`['owsDiscreteIO5LowAlarmValue']`  
-`<DiscreteIO6LowAlarmValue>`  
-`['owsDiscreteIO6LowAlarmValue']`  
-`<DiscreteIO7LowAlarmValue>`  
-`['owsDiscreteIO7LowAlarmValue']`  
-`<DiscreteIO8LowAlarmValue>`  
-`['owsDiscreteIO8LowAlarmValue']`  
+- *Discrete IO Low Alarm Value*  
+Alarms are programmed as signed integers.  
+XML: `<DiscreteIO1LowAlarmValue>`  
+State: `['owsDiscreteIO1LowAlarmValue']`  
+XML: `<DiscreteIO2LowAlarmValue>`  
+State: `['owsDiscreteIO2LowAlarmValue']`  
+XML: `<DiscreteIO3LowAlarmValue>`  
+State: `['owsDiscreteIO3LowAlarmValue']`  
+XML: `<DiscreteIO4LowAlarmValue>`  
+State: `['owsDiscreteIO4LowAlarmValue']`  
+XML: `<DiscreteIO5LowAlarmValue>`  
+State: `['owsDiscreteIO5LowAlarmValue']`  
+XML: `<DiscreteIO6LowAlarmValue>`  
+State: `['owsDiscreteIO6LowAlarmValue']`  
+XML: `<DiscreteIO7LowAlarmValue>`  
+State: `['owsDiscreteIO7LowAlarmValue']`  
+XML: `<DiscreteIO8LowAlarmValue>`  
+State: `['owsDiscreteIO8LowAlarmValue']`  
   EDS0090 [W]  
 
 - *Discrete IO Low Conditional Search State*  
-`<DiscreteIO1LowConditionalSearchState>`  
-`['owsDiscreteIO1LowConditionalSearchState']`  
-`<DiscreteIO2LowConditionalSearchState>`  
-`['owsDiscreteIO2LowConditionalSearchState']`  
-`<DiscreteIO3LowConditionalSearchState>`  
-`['owsDiscreteIO3LowConditionalSearchState']`  
-`<DiscreteIO4LowConditionalSearchState>`  
-`['owsDiscreteIO4LowConditionalSearchState']`  
-`<DiscreteIO5LowConditionalSearchState>`  
-`['owsDiscreteIO5LowConditionalSearchState']`  
-`<DiscreteIO6LowConditionalSearchState>`  
-`['owsDiscreteIO6LowConditionalSearchState']`  
-`<DiscreteIO7LowConditionalSearchState>`  
-`['owsDiscreteIO7LowConditionalSearchState']`  
-`<DiscreteIO8LowConditionalSearchState>`  
-`['owsDiscreteIO8LowConditionalSearchState']`  
+XML: `<DiscreteIO1LowConditionalSearchState>`  
+State: `['owsDiscreteIO1LowConditionalSearchState']`  
+XML: `<DiscreteIO2LowConditionalSearchState>`  
+State: `['owsDiscreteIO2LowConditionalSearchState']`  
+XML: `<DiscreteIO3LowConditionalSearchState>`  
+State: `['owsDiscreteIO3LowConditionalSearchState']`  
+XML: `<DiscreteIO4LowConditionalSearchState>`  
+State: `['owsDiscreteIO4LowConditionalSearchState']`  
+XML: `<DiscreteIO5LowConditionalSearchState>`  
+State: `['owsDiscreteIO5LowConditionalSearchState']`  
+XML: `<DiscreteIO6LowConditionalSearchState>`  
+State: `['owsDiscreteIO6LowConditionalSearchState']`  
+XML: `<DiscreteIO7LowConditionalSearchState>`  
+State: `['owsDiscreteIO7LowConditionalSearchState']`  
+XML: `<DiscreteIO8LowConditionalSearchState>`  
+State: `['owsDiscreteIO8LowConditionalSearchState']`  
   EDS0090 [W]  
 
 - *Discrete IO Output State*  
-`<DiscreteIO1OutputState>`  
-`['owsDiscreteIO1OutputState']`  
-`<DiscreteIO2OutputState>`  
-`['owsDiscreteIO2OutputState']`  
-`<DiscreteIO3OutputState>`  
-`['owsDiscreteIO3OutputState']`  
-`<DiscreteIO4OutputState>`  
-`['owsDiscreteIO4OutputState']`  
-`<DiscreteIO5OutputState>`  
-`['owsDiscreteIO5OutputState']`  
-`<DiscreteIO6OutputState>`  
-`['owsDiscreteIO6OutputState']`  
-`<DiscreteIO7OutputState>`  
-`['owsDiscreteIO7OutputState']`  
-`<DiscreteIO8OutputState>`  
-`['owsDiscreteIO8OutputState']`  
+XML: `<DiscreteIO1OutputState>`  
+State: `['owsDiscreteIO1OutputState']`  
+XML: `<DiscreteIO2OutputState>`  
+State: `['owsDiscreteIO2OutputState']`  
+XML: `<DiscreteIO3OutputState>`  
+State: `['owsDiscreteIO3OutputState']`  
+XML: `<DiscreteIO4OutputState>`  
+State: `['owsDiscreteIO4OutputState']`  
+XML: `<DiscreteIO5OutputState>`  
+State: `['owsDiscreteIO5OutputState']`  
+XML: `<DiscreteIO6OutputState>`  
+State: `['owsDiscreteIO6OutputState']`  
+XML: `<DiscreteIO7OutputState>`  
+State: `['owsDiscreteIO7OutputState']`  
+XML: `<DiscreteIO8OutputState>`  
+State: `['owsDiscreteIO8OutputState']`  
   EDS0090 [W]  
 
 - *Discrete IO Output Value*  
-`<DiscreteIO1OutputValue>`  
-`['owsDiscreteIO1OutputValue']`  
-`<DiscreteIO2OutputValue>`  
-`['owsDiscreteIO2OutputValue']`  
-`<DiscreteIO3OutputValue>`  
-`['owsDiscreteIO3OutputValue']`  
-`<DiscreteIO4OutputValue>`  
-`['owsDiscreteIO4OutputValue']`  
-`<DiscreteIO5OutputValue>`  
-`['owsDiscreteIO5OutputValue']`  
-`<DiscreteIO6OutputValue>`  
-`['owsDiscreteIO6OutputValue']`  
-`<DiscreteIO7OutputValue>`  
-`['owsDiscreteIO7OutputValue']`  
-`<DiscreteIO8OutputValue>`  
-`['owsDiscreteIO8OutputValue']`  
+XML: `<DiscreteIO1OutputValue>`  
+State: `['owsDiscreteIO1OutputValue']`  
+XML: `<DiscreteIO2OutputValue>`  
+State: `['owsDiscreteIO2OutputValue']`  
+XML: `<DiscreteIO3OutputValue>`  
+State: `['owsDiscreteIO3OutputValue']`  
+XML: `<DiscreteIO4OutputValue>`  
+State: `['owsDiscreteIO4OutputValue']`  
+XML: `<DiscreteIO5OutputValue>`  
+State: `['owsDiscreteIO5OutputValue']`  
+XML: `<DiscreteIO6OutputValue>`  
+State: `['owsDiscreteIO6OutputValue']`  
+XML: `<DiscreteIO7OutputValue>`  
+State: `['owsDiscreteIO7OutputValue']`  
+XML: `<DiscreteIO8OutputValue>`  
+State: `['owsDiscreteIO8OutputValue']`  
   EDS0090
 
 - *Discrete IO PulldownState*  
-`<DiscreteIO1PulldownState>`  
-`['owsDiscreteIO1PulldownState']`  
-`<DiscreteIO2PulldownState>`  
-`['owsDiscreteIO2PulldownState']`  
-`<DiscreteIO3PulldownState>`  
-`['owsDiscreteIO3PulldownState']`  
-`<DiscreteIO4PulldownState>`  
-`['owsDiscreteIO4PulldownState']`  
-`<DiscreteIO5PulldownState>`  
-`['owsDiscreteIO5PulldownState']`  
-`<DiscreteIO6PulldownState>`  
-`['owsDiscreteIO6PulldownState']`  
-`<DiscreteIO7PulldownState>`  
-`['owsDiscreteIO7PulldownState']`  
-`<DiscreteIO8PulldownState>`  
-`['owsDiscreteIO8PulldownState']`  
+XML: `<DiscreteIO1PulldownState>`  
+State: `['owsDiscreteIO1PulldownState']`  
+XML: `<DiscreteIO2PulldownState>`  
+State: `['owsDiscreteIO2PulldownState']`  
+XML: `<DiscreteIO3PulldownState>`  
+State: `['owsDiscreteIO3PulldownState']`  
+XML: `<DiscreteIO4PulldownState>`  
+State: `['owsDiscreteIO4PulldownState']`  
+XML: `<DiscreteIO5PulldownState>`  
+State: `['owsDiscreteIO5PulldownState']`  
+XML: `<DiscreteIO6PulldownState>`  
+State: `['owsDiscreteIO6PulldownState']`  
+XML: `<DiscreteIO7PulldownState>`  
+State: `['owsDiscreteIO7PulldownState']`  
+XML: `<DiscreteIO8PulldownState>`  
+State: `['owsDiscreteIO8PulldownState']`  
   EDS0090 [W]  
 
 - *Discrete IO Pulldown Value*  
-`<DiscreteIO1PulldownValue>`  
-`['owsDiscreteIO1PulldownValue']`  
-`<DiscreteIO2PulldownValue>`  
-`['owsDiscreteIO2PulldownValue']`  
-`<DiscreteIO3PulldownValue>`  
-`['owsDiscreteIO3PulldownValue']`  
-`<DiscreteIO4PulldownValue>`  
-`['owsDiscreteIO4PulldownValue']`  
-`<DiscreteIO5PulldownValue>`  
-`['owsDiscreteIO5PulldownValue']`  
-`<DiscreteIO6PulldownValue>`  
-`['owsDiscreteIO6PulldownValue']`  
-`<DiscreteIO7PulldownValue>`  
-`['owsDiscreteIO7PulldownValue']`  
-`<DiscreteIO8PulldownValue>`  
-`['owsDiscreteIO8PulldownValue']`  
+XML: `<DiscreteIO1PulldownValue>`  
+State: `['owsDiscreteIO1PulldownValue']`  
+XML: `<DiscreteIO2PulldownValue>`  
+State: `['owsDiscreteIO2PulldownValue']`  
+XML: `<DiscreteIO3PulldownValue>`  
+State: `['owsDiscreteIO3PulldownValue']`  
+XML: `<DiscreteIO4PulldownValue>`  
+State: `['owsDiscreteIO4PulldownValue']`  
+XML: `<DiscreteIO5PulldownValue>`  
+State: `['owsDiscreteIO5PulldownValue']`  
+XML: `<DiscreteIO6PulldownValue>`  
+State: `['owsDiscreteIO6PulldownValue']`  
+XML: `<DiscreteIO7PulldownValue>`  
+State: `['owsDiscreteIO7PulldownValue']`  
+XML: `<DiscreteIO8PulldownValue>`  
+State: `['owsDiscreteIO8PulldownValue']`  
   EDS0090
 
 - *Discrete IO Pulse Counter*  
-`<DiscreteIO1PulseCounter>`  
-`['owsDiscreteIO1PulseCounter']`  
-`<DiscreteIO2PulseCounter>`  
-`['owsDiscreteIO2PulseCounter']`  
+XML: `<DiscreteIO1PulseCounter>`  
+State: `['owsDiscreteIO1PulseCounter']`  
+XML: `<DiscreteIO2PulseCounter>`  
+State: `['owsDiscreteIO2PulseCounter']`  
   EDS0090
 
 - *Discrete IO Pulse Counter Reset*  
-`<DiscreteIO1PulseCounterReset>`  
-`['owsDiscreteIO1PulseCounterReset']`  
-`<DiscreteIO2PulseCounterReset>`  
-`['owsDiscreteIO2PulseCounterReset']`  
+XML: `<DiscreteIO1PulseCounterReset>`  
+State: `['owsDiscreteIO1PulseCounterReset']`  
+XML: `<DiscreteIO2PulseCounterReset>`  
+State: `['owsDiscreteIO2PulseCounterReset']`  
   EDS0090
 
 - *Family*  
-`<Family>`  
-`['owsFamily']`  
+XML: `<Family>`  
+State: `['owsFamily']`  
 	10 (DS18S20)  
 	12 (DS2406)  
 	20 (DS2450)  
@@ -648,26 +632,26 @@ Alarms are programmed as signed integers.*
 	7E (EDS0064, EDS0065, EDS0066, EDS0067, EDS0068, EDS0070, EDS0071,
     EDS0080, EDS0082, EDS0083, EDS0085, EDS0090)
 
-- *Flip Flop A
-Setting a channel flip-flop to 0 will make the associated PIO-transistor
-conducting or on; setting the flip-flop to 1 will switch the transistor
-off, which is identical to the power-on default.*  
-`<FlipFlop_A>`  
-`['owsFlipFlop_A']`  
+- *Flip Flop A*  
+Setting a channel flip-flop to 0 will make the associated PIO-transistor conducting or on; 
+setting the flip-flop to 1 will switch the transistor off, which is identical to the power-on 
+default.  
+XML: `<FlipFlop_A>`  
+State: `['owsFlipFlop_A']`  
   DS2406 [W]  
 
-- *Flip Flop B
+- *Flip Flop B*  
 Setting a channel flip-flop to 0 will make the associated PIO-transistor
 conducting or on; setting the flip-flop to 1 will switch the transistor
-off, which is identical to the power-on default.*  
-`<FlipFlop_B>`  
-`['owsFlipFlop_B']`  
+off, which is identical to the power-on default.  
+XML: `<FlipFlop_B>`  
+State: `['owsFlipFlop_B']`  
   DS2406 [W]  
 
 - *Health*  
-`<Health>`  
-`['owsHealth']`  
 Signal health of the sensor (0 - 7), higher numbers better.
+XML: `<Health>`  
+State: `['owsHealth']`  
   DS18B20  
   DS18S20  
   DS2406  
@@ -688,189 +672,186 @@ Signal health of the sensor (0 - 7), higher numbers better.
   EDS0085  
   EDS0090
 
-- *Heat Index
-Degrees centigrade*  
-`<HeatIndex>`  
-`['owsHeatIndex']`  
+- *Heat Index (Degrees centigrade)*    
+XML: `<HeatIndex>`  
+State: `['owsHeatIndex']`  
   EDS0065  
   EDS0068
 
 - *Heat Index High Alarm State*  
-`<HeatIndexHighAlarmState>`  
-`['owsHeatIndexHighAlarmState']`  
+XML: `<HeatIndexHighAlarmState>`  
+State: `['owsHeatIndexHighAlarmState']`  
   EDS0065  
   EDS0068
 
-- *Heat Index High Alarm Value
-Degrees centigrade
-Alarms are programmed as signed integers.*  
-`<HeatIndexHighAlarmValue>`  
-`['owsHeatIndexHighAlarmValue']`  
+- *Heat Index High Alarm Value (Degrees centigrade)*  
+Alarms are programmed as signed integers.  
+XML: `<HeatIndexHighAlarmValue>`  
+State: `['owsHeatIndexHighAlarmValue']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Heat Index High Conditional Search State*  
-`<HeatIndexHighConditionalSearchState>`  
-`['owsHeatIndexHighConditionalSearchState']`  
+XML: `<HeatIndexHighConditionalSearchState>`  
+State: `['owsHeatIndexHighConditionalSearchState']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Heat Index Low Alarm State*  
-`<HeatIndexLowAlarmState>`  
-`['owsHeatIndexLowAlarmState']`  
+XML: `<HeatIndexLowAlarmState>`  
+State: `['owsHeatIndexLowAlarmState']`  
   EDS0065  
   EDS0068
 
-- *Heat Index Low Alarm Value
-Degrees centigrade
-Alarms are programmed as signed integers.*  
-`<HeatIndexLowAlarmValue>`  
-`['owsHeatIndexLowAlarmValue']`  
+- *Heat Index Low Alarm Value (Degrees centigrade)*  
+Alarms are programmed as signed integers.  
+XML: `<HeatIndexLowAlarmValue>`  
+State: `['owsHeatIndexLowAlarmValue']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Heat Index Low Conditional Search State*  
-`<HeatIndexLowConditionalSearchState>`  
-`['owsHeatIndexLowConditionalSearchState']`  
+XML: `<HeatIndexLowConditionalSearchState>`  
+State: `['owsHeatIndexLowConditionalSearchState']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Host Name*  
-`<HostName>`  
-`['owsHostName']`  
+XML: `<HostName>`  
+State: `['owsHostName']`  
   OWSERVER-ENET  
   OWSERVER-ENET2  
   OWServer_v2G-WiFi
 
 - *Humidex*  
-`<Humidex>`  
-`['owsHumidex']`  
+XML: `<Humidex>`  
+State: `['owsHumidex']`  
   EDS0065  
   EDS0068
 
 - *Humidex High Alarm State*  
-`<HumidexHighAlarmState>`  
-`['owsHumidexHighAlarmState']`  
+XML: `<HumidexHighAlarmState>`  
+State: `['owsHumidexHighAlarmState']`  
   EDS0065  
   EDS0068
 
-- *Humidex High Alarm Value
-Alarms are programmed as signed integers.*  
-`<HumidexHighAlarmValue>`  
-`['owsHumidexHighAlarmValue']`  
+- *Humidex High Alarm Value*  
+Alarms are programmed as signed integers.  
+XML: `<HumidexHighAlarmValue>`  
+State: `['owsHumidexHighAlarmValue']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Humidex High Conditional Search State*  
-`<HumidexHighConditionalSearchState>`  
-`['owsHumidexHighConditionalSearchState']`  
+XML: `<HumidexHighConditionalSearchState>`  
+State: `['owsHumidexHighConditionalSearchState']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Humidex Low Alarm State*  
-`<HumidexLowAlarmState>`  
-`['owsHumidexLowAlarmState']`  
+XML: `<HumidexLowAlarmState>`  
+State: `['owsHumidexLowAlarmState']`  
   EDS0065  
   EDS0068
 
-- *Humidex Low Alarm Value
-Alarms are programmed as signed integers.*  
-`<HumidexLowAlarmValue>`  
-`['owsHumidexLowAlarmValue']`  
+- *Humidex Low Alarm Value*  
+Alarms are programmed as signed integers.  
+XML: `<HumidexLowAlarmValue>`  
+State: `['owsHumidexLowAlarmValue']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Humidex Low Conditional Search State*  
-`<HumidexLowConditionalSearchState>`  
-`['owsHumidexLowConditionalSearchState']`  
+XML: `<HumidexLowConditionalSearchState>`  
+State: `['owsHumidexLowConditionalSearchState']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Humidity
 Percent Relative Humidity*  
-`<Humidity>`  
-`['owsHumidity']`  
 The devices don't seem to report usable humidity values.
+XML: `<Humidity>`  
+State: `['owsHumidity']`  
   DS2438  
   EDS0065  
   EDS0068
 
 - *Humidity High Alarm State*  
-`<HumidityHighAlarmState>`  
-`['owsHumidityHighAlarmState']`  
+XML: `<HumidityHighAlarmState>`  
+State: `['owsHumidityHighAlarmState']`  
   EDS0065  
   EDS0068
 
-- *Humidity High Alarm Value
-Percent Relative Humidity
-Alarms are programmed as signed integers.*  
-`<HumidityHighAlarmValue>`  
-`['owsHumidityHighAlarmValue']`  
+- *Humidity High Alarm Value (Percent Relative Humidity)*  
+Alarms are programmed as signed integers.  
+XML: `<HumidityHighAlarmValue>`  
+State: `['owsHumidityHighAlarmValue']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Humidity High Conditional Search State*  
-`<HumidityHighConditionalSearchState>`  
-`['owsHumidityHighConditionalSearchState']`  
+XML: `<HumidityHighConditionalSearchState>`  
+State: `['owsHumidityHighConditionalSearchState']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Humidity Low Alarm State*  
-`<HumidityLowAlarmState>`  
-`['owsHumidityLowAlarmState']`  
+XML: `<HumidityLowAlarmState>`  
+State: `['owsHumidityLowAlarmState']`  
   EDS0065  
   EDS0068
 
-- *Humidity Low Alarm Value
-Percent Relative Humidity
-Alarms are programmed as signed integers.*  
-`<HumidityLowAlarmValue>`  
-`['owsHumidityLowAlarmValue']`  
+- *Humidity Low Alarm Value (Percent Relative Humidity)*  
+Alarms are programmed as signed integers.  
+XML: `<HumidityLowAlarmValue>`  
+State: `['owsHumidityLowAlarmValue']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Humidity Low Conditional Search State*  
-`<HumidityLowConditionalSearchState>`  
-`['owsHumidityLowConditionalSearchState']`  
+XML: `<HumidityLowConditionalSearchState>`  
+State: `['owsHumidityLowConditionalSearchState']`  
   EDS0065 [W]  
   EDS0068 [W]  
 
 - *Input Level A*  
-`<InputLevel_A>`  
-`['owsInputLevel_A']`  
+XML: `<InputLevel_A>`  
+State: `['owsInputLevel_A']`  
   DS2406
 
 - *Input Level B*  
-`<InputLevel_B>`  
-`['owsInputLevel_B']`  
+XML: `<InputLevel_B>`  
+State: `['owsInputLevel_B']`  
   DS2406
 
-- *LED
-The state of the LED is stored in non-volatile memory and is restored
-at power-up. Write to LEDState, this is the actual state of the LED.
-0: Off
-1: On*  
-`<LED>`  
-`['owsLED']`  BOOLEAN
-  EDS0064
-  EDS0065
-  EDS0066
-  EDS0067
-  EDS0068
-  EDS0070
-  EDS0071
-  EDS0080
-  EDS0082
-  EDS0085
-  EDS0090
+- *LED* 
+The state of the LED is stored in non-volatile memory and is restored at power-up. Write to 
+LEDState, this is the actual state of the LED.
+0: Off  
+1: On  
+BOOLEAN    
+XML: `<LED>`  
+State: `['owsLED']`  
+  EDS0064  
+  EDS0065  
+  EDS0066  
+  EDS0067  
+  EDS0068  
+  EDS0070  
+  EDS0071  
+  EDS0080  
+  EDS0082  
+  EDS0085  
+  EDS0090  
 
-- *LED Function
-0: On with alarms, Off with no alarms
-1: On with alarms, Off with clear alarms command
-2: On/Off under command
-3: Always Off*  
-`<LEDFunction>`  
-`['owsLEDFunction']`  INTEGER
+- *LED Function*
+0: On with alarms, Off with no alarms  
+1: On with alarms, Off with clear alarms command  
+2: On/Off under command  
+3: Always Off  
+INTEGER    
+XML: `<LEDFunction>`  
+State: `['owsLEDFunction']`  
   EDS0064 [W]  
   EDS0065 [W]  
   EDS0066 [W]  
@@ -883,13 +864,13 @@ at power-up. Write to LEDState, this is the actual state of the LED.
   EDS0085 [W]  
   EDS0090 [W]  
 
-- *LED State
-Write to this variable to control the LED. This is what the state of the 
-LED should be.
-0: off
-1: on*  
-`<LEDState>`  
-`['owsLEDState']`  BOOLEAN
+- *LED State*
+Write to this variable to control the LED. This is what the state of the  LED should be.  
+0: off  
+1: on  
+BOOLEAN  
+XML: `<LEDState>`  
+State: `['owsLEDState']`  
   EDS0064 [W]  
   EDS0065 [W]  
   EDS0066 [W]  
@@ -903,75 +884,73 @@ LED should be.
   EDS0090 [W]  
 
 - *Light*  
-`<Light>`  
-`['owsLight']`  
+XML: `<Light>`  
+State: `['owsLight']`  
   EDS0067  
 Lux  
   EDS0068  
 Lux
 
 - *Light High Alarm State*  
-`<LightHighAlarmState>`  
-`['owsLightHighAlarmState']`  
+XML: `<LightHighAlarmState>`  
+State: `['owsLightHighAlarmState']`  
   EDS0067  
   EDS0068
 
-- *Light High Alarm Value
-Lux
-Alarms are programmed as signed integers.*  
-`<LightHighAlarmValue>`  
-`['owsLightHighAlarmValue']`  
+- *Light High Alarm Value (Lux)*
+Alarms are programmed as signed integers.  
+
+XML: `<LightHighAlarmValue>`  
+State: `['owsLightHighAlarmValue']`  
   EDS0067 [W]  
   EDS0068 [W]  
 
 - *Light High Conditional Search State*  
-`<LightHighConditionalSearchState>`  
-`['owsLightHighConditionalSearchState']`  
+XML: `<LightHighConditionalSearchState>`  
+State: `['owsLightHighConditionalSearchState']`  
   EDS0067 [W]  
   EDS0068 [W]  
 
 - *Light Low Alarm State*  
-`<LightLowAlarmState>`  
-`['owsLightLowAlarmState']`  
+XML: `<LightLowAlarmState>`  
+State: `['owsLightLowAlarmState']`  
   EDS0067  
   EDS0068
 
-- *Light Low Alarm Value
-Lux
-Alarms are programmed as signed integers.*  
-`<LightLowAlarmValue>`  
-`['owsLightLowAlarmValue']`  
+- *Light Low Alarm Value (Lux)*  
+Alarms are programmed as signed integers.  
+XML: `<LightLowAlarmValue>`  
+State: `['owsLightLowAlarmValue']`  
   EDS0067 [W]  
   EDS0068 [W]  
 
 - *Light Low Conditional Search State*  
-`<LightLowConditionalSearchState>`  
-`['owsLightLowConditionalSearchState']`  
+XML: `<LightLowConditionalSearchState>`  
+State: `['owsLightLowConditionalSearchState']`  
   EDS0067 [W]  
   EDS0068 [W]  
 
-- *Loop Time
-The time, in seconds, it takes for the server to cycle through polling
-all of the devices and receive a response. As more devices are added,
-each individual device gets read less frequently since only a single
-device can be read at a time. This value is useful for determining how
-frequently each sensor gets read.*  
-`<LoopTime>`  
-`['owsLoopTime']`  
+- *Loop Time*  
+The time, in seconds, it takes for the server to cycle through polling all of the devices and 
+receive a response. As more devices are added, each individual device gets read less frequently 
+since only a single device can be read at a time. This value is useful for determining how 
+frequently each sensor gets read.  
+XML: `<LoopTime>`  
+State: `['owsLoopTime']`  
   OWSERVER-ENET  
   OWSERVER-ENET2  
   OWServer_v2G-WiFi
 
 - *MAC Address*  
-`<MACAddress>`  
-`['owsMACAddress']`  
+XML: `<MACAddress>`  
+State: `['owsMACAddress']`  
   OWSERVER-ENET  
   OWSERVER-ENET2  
   OWServer_v2G-WiFi
 
 - *Name*  
-`<Name>`  
-`['owsSensorType']`  
+XML: `<Name>`  
+State: `['owsSensorType']`  
   DS18B20 - ("Programmable resolution thermometer")  
   DS18S20 - ("Parasite power thermometer")  
   DS2406 - ("Dual addressable switch plus memory")  
@@ -994,28 +973,28 @@ frequently each sensor gets read.*
   EDS0090 - ("Octal Discrete IO")
 
 - *Number Of Channels*  
-`<NumberOfChannels>`  
-`['owsNumberOfChannels']`  
+XML: `<NumberOfChannels>`  
+State: `['owsNumberOfChannels']`  
   DS2406
 
 - *PIO Activity Latch State*  
-`<PIOActivityLatchState>`  
-`['owsPIOActivityLatchState']`  
+XML: `<PIOActivityLatchState>`  
+State: `['owsPIOActivityLatchState']`  
   DS2408 [W]  
 
 - *PIO Logic State*  
-`<PIOLogicState>`  
-`['owsPIOLogicState']`  
+XML: `<PIOLogicState>`  
+State: `['owsPIOLogicState']`  
   DS2408
 
 - *PIO Output Latch State*  
-`<PIOOutputLatchState>`  
-`['owsPIOOutputLatchState']`  
+XML: `<PIOOutputLatchState>`  
+State: `['owsPIOOutputLatchState']`  
   DS2408 [W]  
 
 - *Primary Value*  
-`<PrimaryValue>`  
-`['owsPrimaryValue']`  
+XML: `<PrimaryValue>`  
+State: `['owsPrimaryValue']`  
   DS18B20  
   DS18S20  
   DS2406  
@@ -1035,34 +1014,33 @@ frequently each sensor gets read.*
   EDS0085  
   EDS0090
 
-- *Poll Count
-The number of times the server has cycled through polling all of the
-connected devices.*  
-`<PollCount>` 
-`['owsPollCount']`  
+- *Poll Count*  
+The number of times the server has cycled through polling all of the connected devices.    
+XML: `<PollCount>`  
+State: `['owsPollCount']`  
   OWSERVER-ENET  
   OWSERVER-ENET2  
   OWServer_v2G-WiFi
 
 - *Power On Reset*  
-`<PowerOnReset>`  
-`['owsPowerOnReset']`  
+XML: `<PowerOnReset>`  
+State: `['owsPowerOnReset']`  
   DS2450 [W]  
 
 - *Power On Reset Latch*  
-`<PowerOnResetLatch>`  
-`['owsPowerOnResetLatch']`  
+XML: `<PowerOnResetLatch>`  
+State: `['owsPowerOnResetLatch']`  
   DS2408 [W]  
 
 - *Power Source*  
-`<PowerSource>`  
-`['owsSensorPowerSource']`  
+XML: `<PowerSource>`  
+State: `['owsSensorPowerSource']`  
   DS18B20  
   DS2406
 
 - *Raw Data*  
-`<RawData>`  
-`['owsRawData']`  
+XML: `<RawData>`  
+State: `['owsRawData']`  
   DS18B20  
   DS18S20  
   DS2406  
@@ -1083,13 +1061,12 @@ connected devices.*
   EDS0085  
   EDS0090
 
-- *Relay*  
-The relay is latching; its state￼remains the same, even when power is
-removed.
-0: Off
-1: On  
-`<Relay>`  
-`['owsRelay']`  BOOLEAN
+- *Relay (Boolean)*  
+The relay is latching; its state￼remains the same, even when power is removed.  
+0: Off  
+1: On    
+XML: `<Relay>`  
+State: `['owsRelay']`  
   EDS0064  
   EDS0065  
   EDS0066  
@@ -1102,13 +1079,13 @@ removed.
   EDS0085  
   EDS0090  
 
-- *Relay Function
-0: On with alarms, Off with no alarms
-1: On with alarms, Off with clear alarms command
-2: On/Off under command
-3: Always Off*  
-`<RelayFunction>`  
-`['owsRelayFunction']`  INTEGER
+- *Relay Function (Integer)*
+0: On with alarms, Off with no alarms  
+1: On with alarms, Off with clear alarms command  
+2: On/Off under command  
+3: Always Off  
+XML: `<RelayFunction>`  
+State: `['owsRelayFunction']`    
   EDS0064 [W]  
   EDS0065 [W]  
   EDS0066 [W]  
@@ -1121,11 +1098,11 @@ removed.
   EDS0085 [W]  
   EDS0090 [W]  
 
-- *Relay State*
-0: Off
+- *Relay State (Boolean)*  
+0: Off  
 1: On  
-`<RelayState>`  
-`['owsRelayState']`  BOOLEAN
+XML: `<RelayState>`  
+State: `['owsRelayState']`    
   EDS0064 [W]  
   EDS0065 [W]  
   EDS0066 [W]  
@@ -1139,16 +1116,16 @@ removed.
   EDS0090 [W]  
 
 - *Resolution*  
-`<Resolution>`  
-`['owsSensorResolution']`  
 Sensor resolution (8 bit, 12 bit)
+XML: `<Resolution>`  
+State: `['owsSensorResolution']`  
   DS18B20 - 12  
   DS18S20 - Does not support
 
 - *ROM ID*  
-`<ROMId>`  
-`['owsSensorRomID']`  
 Serial number of the sensor's ROM.
+XML: `<ROMId>`  
+State: `['owsSensorRomID']`  
   DS18B20  
   DS18S20  
   DS2406  
@@ -1170,72 +1147,66 @@ Serial number of the sensor's ROM.
   EDS0090
 
 - *RSTZ configuration*  
-`<RSTZconfiguration>`  
-`['owsRSTZconfiguration']`  
+XML: `<RSTZconfiguration>`  
+State: `['owsRSTZconfiguration']`  
   DS2408 [W]  
 
-- *RTD Fault
-(units?)*  
-`<RTDFault>`  
-`['owsRTDFault']`  
+- *RTD Fault*
+(units?)  
+XML: `<RTDFault>`  
+State: `['owsRTDFault']`  
   EDS0071
 
 - *RTD Fault Conditional Search State*  
-`<RTDFaultConditionalSearchState>`  
-`['owsRTDFaultConditionalSearchState']`  
+XML: `<RTDFaultConditionalSearchState>`  
+State: `['owsRTDFaultConditionalSearchState']`  
   EDS0071
 
 - *RTD Read Delay*  
-`<RTDReadDelay>`  
-`['owsRTDReadDelay']`  
+XML: `<RTDReadDelay>`  
+State: `['owsRTDReadDelay']`  
   EDS0071 [W]  
 
-- *RTD Resistance High Alarm State
-Ohms*  
-`<RTDResistanceHighAlarmState>`  
-`['owsRTDResistanceHighAlarmState']`  
+- *RTD Resistance High Alarm State (Ohms)*  
+XML: `<RTDResistanceHighAlarmState>`  
+State: `['owsRTDResistanceHighAlarmState']`  
   EDS0071
 
-- *RTD Resistance High Alarm Value
-Ohms
-Alarms are programmed as signed integers.*  
-`<RTDResistanceHighAlarmValue>`  
-`['owsRTDResistanceHighAlarmValue']`  
+- *RTD Resistance High Alarm Value (Ohms)*  
+Alarms are programmed as signed integers.  
+XML: `<RTDResistanceHighAlarmValue>`  
+State: `['owsRTDResistanceHighAlarmValue']`  
   EDS0071 [W]  
 
 - *RTD Resistance High Conditional Search State*  
-`<RTDResistanceHighConditionalSearchState>`  
-`['owsRTDResistanceHighConditionalSearchState']`  
+XML: `<RTDResistanceHighConditionalSearchState>`  
+State: `['owsRTDResistanceHighConditionalSearchState']`  
   EDS0071 [W]  
 
-- *RTD Resistance Low Alarm State
-Ohms*  
-`<RTDResistanceLowAlarmState>`  
-`['owsRTDResistanceLowAlarmState']`  
+- *RTD Resistance Low Alarm State (Ohms)*  
+XML: `<RTDResistanceLowAlarmState>`  
+State: `['owsRTDResistanceLowAlarmState']`  
   EDS0071
 
-- *RTD Resistance High Alarm Value
-Ohms
-Alarms are programmed as signed integers.*  
-`<RTDResistanceHighAlarmValue>`  
-`['owsRTDResistanceHighAlarmValue']`  
+- *RTD Resistance High Alarm Value (Ohms)*  
+Alarms are programmed as signed integers.  
+XML: `<RTDResistanceHighAlarmValue>`  
+State: `['owsRTDResistanceHighAlarmValue']`  
   EDS0071 [W]  
 
 - *RTD Resistance Low Conditional Search State*  
-`<RTDResistanceLowConditionalSearchState>`  
-`['owsRTDResistanceLowConditionalSearchState']`  
+XML: `<RTDResistanceLowConditionalSearchState>`  
+State: `['owsRTDResistanceLowConditionalSearchState']`  
   EDS0071 [W]  
 
-- *RTD Ohms
-Ohms*  
-`<RTDOhms>`  
-`['owsRTDOhms']`  
+- *RTD Ohms (Ohms)*  
+XML: `<RTDOhms>`  
+State: `['owsRTDOhms']`  
   EDS0071
 
-- *Temperature
-Degrees centigrade*  
-`<Temperature>`  
-`['owsTemperature']`  
+- *Temperature (Degrees centigrade)*  
+XML: `<Temperature>`  
+State: `['owsTemperature']`  
   DS18B20   
   DS18S20  
   DS2438  
@@ -1247,8 +1218,8 @@ Degrees centigrade*
   EDS0071
 
 - *Temperature High Alarm State*  
-`<TemperatureHighAlarmState>`  
-`['owsTemperatureHighAlarmState']`  
+XML: `<TemperatureHighAlarmState>`  
+State: `['owsTemperatureHighAlarmState']`  
   EDS0064  
   EDS0065  
   EDS0066  
@@ -1256,11 +1227,10 @@ Degrees centigrade*
   EDS0068  
   EDS0071
 
-- *Temperature High Alarm Value 
-Degrees centigrade
-Alarms are programmed as signed integers.*  
-`<TemperatureHighAlarmValue>`  
-`['owsTemperatureHighAlarmValue']`  
+- *Temperature High Alarm Value (Degrees centigrade)*  
+Alarms are programmed as signed integers.  
+XML: `<TemperatureHighAlarmValue>`  
+State: `['owsTemperatureHighAlarmValue']`  
   EDS0064 [W]  
   EDS0065 [W]  
   EDS0066 [W]  
@@ -1269,8 +1239,8 @@ Alarms are programmed as signed integers.*
   EDS0071 [W]  
 
 - *Temperature High Conditional Search State*  
-`<TemperatureHighConditionalSearchState>`  
-[TemperatureHighConditionalSearchState']`  
+XML: `<TemperatureHighConditionalSearchState>`  
+State: `['TemperatureHighConditionalSearchState']`  
   EDS0064 [W]  
   EDS0065 [W]  
   EDS0066 [W]  
@@ -1279,8 +1249,8 @@ Alarms are programmed as signed integers.*
   EDS0071 [W]  
 
 - *Temperature Low Alarm State*  
-`<TemperatureLowAlarmState>`  
-`['owsTemperatureLowAlarmState']`  
+XML: `<TemperatureLowAlarmState>`  
+State: `['owsTemperatureLowAlarmState']`  
   EDS0064  
   EDS0065  
   EDS0066  
@@ -1288,11 +1258,10 @@ Alarms are programmed as signed integers.*
   EDS0068  
   EDS0071
 
-- *Temperature Low Alarm Value
-Degrees centigrade
-Alarms are programmed as signed integers.*  
-`<TemperatureLowAlarmValue>`  
-`['owsTemperatureLowAlarmValue']`  
+- *Temperature Low Alarm Value (Degrees centigrade)*  
+Alarms are programmed as signed integers.  
+XML: `<TemperatureLowAlarmValue>`  
+State: `['owsTemperatureLowAlarmValue']`  
   EDS0064 [W]  
   EDS0065 [W]  
   EDS0066 [W]  
@@ -1301,8 +1270,8 @@ Alarms are programmed as signed integers.*
   EDS0071 [W]  
 
 - *Temperature Low Conditional Search State*  
-`<TemperatureLowConditionalSearchState>`  
-`['owsTemperatureLowConditionalSearchState']`  
+XML: `<TemperatureLowConditionalSearchState>`  
+State: `['owsTemperatureLowConditionalSearchState']`  
   EDS0064 [W]  
   EDS0065 [W]  
   EDS0066 [W]  
@@ -1311,352 +1280,334 @@ Alarms are programmed as signed integers.*
   EDS0071 [W]  
 
 - *User Byte 1*  
-`<UserByte1>`  
-`['owsSensorUserByte1']`  
 Two bit storage register.
+XML: `<UserByte1>`  
+State: `['owsSensorUserByte1']`  
   DS18B20 [W]  
   DS18S20 [W]  
 
-- *User Byte 2*  
-`<UserByte2>`  
-`['owsSensorUserByte2']`  
+- *User Byte 2*    
 Two bit storage register.
+XML: `<UserByte2>`  
+State: `['owsSensorUserByte2']`  
   DS18B20 [W]  
   DS18S20 [W]  
 
-- *0 to 10 Volt Input High Alarm State (1-4) (1-8)
-Volts*  
-`<v0to10VoltInput1HighAlarmState>`  
-`['owsv0to10VoltInput1HighAlarmState']`   (1-8) (1-4)  
-`<v0to10VoltInput2HighAlarmState>`  
-`['owsv0to10VoltInput2HighAlarmState']`   (1-8) (1-4)  
-`<v0to10VoltInput3HighAlarmState>`  
-`['owsv0to10VoltInput3HighAlarmState']`   (1-8) (1-4)  
-`<v0to10VoltInput4HighAlarmState>`  
-`['owsv0to10VoltInput3HighAlarmState']`   (1-8) (1-4)  
-`<v0to10VoltInput5HighAlarmState>`  
-`['owsv0to10VoltInput3HighAlarmState']`   (1-8)  
-`<v0to10VoltInput6HighAlarmState>`  
-`['owsv0to10VoltInput3HighAlarmState']`   (1-8)  
-`<v0to10VoltInput7HighAlarmState>`  
-`['owsv0to10VoltInput3HighAlarmState']`   (1-8)  
-`<v0to10VoltInput8HighAlarmState>`  
-`['owsv0to10VoltInput3HighAlarmState']`   (1-8)
-  EDS0082
+- *0 to 10 Volt Input High Alarm State (1-4) or (1-8) (Volts)*  
+XML: `<v0to10VoltInput1HighAlarmState>`  
+State: `['owsv0to10VoltInput1HighAlarmState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput2HighAlarmState>`  
+State: `['owsv0to10VoltInput2HighAlarmState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput3HighAlarmState>`  
+State: `['owsv0to10VoltInput3HighAlarmState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput4HighAlarmState>`  
+State: `['owsv0to10VoltInput3HighAlarmState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput5HighAlarmState>`  
+State: `['owsv0to10VoltInput3HighAlarmState']`   (1-8)  
+XML: `<v0to10VoltInput6HighAlarmState>`  
+State: `['owsv0to10VoltInput3HighAlarmState']`   (1-8)  
+XML: `<v0to10VoltInput7HighAlarmState>`  
+State: `['owsv0to10VoltInput3HighAlarmState']`   (1-8)  
+XML: `<v0to10VoltInput8HighAlarmState>`  
+State: `['owsv0to10VoltInput3HighAlarmState']`   (1-8)  
+  EDS0082  
   EDS0085
 
-- *0 to 10 Volt Input High Alarm Value (1-4) (1-8)
-Alarms are programmed as signed integers.*  
-`<v0to10VoltInput1HighAlarmValue>`  
-`['owsv0to10VoltInput1HighAlarmValue']`   (1-8) (1-4)  
-`<v0to10VoltInput2HighAlarmValue>`  
-`['owsv0to10VoltInput2HighAlarmValue']`   (1-8) (1-4)  
-`<v0to10VoltInput3HighAlarmValue>`  
-`['owsv0to10VoltInput3HighAlarmValue']`   (1-8) (1-4)  
-`<v0to10VoltInput4HighAlarmValue>`  
-`['owsv0to10VoltInput3HighAlarmValue']`   (1-8) (1-4)  
-`<v0to10VoltInput5HighAlarmValue>`  
-`['owsv0to10VoltInput3HighAlarmValue']`   (1-8)  
-`<v0to10VoltInput6HighAlarmValue>`  
-`['owsv0to10VoltInput3HighAlarmValue']`   (1-8)  
-`<v0to10VoltInput7HighAlarmValue>`  
-`['owsv0to10VoltInput3HighAlarmValue']`   (1-8)  
-`<v0to10VoltInput8HighAlarmValue>`  
-`['owsv0to10VoltInput3HighAlarmValue']`   (1-8)
+- *0 to 10 Volt Input High Alarm Value (1-4) or (1-8)*  
+Alarms are programmed as signed integers.  
+XML: `<v0to10VoltInput1HighAlarmValue>`  
+State: `['owsv0to10VoltInput1HighAlarmValue']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput2HighAlarmValue>`  
+State: `['owsv0to10VoltInput2HighAlarmValue']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput3HighAlarmValue>`  
+State: `['owsv0to10VoltInput3HighAlarmValue']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput4HighAlarmValue>`  
+State: `['owsv0to10VoltInput3HighAlarmValue']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput5HighAlarmValue>`  
+State: `['owsv0to10VoltInput3HighAlarmValue']`   (1-8)  
+XML: `<v0to10VoltInput6HighAlarmValue>`  
+State: `['owsv0to10VoltInput3HighAlarmValue']`   (1-8)  
+XML: `<v0to10VoltInput7HighAlarmValue>`  
+State: `['owsv0to10VoltInput3HighAlarmValue']`   (1-8)  
+XML: `<v0to10VoltInput8HighAlarmValue>`  
+State: `['owsv0to10VoltInput3HighAlarmValue']`   (1-8)  
   EDS0082 [W]  
   EDS0085 [W]  
 
-- *0 to 10 Volt Input High Conditional Search State (1-4) (1-8)
-Volts*  
-`<v0to10VoltInput1HighConditionalSearchState>`  
-`['owsv0to10VoltInput1HighConditionalSearchState']`   (1-8) (1-4)  
-`<v0to10VoltInput2HighConditionalSearchState>`  
-`['owsv0to10VoltInput2HighConditionalSearchState']`   (1-8) (1-4)  
-`<v0to10VoltInput3HighConditionalSearchState>`  
-`['owsv0to10VoltInput3HighConditionalSearchState']`   (1-8) (1-4)  
-`<v0to10VoltInput4HighConditionalSearchState>`  
-`['owsv0to10VoltInput3HighConditionalSearchState']`   (1-8) (1-4)  
-`<v0to10VoltInput5HighConditionalSearchState>`  
-`['owsv0to10VoltInput3HighConditionalSearchState']`   (1-8)  
-`<v0to10VoltInput6HighConditionalSearchState>`  
-`['owsv0to10VoltInput3HighConditionalSearchState']`   (1-8)  
-`<v0to10VoltInput7HighConditionalSearchState>`  
-`['owsv0to10VoltInput3HighConditionalSearchState']`   (1-8)  
-`<v0to10VoltInput8HighConditionalSearchState>`  
-`['owsv0to10VoltInput3HighConditionalSearchState']`   (1-8)
+- *0 to 10 Volt Input High Conditional Search State (1-4) or (1-8) (Volts)*  
+XML: `<v0to10VoltInput1HighConditionalSearchState>`  
+State: `['owsv0to10VoltInput1HighConditionalSearchState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput2HighConditionalSearchState>`  
+State: `['owsv0to10VoltInput2HighConditionalSearchState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput3HighConditionalSearchState>`  
+State: `['owsv0to10VoltInput3HighConditionalSearchState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput4HighConditionalSearchState>`  
+State: `['owsv0to10VoltInput3HighConditionalSearchState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput5HighConditionalSearchState>`  
+State: `['owsv0to10VoltInput3HighConditionalSearchState']`   (1-8)  
+XML: `<v0to10VoltInput6HighConditionalSearchState>`  
+State: `['owsv0to10VoltInput3HighConditionalSearchState']`   (1-8)  
+XML: `<v0to10VoltInput7HighConditionalSearchState>`  
+State: `['owsv0to10VoltInput3HighConditionalSearchState']`   (1-8)  
+XML: `<v0to10VoltInput8HighConditionalSearchState>`  
+State: `['owsv0to10VoltInput3HighConditionalSearchState']`   (1-8)  
   EDS0082 [W]  
   EDS0085 [W]  
 
-- *0 to 10 Volt Input Low Alarm State (1-4) (1-8)*  
-`<v0to10VoltInput1LowAlarmState>`  
-`['owsv0to10VoltInput1LowAlarmState']`   (1-8) (1-4)  
-`<v0to10VoltInput2LowAlarmState>`  
-`['owsv0to10VoltInput2LowAlarmState']`   (1-8) (1-4)  
-`<v0to10VoltInput3LowAlarmState>`  
-`['owsv0to10VoltInput3LowAlarmState']`   (1-8) (1-4)  
-`<v0to10VoltInput4LowAlarmState>`  
-`['owsv0to10VoltInput3LowAlarmState']`   (1-8) (1-4)  
-`<v0to10VoltInput5LowAlarmState>`  
-`['owsv0to10VoltInput3LowAlarmState']`   (1-8)  
-`<v0to10VoltInput6LowAlarmState>`  
-`['owsv0to10VoltInput3LowAlarmState']`   (1-8)  
-`<v0to10VoltInput7LowAlarmState>`  
-`['owsv0to10VoltInput3LowAlarmState']`   (1-8)  
-`<v0to10VoltInput8LowAlarmState>`  
-`['owsv0to10VoltInput3LowAlarmState']`   (1-8)
-  EDS0082
+- *0 to 10 Volt Input Low Alarm State (1-4) or (1-8)*  
+XML: `<v0to10VoltInput1LowAlarmState>`  
+State: `['owsv0to10VoltInput1LowAlarmState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput2LowAlarmState>`  
+State: `['owsv0to10VoltInput2LowAlarmState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput3LowAlarmState>`  
+State: `['owsv0to10VoltInput3LowAlarmState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput4LowAlarmState>`  
+State: `['owsv0to10VoltInput3LowAlarmState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput5LowAlarmState>`  
+State: `['owsv0to10VoltInput3LowAlarmState']`   (1-8)  
+XML: `<v0to10VoltInput6LowAlarmState>`  
+State: `['owsv0to10VoltInput3LowAlarmState']`   (1-8)  
+XML: `<v0to10VoltInput7LowAlarmState>`  
+State: `['owsv0to10VoltInput3LowAlarmState']`   (1-8)  
+XML: `<v0to10VoltInput8LowAlarmState>`  
+State: `['owsv0to10VoltInput3LowAlarmState']`   (1-8)  
+  EDS0082  
   EDS0085
 
-- *0 to 10 Volt Input Low Alarm Value (1-4) (1-8)
-Volts
-Alarms are programmed as signed integers.*  
-`<v0to10VoltInput1LowAlarmValue>`  
-`['owsv0to10VoltInput1LowAlarmValue']`   (1-8) (1-4)  
-`<v0to10VoltInput2LowAlarmValue>`  
-`['owsv0to10VoltInput2LowAlarmValue']`   (1-8) (1-4)  
-`<v0to10VoltInput3LowAlarmValue>`  
-`['owsv0to10VoltInput3LowAlarmValue']`   (1-8) (1-4)  
-`<v0to10VoltInput4LowAlarmValue>`  
-`['owsv0to10VoltInput3LowAlarmValue']`   (1-8) (1-4)  
-`<v0to10VoltInput5LowAlarmValue>`  
-`['owsv0to10VoltInput3LowAlarmValue']`   (1-8)  
-`<v0to10VoltInput6LowAlarmValue>`  
-`['owsv0to10VoltInput3LowAlarmValue']`   (1-8)  
-`<v0to10VoltInput7LowAlarmValue>`  
-`['owsv0to10VoltInput3LowAlarmValue']`   (1-8)  
-`<v0to10VoltInput8LowAlarmValue>`  
-`['owsv0to10VoltInput3LowAlarmValue']`   (1-8)
+- *0 to 10 Volt Input Low Alarm Value (1-4) or (1-8) (Volts)*
+Alarms are programmed as signed integers.  
+XML: `<v0to10VoltInput1LowAlarmValue>`  
+State: `['owsv0to10VoltInput1LowAlarmValue']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput2LowAlarmValue>`  
+State: `['owsv0to10VoltInput2LowAlarmValue']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput3LowAlarmValue>`  
+State: `['owsv0to10VoltInput3LowAlarmValue']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput4LowAlarmValue>`  
+State: `['owsv0to10VoltInput3LowAlarmValue']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput5LowAlarmValue>`  
+State: `['owsv0to10VoltInput3LowAlarmValue']`   (1-8)  
+XML: `<v0to10VoltInput6LowAlarmValue>`  
+State: `['owsv0to10VoltInput3LowAlarmValue']`   (1-8)  
+XML: `<v0to10VoltInput7LowAlarmValue>`  
+State: `['owsv0to10VoltInput3LowAlarmValue']`   (1-8)  
+XML: `<v0to10VoltInput8LowAlarmValue>`  
+State: `['owsv0to10VoltInput3LowAlarmValue']`   (1-8)  
   EDS0082 [W]  
   EDS0085 [W]  
 
-- *0 to 10 Volt Input Low Conditional Search State (1-4) (1-8)
-Volts*  
-`<v0to10VoltInput1LowConditionalSearchState>`  
-`['owsv0to10VoltInput1LowConditionalSearchState']`   (1-8) (1-4)  
-`<v0to10VoltInput2LowConditionalSearchState>`  
-`['owsv0to10VoltInput2LowConditionalSearchState']`   (1-8) (1-4)  
-`<v0to10VoltInput3LowConditionalSearchState>`  
-`['owsv0to10VoltInput3LowConditionalSearchState']`   (1-8) (1-4)  
-`<v0to10VoltInput4LowConditionalSearchState>`  
-`['owsv0to10VoltInput3LowConditionalSearchState']`   (1-8) (1-4)  
-`<v0to10VoltInput5LowConditionalSearchState>`  
-`['owsv0to10VoltInput3LowConditionalSearchState']`   (1-8)  
-`<v0to10VoltInput6LowConditionalSearchState>`  
-`['owsv0to10VoltInput3LowConditionalSearchState']`   (1-8)  
-`<v0to10VoltInput7LowConditionalSearchState>`  
-`['owsv0to10VoltInput3LowConditionalSearchState']`   (1-8)  
-`<v0to10VoltInput8LowConditionalSearchState>`  
-`['owsv0to10VoltInput3LowConditionalSearchState']`   (1-8)
+- *0 to 10 Volt Input Low Conditional Search State (1-4) or (1-8) (Volts)*    
+XML: `<v0to10VoltInput1LowConditionalSearchState>`  
+State: `['owsv0to10VoltInput1LowConditionalSearchState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput2LowConditionalSearchState>`  
+State: `['owsv0to10VoltInput2LowConditionalSearchState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput3LowConditionalSearchState>`  
+State: `['owsv0to10VoltInput3LowConditionalSearchState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput4LowConditionalSearchState>`  
+State: `['owsv0to10VoltInput3LowConditionalSearchState']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput5LowConditionalSearchState>`  
+State: `['owsv0to10VoltInput3LowConditionalSearchState']`   (1-8)  
+XML: `<v0to10VoltInput6LowConditionalSearchState>`  
+State: `['owsv0to10VoltInput3LowConditionalSearchState']`   (1-8)  
+XML: `<v0to10VoltInput7LowConditionalSearchState>`  
+State: `['owsv0to10VoltInput3LowConditionalSearchState']`   (1-8)  
+XML: `<v0to10VoltInput8LowConditionalSearchState>`  
+State: `['owsv0to10VoltInput3LowConditionalSearchState']`   (1-8)  
   EDS0082 [W]  
   EDS0085 [W]  
 
-- *0 to 10 Volt Input Instant (1-4) (1-8)
-Volts*  
-`<v0to10VoltInput1Instant>`  
-`['owsv0to10VoltInput1Instant']`   (1-8) (1-4)  
-`<v0to10VoltInput2Instant>`  
-`['owsv0to10VoltInput2Instant']`   (1-8) (1-4)  
-`<v0to10VoltInput3Instant>`  
-`['owsv0to10VoltInput3Instant']`   (1-8) (1-4)  
-`<v0to10VoltInput4Instant>`  
-`['owsv0to10VoltInput3Instant']`   (1-8) (1-4)  
-`<v0to10VoltInput5Instant>`  
-`['owsv0to10VoltInput3Instant']`   (1-8)  
-`<v0to10VoltInput6Instant>`  
-`['owsv0to10VoltInput3Instant']`   (1-8)  
-`<v0to10VoltInput7Instant>`  
-`['owsv0to10VoltInput3Instant']`   (1-8)  
-`<v0to10VoltInput8Instant>`  
-`['owsv0to10VoltInput3Instant']`   (1-8)
+- *0 to 10 Volt Input Instant (1-4) or (1-8) (Volts)*  
+XML: `<v0to10VoltInput1Instant>`  
+State: `['owsv0to10VoltInput1Instant']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput2Instant>`  
+State: `['owsv0to10VoltInput2Instant']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput3Instant>`  
+State: `['owsv0to10VoltInput3Instant']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput4Instant>`  
+State: `['owsv0to10VoltInput3Instant']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput5Instant>`  
+State: `['owsv0to10VoltInput3Instant']`   (1-8)  
+XML: `<v0to10VoltInput6Instant>`  
+State: `['owsv0to10VoltInput3Instant']`   (1-8)  
+XML: `<v0to10VoltInput7Instant>`  
+State: `['owsv0to10VoltInput3Instant']`   (1-8)  
+XML: `<v0to10VoltInput8Instant>`  
+State: `['owsv0to10VoltInput3Instant']`   (1-8)  
+  EDS0082  
+  EDS0085
+
+- *0 to 10 Volt Input Maximum (1-4) or (1-8) (Volts)*    
+XML: `<v0to10VoltInput1Maximum>`  
+State: `['owsv0to10VoltInput1Maximum']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput2Maximum>`  
+State: `['owsv0to10VoltInput2Maximum']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput3Maximum>`  
+State: `['owsv0to10VoltInput3Maximum']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput4Maximum>`  
+State: `['owsv0to10VoltInput3Maximum']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput5Maximum>`  
+State: `['owsv0to10VoltInput3Maximum']`   (1-8)  
+XML: `<v0to10VoltInput6Maximum>`  
+State: `['owsv0to10VoltInput3Maximum']`   (1-8)  
+XML: `<v0to10VoltInput7Maximum>`  
+State: `['owsv0to10VoltInput3Maximum']`   (1-8)  
+XML: `<v0to10VoltInput8Maximum>`  
+State: `['owsv0to10VoltInput3Maximum']`   (1-8)  
+  EDS0082  
+  EDS0085
+
+- *0 to 10 Volt Input Minimum (1-4) or (1-8) (Volts)*  
+XML: `<v0to10VoltInput1Minimum>`  
+State: `['owsv0to10VoltInput1Minimum']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput2Minimum>`  
+State: `['owsv0to10VoltInput2Minimum']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput3Minimum>`  
+State: `['owsv0to10VoltInput3Minimum']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput4Minimum>`  
+State: `['owsv0to10VoltInput3Minimum']`   (1-8) (1-4)  
+XML: `<v0to10VoltInput5Minimum>`  
+State: `['owsv0to10VoltInput3Minimum']`   (1-8)  
+XML: `<v0to10VoltInput6Minimum>`  
+State: `['owsv0to10VoltInput3Minimum']`   (1-8)  
+XML: `<v0to10VoltInput7Minimum>`  
+State: `['owsv0to10VoltInput3Minimum']`   (1-8)  
+XML: `<v0to10VoltInput8Minimum>`  
+State: `['owsv0to10VoltInput3Minimum']`   (1-8)
   EDS0082
   EDS0085
 
-- *0 to 10 Volt Input Maximum (1-4) (1-8)
-Volts*  
-`<v0to10VoltInput1Maximum>`  
-`['owsv0to10VoltInput1Maximum']`   (1-8) (1-4)  
-`<v0to10VoltInput2Maximum>`  
-`['owsv0to10VoltInput2Maximum']`   (1-8) (1-4)  
-`<v0to10VoltInput3Maximum>`  
-`['owsv0to10VoltInput3Maximum']`   (1-8) (1-4)  
-`<v0to10VoltInput4Maximum>`  
-`['owsv0to10VoltInput3Maximum']`   (1-8) (1-4)  
-`<v0to10VoltInput5Maximum>`  
-`['owsv0to10VoltInput3Maximum']`   (1-8)  
-`<v0to10VoltInput6Maximum>`  
-`['owsv0to10VoltInput3Maximum']`   (1-8)  
-`<v0to10VoltInput7Maximum>`  
-`['owsv0to10VoltInput3Maximum']`   (1-8)  
-`<v0to10VoltInput8Maximum>`  
-`['owsv0to10VoltInput3Maximum']`   (1-8)
-  EDS0082
-  EDS0085
-
-- *0 to 10 Volt Input Minimum (1-4) (1-8)
-Volts*  
-`<v0to10VoltInput1Minimum>`  
-`['owsv0to10VoltInput1Minimum']`   (1-8) (1-4)  
-`<v0to10VoltInput2Minimum>`  
-`['owsv0to10VoltInput2Minimum']`   (1-8) (1-4)  
-`<v0to10VoltInput3Minimum>`  
-`['owsv0to10VoltInput3Minimum']`   (1-8) (1-4)  
-`<v0to10VoltInput4Minimum>`  
-`['owsv0to10VoltInput3Minimum']`   (1-8) (1-4)  
-`<v0to10VoltInput5Minimum>`  
-`['owsv0to10VoltInput3Minimum']`   (1-8)  
-`<v0to10VoltInput6Minimum>`  
-`['owsv0to10VoltInput3Minimum']`   (1-8)  
-`<v0to10VoltInput7Minimum>`  
-`['owsv0to10VoltInput3Minimum']`   (1-8)  
-`<v0to10VoltInput8Minimum>`  
-`['owsv0to10VoltInput3Minimum']`   (1-8)
-  EDS0082
-  EDS0085
-
-- *4 to 20 Milliamp High Alarm State (1-4, 1-8)
-Milliamps*  
-`<v4to20mAInput1HighAlarmState>` (1-8) (1-4)  
-`<v4to20mAInput2HighAlarmState>` (1-8) (1-4)  
-`<v4to20mAInput3HighAlarmState>` (1-8) (1-4)  
-`<v4to20mAInput4HighAlarmState>` (1-8) (1-4)  
-`<v4to20mAInput5HighAlarmState>` (1-8)  
-`<v4to20mAInput6HighAlarmState>` (1-8)  
-`<v4to20mAInput7HighAlarmState>` (1-8)  
-`<v4to20mAInput8HighAlarmState>` (1-8)  
+- *4 to 20 Milliamp High Alarm State (1-4) or (1-8) (Milliamps)*    
+XML: `<v4to20mAInput1HighAlarmState>` (1-8) (1-4)  
+XML: `<v4to20mAInput2HighAlarmState>` (1-8) (1-4)  
+XML: `<v4to20mAInput3HighAlarmState>` (1-8) (1-4)  
+XML: `<v4to20mAInput4HighAlarmState>` (1-8) (1-4)  
+XML: `<v4to20mAInput5HighAlarmState>` (1-8)  
+XML: `<v4to20mAInput6HighAlarmState>` (1-8)  
+XML: `<v4to20mAInput7HighAlarmState>` (1-8)  
+XML: `<v4to20mAInput8HighAlarmState>` (1-8)  
   EDS0080 (1-8)  
   EDS0083 (1-4)
 
-- *4 to 20 Milliamp High Alarm Value (1-4, 1-8)
-Milliamps
-Alarms are programmed as signed integers.*  
-`<v4to20mAInput1HighAlarmValue>` (1-8) (1-4)  
-`<v4to20mAInput2HighAlarmValue>` (1-8) (1-4)  
-`<v4to20mAInput3HighAlarmValue>` (1-8) (1-4)  
-`<v4to20mAInput4HighAlarmValue>` (1-8) (1-4)  
-`<v4to20mAInput5HighAlarmValue>` (1-8)  
-`<v4to20mAInput6HighAlarmValue>` (1-8)  
-`<v4to20mAInput7HighAlarmValue>` (1-8)  
-`<v4to20mAInput8HighAlarmValue>` (1-8)  
+- *4 to 20 Milliamp High Alarm Value (1-4) or (1-8) (Milliamps)*  
+Alarms are programmed as signed integers.  
+XML: `<v4to20mAInput1HighAlarmValue>` (1-8) (1-4)  
+XML: `<v4to20mAInput2HighAlarmValue>` (1-8) (1-4)  
+XML: `<v4to20mAInput3HighAlarmValue>` (1-8) (1-4)  
+XML: `<v4to20mAInput4HighAlarmValue>` (1-8) (1-4)  
+XML: `<v4to20mAInput5HighAlarmValue>` (1-8)  
+XML: `<v4to20mAInput6HighAlarmValue>` (1-8)  
+XML: `<v4to20mAInput7HighAlarmValue>` (1-8)  
+XML: `<v4to20mAInput8HighAlarmValue>` (1-8)  
   EDS0080 (1-8)  
   EDS0083 (1-4)
 
-- *4 to 20 Milliamp High Conditional Search State (1-4, 1-8)
-Milliamps*  
-`<v4to20mAInput1HighConditionalSearchState>` (1-8) (1-4)  
-`<v4to20mAInput2HighConditionalSearchState>` (1-8) (1-4)  
-`<v4to20mAInput3HighConditionalSearchState>` (1-8) (1-4)  
-`<v4to20mAInput4HighConditionalSearchState>` (1-8) (1-4)  
-`<v4to20mAInput5HighConditionalSearchState>` (1-8)  
-`<v4to20mAInput6HighConditionalSearchState>` (1-8)  
-`<v4to20mAInput7HighConditionalSearchState>` (1-8)  
-`<v4to20mAInput8HighConditionalSearchState>` (1-8)  
+- *4 to 20 Milliamp High Conditional Search State (1-4) or (1-8) (Milliamps)*    
+XML: `<v4to20mAInput1HighConditionalSearchState>` (1-8) (1-4)  
+XML: `<v4to20mAInput2HighConditionalSearchState>` (1-8) (1-4)  
+XML: `<v4to20mAInput3HighConditionalSearchState>` (1-8) (1-4)  
+XML: `<v4to20mAInput4HighConditionalSearchState>` (1-8) (1-4)  
+XML: `<v4to20mAInput5HighConditionalSearchState>` (1-8)  
+XML: `<v4to20mAInput6HighConditionalSearchState>` (1-8)  
+XML: `<v4to20mAInput7HighConditionalSearchState>` (1-8)  
+XML: `<v4to20mAInput8HighConditionalSearchState>` (1-8)  
   EDS0080 [W]   (1-8)  
   EDS0083 [W]   (1-4)
 
-- *4 to 20 Milliamp Input Instant (1-4, 1-8)
-Milliamps*  
-`<v4to20mAInput1Instant>` (1-8) (1-4)  
-`<v4to20mAInput2Instant>` (1-8) (1-4)  
-`<v4to20mAInput3Instant>` (1-8) (1-4)  
-`<v4to20mAInput4Instant>` (1-8) (1-4)  
-`<v4to20mAInput5Instant>` (1-8)  
-`<v4to20mAInput6Instant>` (1-8)  
-`<v4to20mAInput7Instant>` (1-8)  
-`<v4to20mAInput8Instant>` (1-8)  
+- *4 to 20 Milliamp Input Instant (1-4) or (1-8) (Milliamps)*    
+XML: `<v4to20mAInput1Instant>` (1-8) (1-4)  
+XML: `<v4to20mAInput2Instant>` (1-8) (1-4)  
+XML: `<v4to20mAInput3Instant>` (1-8) (1-4)  
+XML: `<v4to20mAInput4Instant>` (1-8) (1-4)  
+XML: `<v4to20mAInput5Instant>` (1-8)  
+XML: `<v4to20mAInput6Instant>` (1-8)  
+XML: `<v4to20mAInput7Instant>` (1-8)  
+XML: `<v4to20mAInput8Instant>` (1-8)  
   EDS0080 (1-8)  
   EDS0083 (1-4)
 
-- *4 to 20 Milliamp Low Alarm State (1-4, 1-8)
-Milliamps*  
-`<v4to20mAInput1LowAlarmState>` (1-8) (1-4)  
-`<v4to20mAInput2LowAlarmState>` (1-8) (1-4)  
-`<v4to20mAInput3LowAlarmState>` (1-8) (1-4)  
-`<v4to20mAInput4LowAlarmState>` (1-8) (1-4)  
-`<v4to20mAInput5LowAlarmState>` (1-8)  
-`<v4to20mAInput6LowAlarmState>` (1-8)  
-`<v4to20mAInput7LowAlarmState>` (1-8)  
-`<v4to20mAInput8LowAlarmState>` (1-8)  
+- *4 to 20 Milliamp Low Alarm State (1-4) or (1-8) (Milliamps)*    
+XML: `<v4to20mAInput1LowAlarmState>` (1-8) (1-4)  
+XML: `<v4to20mAInput2LowAlarmState>` (1-8) (1-4)  
+XML: `<v4to20mAInput3LowAlarmState>` (1-8) (1-4)  
+XML: `<v4to20mAInput4LowAlarmState>` (1-8) (1-4)  
+XML: `<v4to20mAInput5LowAlarmState>` (1-8)  
+XML: `<v4to20mAInput6LowAlarmState>` (1-8)  
+XML: `<v4to20mAInput7LowAlarmState>` (1-8)  
+XML: `<v4to20mAInput8LowAlarmState>` (1-8)  
   EDS0080 (1-8)  
   EDS0083 (1-4)
 
-- *4 to 20 Milliamp Low Alarm Value (1-4, 1-8)
-Milliamps
-Alarms are programmed as signed integers.*  
-`<v4to20mAInput1LowAlarmValue>` (1-8) (1-4)  
-`<v4to20mAInput2LowAlarmValue>` (1-8) (1-4)  
-`<v4to20mAInput3LowAlarmValue>` (1-8) (1-4)  
-`<v4to20mAInput4LowAlarmValue>` (1-8) (1-4)  
-`<v4to20mAInput5LowAlarmValue>` (1-8)  
-`<v4to20mAInput6LowAlarmValue>` (1-8)  
-`<v4to20mAInput7LowAlarmValue>` (1-8)  
-`<v4to20mAInput8LowAlarmValue>` (1-8)
+- *4 to 20 Milliamp Low Alarm Value (1-4) or (1-8) (Milliamps)*  
+Alarms are programmed as signed integers.  
+XML: `<v4to20mAInput1LowAlarmValue>` (1-8) (1-4)  
+XML: `<v4to20mAInput2LowAlarmValue>` (1-8) (1-4)  
+XML: `<v4to20mAInput3LowAlarmValue>` (1-8) (1-4)  
+XML: `<v4to20mAInput4LowAlarmValue>` (1-8) (1-4)  
+XML: `<v4to20mAInput5LowAlarmValue>` (1-8)  
+XML: `<v4to20mAInput6LowAlarmValue>` (1-8)  
+XML: `<v4to20mAInput7LowAlarmValue>` (1-8)  
+XML: `<v4to20mAInput8LowAlarmValue>` (1-8)  
   EDS0080 (1-8) [W]  
   EDS0083 (1-4) [W]  
 
-- *4 to 20 Milliamp Low Conditional Search State (1-4, 1-8)
-Milliamps*  
-`<v4to20mAInput1LowConditionalSearchState>` (1-8) (1-4)  
-`<v4to20mAInput2LowConditionalSearchState>` (1-8) (1-4)  
-`<v4to20mAInput3LowConditionalSearchState>` (1-8) (1-4)  
-`<v4to20mAInput4LowConditionalSearchState>` (1-8) (1-4)  
-`<v4to20mAInput5LowConditionalSearchState>` (1-8)  
-`<v4to20mAInput6LowConditionalSearchState>` (1-8)  
-`<v4to20mAInput7LowConditionalSearchState>` (1-8)  
-`<v4to20mAInput8LowConditionalSearchState>` (1-8)  
+- *4 to 20 Milliamp Low Conditional Search State (1-4) or (1-8) (Milliamps)*  
+XML: `<v4to20mAInput1LowConditionalSearchState>` (1-8) (1-4)  
+XML: `<v4to20mAInput2LowConditionalSearchState>` (1-8) (1-4)  
+XML: `<v4to20mAInput3LowConditionalSearchState>` (1-8) (1-4)  
+XML: `<v4to20mAInput4LowConditionalSearchState>` (1-8) (1-4)  
+XML: `<v4to20mAInput5LowConditionalSearchState>` (1-8)  
+XML: `<v4to20mAInput6LowConditionalSearchState>` (1-8)  
+XML: `<v4to20mAInput7LowConditionalSearchState>` (1-8)  
+XML: `<v4to20mAInput8LowConditionalSearchState>` (1-8)  
   EDS0080 [W]   (1-8)  
   EDS0083 [W]   (1-4)
 
-- *4 to 20 Milliamp Input Maximum (1-4, 1-8)
-Milliamps*  
-`<v4to20mAInput1Maximum>` (1-8) (1-4)  
-`<v4to20mAInput2Maximum>` (1-8) (1-4)  
-`<v4to20mAInput3Maximum>` (1-8) (1-4)  
-`<v4to20mAInput4Maximum>` (1-8) (1-4)  
-`<v4to20mAInput5Maximum>` (1-8)  
-`<v4to20mAInput6Maximum>` (1-8)  
-`<v4to20mAInput7Maximum>` (1-8)  
-`<v4to20mAInput8Maximum>` (1-8)  
+- *4 to 20 Milliamp Input Maximum (1-4) or (1-8) (Milliamps)*  
+XML: `<v4to20mAInput1Maximum>` (1-8) (1-4)  
+XML: `<v4to20mAInput2Maximum>` (1-8) (1-4)  
+XML: `<v4to20mAInput3Maximum>` (1-8) (1-4)  
+XML: `<v4to20mAInput4Maximum>` (1-8) (1-4)  
+XML: `<v4to20mAInput5Maximum>` (1-8)  
+XML: `<v4to20mAInput6Maximum>` (1-8)  
+XML: `<v4to20mAInput7Maximum>` (1-8)  
+XML: `<v4to20mAInput8Maximum>` (1-8)  
   EDS0080 (1-8)  
   EDS0083 (1-4)
 
-- *4 to 20 Milliamp Input Minimum (1-4, 1-8)
-Milliamps*  
-`<v4to20mAInput1Minimum>` (1-8) (1-4)  
-`<v4to20mAInput2Minimum>` (1-8) (1-4)  
-`<v4to20mAInput3Minimum>` (1-8) (1-4)  
-`<v4to20mAInput4Minimum>` (1-8) (1-4)  
-`<v4to20mAInput5Minimum>` (1-8)  
-`<v4to20mAInput6Minimum>` (1-8)  
-`<v4to20mAInput7Minimum>` (1-8)  
-`<v4to20mAInput8Minimum>` (1-8)  
+- *4 to 20 Milliamp Input Minimum (1-4) or (1-8) (Milliamps)*  
+XML: `<v4to20mAInput1Minimum>` (1-8) (1-4)  
+XML: `<v4to20mAInput2Minimum>` (1-8) (1-4)  
+XML: `<v4to20mAInput3Minimum>` (1-8) (1-4)  
+XML: `<v4to20mAInput4Minimum>` (1-8) (1-4)  
+XML: `<v4to20mAInput5Minimum>` (1-8)  
+XML: `<v4to20mAInput6Minimum>` (1-8)  
+XML: `<v4to20mAInput7Minimum>` (1-8)  
+XML: `<v4to20mAInput8Minimum>` (1-8)  
   EDS0080 (1-8)  
   EDS0083 (1-4)
 
-- *Vad
-Millivolts*  
-`<Vad>`  
-`['owsVad']`  
+- *Vad (Millivolts)*    
+XML: `<Vad>`  
+State: `['owsVad']`  
   DS2438
 
 - *VCC Control*  
-`<VCCControl>`  
-`['owsVCCControl']`  
+XML: `<VCCControl>`  
+State: `['owsVCCControl']`  
   DS2450 [W]  
 
 - *Vcc Power Status*  
-`<VccPowerStatus>`  
-`['owsVccPowerStatus']`  
+XML: `<VccPowerStatus>`  
+State: `['owsVccPowerStatus']`  
   DS2408
 
-- *Vdd
-Volts*  
-`<Vdd>`  
-`['owsVdd']`  
+- *Vdd (Volts)*    
+XML: `<Vdd>`  
+State: `['owsVdd']`  
   DS2438
 
 - *Version*  
-`<Version>`  
-`['owsVersion']`  
+XML: `<Version>`  
+State: `['owsVersion']`  
   EDS0064  
   EDS0065  
   EDS0066  
@@ -1669,87 +1620,78 @@ Volts*
   EDS0085  
   EDS0090  
 
-- *Vibration High Alarm State
-(units?)*  
-`<VibrationHighAlarmState>`  
-`['owsVibrationHighAlarmState']`  
+- *Vibration High Alarm State ((units?)*    
+XML: `<VibrationHighAlarmState>`  
+State: `['owsVibrationHighAlarmState']`  
   EDS0070
 
 - *Vibration High Alarm Value
 (units?)
 Alarms are programmed as signed integers. (Min: 0 Max: 1023)*  
-`<VibrationHighAlarmValue>`  
-`['owsVibrationHighAlarmValue']`  
+XML: `<VibrationHighAlarmValue>`  
+State: `['owsVibrationHighAlarmValue']`  
   EDS0070
 
-- *Vibration High Conditional Search State
-(units?)*  
-`<VibrationHighConditionalSearchState>`  
-`['owsVibrationHighConditionalSearchState']`  
+- *Vibration High Conditional Search State (units?)*    
+XML: `<VibrationHighConditionalSearchState>`  
+State: `['owsVibrationHighConditionalSearchState']`  
   EDS0070 [W]  
 
-- *Vibration Instant
-(units?)*  
-`<VibrationInstant>`  
-`['owsVibrationInstant']`  
+- *Vibration Instant (units?)*    
+XML: `<VibrationInstant>`  
+State: `['owsVibrationInstant']`  
   EDS0070
 
-- *Vibration Low Alarm State
-(units?)*  
-`<VibrationLowAlarmState>`  
-`['owsVibrationLowAlarmState']`  
+- *Vibration Low Alarm State (units?)*    
+XML: `<VibrationLowAlarmState>`  
+State: `['owsVibrationLowAlarmState']`  
   EDS0070
 
-- *Vibration Low Alarm Value
-(units?)
-Alarms are programmed as signed integers. (Min: 0 Max: 1023)*  
-`<VibrationLowAlarmValue>`  
-`['owsVibrationLowAlarmValue']`  
+- *Vibration Low Alarm Value (units?)*  
+Alarms are programmed as signed integers. (Min: 0 Max: 1023)   
+XML: `<VibrationLowAlarmValue>`  
+State: `['owsVibrationLowAlarmValue']`  
   EDS0070
 
-- *Vibration Low Conditional Search State
-(units?)*  
-`<VibrationLowConditionalSearchState>`  
-`['owsVibrationLowConditionalSearchState']`  
+- *Vibration Low Conditional Search State (units?)*  
+XML: `<VibrationLowConditionalSearchState>`  
+State: `['owsVibrationLowConditionalSearchState']`  
   EDS0070 [W]  
 
 - *Vibration Maximum- (units?)*  
-`<VibrationMaximum>`  
-`['owsVibrationMaximum']`  
+XML: `<VibrationMaximum>`  
+State: `['owsVibrationMaximum']`  
   EDS0070
 
-- *Vibration Minimum
-(units?)*  
-`<VibrationMinimum>`  
-`['owsVibrationMinimum']`  
+- *Vibration Minimum (units?)*    
+XML: `<VibrationMinimum>`  
+State: `['owsVibrationMinimum']`  
   EDS0070
 
-- *Vibration Peak
-(units?)*  
-`<VibrationPeak>`  
-`['owsVibrationPeak']`  
+- *Vibration Peak (units?)*    
+XML: `<VibrationPeak>`  
+State: `['owsVibrationPeak']`  
   EDS0070
 
-- *Vsense
-Millivolts*  
-`<Vsense>`  
-`['owsVsense']`  
+- *Vsense (Millivolts)*    
+XML: `<Vsense>`  
+State: `['owsVsense']`  
   DS2438
 
 - *Voltage Channel (1-3)*  
-`<VoltageChannel1>`  
-`['owsVoltageChannel1']`  
-`<VoltageChannel2>`  
-`['owsVoltageChannel2']`  
-`<VoltageChannel3>`  
-`['owsVoltageChannel3']`  
+XML: `<VoltageChannel1>`  
+State: `['owsVoltageChannel1']`  
+XML: `<VoltageChannel2>`  
+State: `['owsVoltageChannel2']`  
+XML: `<VoltageChannel3>`  
+State: `['owsVoltageChannel3']`  
   OWSERVER-ENET2  
   OWServer_v2G-WiFi
 
-- *Voltage Power
-The voltage of the power supply*  
-`<VoltagePower>`  
-`['owsVoltagePower']`  
+- *Voltage Power*  
+The voltage of the power supply  
+XML: `<VoltagePower>`  
+State: `['owsVoltagePower']`  
   OWSERVER-ENET2  
   OWServer_v2G-WiFi
 
