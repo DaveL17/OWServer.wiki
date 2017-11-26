@@ -127,7 +127,7 @@ State: `['owsCalibrationValue']`
 
 - *Channel*  
 The channel location of the sensor (i.e., 1, 2, or 3). (Applies only when connected to 
-OW-SERVER-ENET2, OW-SERVER-WiFi-2G.)
+OW-SERVER-ENET2, OW-SERVER-WiFi-2G.)  
 XML: `<Channel>`  
 State: `['owsChannel']`  
   DS18B20  
@@ -312,8 +312,7 @@ State: `['owsDevicesConnectedChannel3']`
   OWSERVER-ENET2  
   OWServer_v2G-WiFi
 
-- *Dew Point*  
-Degrees centigrade  
+- *Dew Point (Degrees centigrade)*    
 XML: `<DewPoint>` -State: `['owsDewPoint']`  
   EDS0065  
   EDS0068
@@ -641,15 +640,14 @@ State: `['owsFlipFlop_A']`
   DS2406 [W]  
 
 - *Flip Flop B*  
-Setting a channel flip-flop to 0 will make the associated PIO-transistor
-conducting or on; setting the flip-flop to 1 will switch the transistor
-off, which is identical to the power-on default.  
+Setting a channel flip-flop to 0 will make the associated PIO-transistor conducting or on; setting 
+the flip-flop to 1 will switch the transistor off, which is identical to the power-on default.  
 XML: `<FlipFlop_B>`  
 State: `['owsFlipFlop_B']`  
   DS2406 [W]  
 
 - *Health*  
-Signal health of the sensor (0 - 7), higher numbers better.
+Signal health of the sensor (0 - 7), higher numbers better.  
 XML: `<Health>`  
 State: `['owsHealth']`  
   DS18B20  
@@ -824,12 +822,11 @@ XML: `<InputLevel_B>`
 State: `['owsInputLevel_B']`  
   DS2406
 
-- *LED* 
+- *LED (Boolean)* 
 The state of the LED is stored in non-volatile memory and is restored at power-up. Write to 
 LEDState, this is the actual state of the LED.
 0: Off  
 1: On  
-BOOLEAN    
 XML: `<LED>`  
 State: `['owsLED']`  
   EDS0064  
@@ -864,11 +861,10 @@ State: `['owsLEDFunction']`
   EDS0085 [W]  
   EDS0090 [W]  
 
-- *LED State*
+- *LED State (Boolean)*
 Write to this variable to control the LED. This is what the state of the  LED should be.  
 0: off  
 1: on  
-BOOLEAN  
 XML: `<LEDState>`  
 State: `['owsLEDState']`  
   EDS0064 [W]  
@@ -1620,14 +1616,14 @@ State: `['owsVersion']`
   EDS0085  
   EDS0090  
 
-- *Vibration High Alarm State ((units?)*    
+- *Vibration High Alarm State (units?)*    
 XML: `<VibrationHighAlarmState>`  
 State: `['owsVibrationHighAlarmState']`  
   EDS0070
 
-- *Vibration High Alarm Value
-(units?)
-Alarms are programmed as signed integers. (Min: 0 Max: 1023)*  
+- *Vibration High Alarm Value (units?)*  
+Alarms are programmed as signed integers.  
+Range:  Min: 0 Max: 1023   
 XML: `<VibrationHighAlarmValue>`  
 State: `['owsVibrationHighAlarmValue']`  
   EDS0070
@@ -1648,7 +1644,8 @@ State: `['owsVibrationLowAlarmState']`
   EDS0070
 
 - *Vibration Low Alarm Value (units?)*  
-Alarms are programmed as signed integers. (Min: 0 Max: 1023)   
+Alarms are programmed as signed integers.   
+Range:  Min: 0 Max: 1023  
 XML: `<VibrationLowAlarmValue>`  
 State: `['owsVibrationLowAlarmValue']`  
   EDS0070
