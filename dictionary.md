@@ -1,9 +1,3 @@
-#### Key:
-- *Name (units if applicable)*  
-XML: `<VariableName>`  
-State: `['OWServer state name']`  
-  Sensors and /or devices supporting variable.  [W if writable]
-
 Read URL: `http://IP-ADDRESS/details.xml`  
 Write URL: `http://IP-ADDRESS/devices.htm?rom=ROM-ID-NUMBER&variable=VARIABLE-NAME&value=VALUE-TO-WRITE`
    
@@ -12,18 +6,23 @@ Write URL: `http://IP-ADDRESS/devices.htm?rom=ROM-ID-NUMBER&variable=VARIABLE-NA
 fields with attributes of ‘Writable=”True”’ may be written, (e.g., XML: `<UserByte....)`  
 `VALUE` — the new decimal value to write to the 1-Wire device
 
-- *Activity Latch A*  
+#### Key:
+- *Name (units if applicable)*  
+XML: `<VariableName>`  
+State: `['OWServer state name']`  
+  Sensors and /or devices supporting variable.  [W if writable]
+
 
 | Category | Value  |
-|---|---|
-| XML | `<ActivityLatch_A>` |
-| State | `['owsActivityLatch_A']` |  
+|---:|:---|
+| *Activity Latch A* |  
+| XML | <ActivityLatch_A> |
+| State | ['owsActivityLatch_A'] |  
 | Sensors | DS2406 |
-
-- *Activity Latch B*  
-XML: `<ActivityLatch_B>`  
-State: `['owsActivityLatch_B']`  
-Sensors: DS2406
+| *Activity Latch B* |  
+| XML | <ActivityLatch_B> |  
+| State | ['owsActivityLatch_B'] |  
+| Sensors | DS2406 |
 
 - *Activity Latch Reset*  
 XML: `<ActivityLatchReset>`  
