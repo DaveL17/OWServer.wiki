@@ -4,6 +4,7 @@
 [configuration](https://github.com/DaveL17/OWServer/wiki/configuration)  
 [control pages](https://github.com/DaveL17/OWServer/wiki/control_pages)  
 [devices](https://github.com/DaveL17/OWServer/wiki/devices)  
+[dictionary](https://github.com/DaveL17/OWServer/wiki/dictionary)  
 [download](https://github.com/DaveL17/OWServer/releases)  
 [feature requests](https://github.com/DaveL17/OWServer/wiki/features_and_bugs)  
 [forum](http://forums.indigodomo.com/viewforum.php?f=150)  
