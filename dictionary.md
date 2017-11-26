@@ -13,47 +13,48 @@ State: `['OWServer state name']`
   Sensors and /or devices supporting variable.  [W if writable]
 
 
-| Category | Value  |
+|   |    |
 |---:|:---|
-| *Activity Latch A* |  
-| XML | <ActivityLatch_A> |
-| State | ['owsActivityLatch_A'] |  
+| *Activity Latch A* |
+| XML | `<ActivityLatch_A>` |
+| State | `['owsActivityLatch_A']` |  
 | Sensors | DS2406 |
+| Notes: | |
 | *Activity Latch B* |  
-| XML | <ActivityLatch_B> |  
-| State | ['owsActivityLatch_B'] |  
+| XML | `<ActivityLatch_B>` |  
+| State | `['owsActivityLatch_B']` |  
 | Sensors | DS2406 |
-
-- *Activity Latch Reset*  
-XML: `<ActivityLatchReset>`  
-State: `['owsActivityLatchReset']`  
-Sensors: DS2406 [W]  
-
-- *Barometric Pressure (Hg)*  
-XML: `<BarometricPressureHg>`  
-State: `['owsBarometricPressureHg']`  
-Sensors: EDS0066, EDS0068
-
-- *Barometric Pressure High Alarm State (Hg)*  
-XML: `<BarometricPressureHgHighAlarmState>`  
-State: `['owsBarometricPressureHgHighAlarmState']`  
-Sensors: EDS0066, EDS0068
-
-- *Barometric Pressure High Alarm Value (Hg)*  
-Alarms are programmed as signed integers.
-XML: `<BarometricPressureHgHighAlarmValue>`  
-State: `['owsBarometricPressureHgHighAlarmValue']`  
-Sensors: EDS0066 [W], EDS0068 [W]  
-
-- *Barometric Pressure High Conditional Search State (Hg)*  
-XML: `<BarometricPressureHgHighConditionalSearchState>`  
-State: `['owsBarometricPressureHgHighConditionalSearchState']`  
-Sensors: EDS0066 [W], EDS0068 [W]  
-
-- *Barometric Pressure Low Alarm State (Hg)*  
-XML: `<BarometricPressureHgLowAlarmState>`  
-State: `['owsBarometricPressureHgLowAlarmState']`  
-Sensors: EDS0066, EDS0068
+| Notes: | |
+| *Activity Latch Reset* |
+|XML | `<ActivityLatchReset>` |
+|State | `['owsActivityLatchReset']` |
+|Sensors | DS2406 [W] |
+| Notes: | |
+| *Barometric Pressure* | (Hg) |
+| XML | `<BarometricPressureHg>` |
+| State | `['owsBarometricPressureHg']` |
+| Sensors | EDS0066, EDS0068 |
+| Notes: | |
+| *Barometric Pressure High Alarm State* | (Hg) |
+| XML | `<BarometricPressureHgHighAlarmState>` |
+| State | `['owsBarometricPressureHgHighAlarmState']` |
+| Sensors | EDS0066, EDS0068 |
+| Notes: | |
+| *Barometric Pressure High Alarm Value* | (Hg) |
+| XML | `<BarometricPressureHgHighAlarmValue>` |
+| State | `['owsBarometricPressureHgHighAlarmValue']` |
+| Sensors | EDS0066 [W], EDS0068 [W] |
+| Notes: | Alarms are programmed as signed integers. |
+| *Barometric Pressure High Conditional Search State* | (Hg) |
+| XML | `<BarometricPressureHgHighConditionalSearchState>` |  
+| State | `['owsBarometricPressureHgHighConditionalSearchState']` |  
+| Sensors | EDS0066 [W], EDS0068 [W]  |
+| Notes: | |
+| *Barometric Pressure Low Alarm State* | (Hg) |  
+| XML | `<BarometricPressureHgLowAlarmState>` |  
+| State | `['owsBarometricPressureHgLowAlarmState']` |  
+| Sensors | EDS0066, EDS0068 |
+| Notes: | |
 
 - *Barometric Pressure Low Alarm Value (Hg)*  
 Alarms are programmed as signed integers.  
