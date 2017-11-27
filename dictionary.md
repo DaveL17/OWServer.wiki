@@ -268,169 +268,53 @@ Sensors and /or devices supporting variable.[W if writable]
 | Sensors: | EDS0090 [W] |
 | Notes: | |
 | *Discrete IO Input State* |
-| XML | `<DiscreteIO1InputState>` |
-| XML | `<DiscreteIO2InputState>` |
-| XML | `<DiscreteIO3InputState>` |
-| XML | `<DiscreteIO4InputState>` |
-| XML | `<DiscreteIO5InputState>` |
-| XML | `<DiscreteIO6InputState>` |
-| XML | `<DiscreteIO7InputState>` |
-| XML | `<DiscreteIO8InputState>` |
-| State | `['owsDiscreteIO1InputState']` |
-| State | `['owsDiscreteIO2InputState']` |
-| State | `['owsDiscreteIO3InputState']` |
-| State | `['owsDiscreteIO4InputState']` |
-| State | `['owsDiscreteIO5InputState']` |
-| State | `['owsDiscreteIO6InputState']` |
-| State | `['owsDiscreteIO7InputState']` |
-| State | `['owsDiscreteIO8InputState']` |
+| XML | `<DiscreteIO1InputState>`<br>`<DiscreteIO2InputState>`<br>`<DiscreteIO3InputState>`<br>`<DiscreteIO4InputState>`<br>`<DiscreteIO5InputState>`<br>`<DiscreteIO6InputState>`<br>`<DiscreteIO7InputState>`<br>`<DiscreteIO8InputState>` |
+| State | `['owsDiscreteIO1InputState']`<br>`['owsDiscreteIO2InputState']`<br>`['owsDiscreteIO3InputState']`<br>`['owsDiscreteIO4InputState']`<br>`['owsDiscreteIO5InputState']`<br>`['owsDiscreteIO6InputState']`<br>`['owsDiscreteIO7InputState']`<br>`['owsDiscreteIO8InputState']` |
 | Sensors: | EDS0090 |
 | Notes: | |
 | *Discrete IO Low Alarm State* |
-| XML | `<DiscreteIO1LowAlarmState>` |
-| XML | `<DiscreteIO2LowAlarmState>` |
-| XML | `<DiscreteIO3LowAlarmState>` |
-| XML | `<DiscreteIO4LowAlarmState>` |
-| XML | `<DiscreteIO5LowAlarmState>` |
-| XML | `<DiscreteIO6LowAlarmState>` |
-| XML | `<DiscreteIO7LowAlarmState>` |
-| XML | `<DiscreteIO8LowAlarmState>` |
-| State | `['owsDiscreteIO1LowAlarmState']` |
-| State | `['owsDiscreteIO2LowAlarmState']` |
-| State | `['owsDiscreteIO3LowAlarmState']` |
-| State | `['owsDiscreteIO4LowAlarmState']` |
-| State | `['owsDiscreteIO5LowAlarmState']` |
-| State | `['owsDiscreteIO6LowAlarmState']` |
-| State | `['owsDiscreteIO7LowAlarmState']` |
-| State | `['owsDiscreteIO8LowAlarmState']` |
+| XML | `<DiscreteIO1LowAlarmState>`<br>`<DiscreteIO2LowAlarmState>`<br>`<DiscreteIO3LowAlarmState>`<br>`<DiscreteIO4LowAlarmState>`<br>`<DiscreteIO5LowAlarmState>`<br>`<DiscreteIO6LowAlarmState>`<br>`<DiscreteIO7LowAlarmState>`<br>`<DiscreteIO8LowAlarmState>` |
+| State | `['owsDiscreteIO1LowAlarmState']`<br>`['owsDiscreteIO2LowAlarmState']`<br>`['owsDiscreteIO3LowAlarmState']`<br>`['owsDiscreteIO4LowAlarmState']`<br>`['owsDiscreteIO5LowAlarmState']`<br>`['owsDiscreteIO6LowAlarmState']`<br>`['owsDiscreteIO7LowAlarmState']`<br>`['owsDiscreteIO8LowAlarmState']` |
 | Sensors: | EDS0090 |
 | Notes: | |
 | *Discrete IO Low Alarm Value* |
-| XML | `<DiscreteIO1LowAlarmValue>` |
-| XML | `<DiscreteIO2LowAlarmValue>` |
-| XML | `<DiscreteIO3LowAlarmValue>` |
-| XML | `<DiscreteIO4LowAlarmValue>` |
-| XML | `<DiscreteIO5LowAlarmValue>` |
-| XML | `<DiscreteIO6LowAlarmValue>` |
-| XML | `<DiscreteIO7LowAlarmValue>` |
-| XML | `<DiscreteIO8LowAlarmValue>` |
-| State | `['owsDiscreteIO1LowAlarmValue']` |
-| State | `['owsDiscreteIO2LowAlarmValue']` |
-| State | `['owsDiscreteIO3LowAlarmValue']` |
-| State | `['owsDiscreteIO4LowAlarmValue']` |
-| State | `['owsDiscreteIO5LowAlarmValue']` |
-| State | `['owsDiscreteIO6LowAlarmValue']` |
-| State | `['owsDiscreteIO7LowAlarmValue']` |
-| State | `['owsDiscreteIO8LowAlarmValue']` |
+| XML | `<DiscreteIO1LowAlarmValue>`<br>`<DiscreteIO2LowAlarmValue>`<br>`<DiscreteIO3LowAlarmValue>`<br>`<DiscreteIO4LowAlarmValue>`<br>`<DiscreteIO5LowAlarmValue>`<br>`<DiscreteIO6LowAlarmValue>`<br>`<DiscreteIO7LowAlarmValue>`<br>`<DiscreteIO8LowAlarmValue>` |
+| State | `['owsDiscreteIO1LowAlarmValue']`<br>`['owsDiscreteIO2LowAlarmValue']`<br>`['owsDiscreteIO3LowAlarmValue']`<br>`['owsDiscreteIO4LowAlarmValue']`<br>`['owsDiscreteIO5LowAlarmValue']`<br>`['owsDiscreteIO6LowAlarmValue']`<br>`['owsDiscreteIO7LowAlarmValue']`<br>`['owsDiscreteIO8LowAlarmValue']` |
 | Sensors: | EDS0090 [W] |
 | Notes: | Alarms are programmed as signed integers. |
 | *Discrete IO Low Conditional Search State* |
-| XML | `<DiscreteIO1LowConditionalSearchState>` |
-| XML | `<DiscreteIO2LowConditionalSearchState>` |
-| XML | `<DiscreteIO3LowConditionalSearchState>` |
-| XML | `<DiscreteIO4LowConditionalSearchState>` |
-| XML | `<DiscreteIO5LowConditionalSearchState>` |
-| XML | `<DiscreteIO6LowConditionalSearchState>` |
-| XML | `<DiscreteIO7LowConditionalSearchState>` |
-| XML | `<DiscreteIO8LowConditionalSearchState>` |
-| State | `['owsDiscreteIO1LowConditionalSearchState']` |
-| State | `['owsDiscreteIO2LowConditionalSearchState']` |
-| State | `['owsDiscreteIO3LowConditionalSearchState']` |
-| State | `['owsDiscreteIO4LowConditionalSearchState']` |
-| State | `['owsDiscreteIO5LowConditionalSearchState']` |
-| State | `['owsDiscreteIO6LowConditionalSearchState']` |
-| State | `['owsDiscreteIO7LowConditionalSearchState']` |
-| State | `['owsDiscreteIO8LowConditionalSearchState']` |
+| XML | `<DiscreteIO1LowConditionalSearchState>`<br>`<DiscreteIO2LowConditionalSearchState>`<br>`<DiscreteIO3LowConditionalSearchState>`<br>`<DiscreteIO4LowConditionalSearchState>`<br>`<DiscreteIO5LowConditionalSearchState>`<br>`<DiscreteIO6LowConditionalSearchState>`<br>`<DiscreteIO7LowConditionalSearchState>`<br>`<DiscreteIO8LowConditionalSearchState>` |
+| State | `['owsDiscreteIO1LowConditionalSearchState']`<br>`['owsDiscreteIO2LowConditionalSearchState']`<br>`['owsDiscreteIO3LowConditionalSearchState']`<br>`['owsDiscreteIO4LowConditionalSearchState']`<br>`['owsDiscreteIO5LowConditionalSearchState']`<br>`['owsDiscreteIO6LowConditionalSearchState']`<br>`['owsDiscreteIO7LowConditionalSearchState']`<br>`['owsDiscreteIO8LowConditionalSearchState']` |
 | Sensors: | EDS0090 [W] |
 | Notes: | |
 | *Discrete IO Output State* |
-| XML | `<DiscreteIO1OutputState>` |
-| XML | `<DiscreteIO2OutputState>` |
-| XML | `<DiscreteIO3OutputState>` |
-| XML | `<DiscreteIO4OutputState>` |
-| XML | `<DiscreteIO5OutputState>` |
-| XML | `<DiscreteIO6OutputState>` |
-| XML | `<DiscreteIO7OutputState>` |
-| XML | `<DiscreteIO8OutputState>` |
-| State | `['owsDiscreteIO1OutputState']` |
-| State | `['owsDiscreteIO2OutputState']` |
-| State | `['owsDiscreteIO3OutputState']` |
-| State | `['owsDiscreteIO4OutputState']` |
-| State | `['owsDiscreteIO5OutputState']` |
-| State | `['owsDiscreteIO6OutputState']` |
-| State | `['owsDiscreteIO7OutputState']` |
-| State | `['owsDiscreteIO8OutputState']` |
+| XML | `<DiscreteIO1OutputState>`<br>`<DiscreteIO2OutputState>`<br>`<DiscreteIO3OutputState>`<br>`<DiscreteIO4OutputState>`<br>`<DiscreteIO5OutputState>`<br>`<DiscreteIO6OutputState>`<br>`<DiscreteIO7OutputState>`<br>`<DiscreteIO8OutputState>` |
+| State | `['owsDiscreteIO1OutputState']`<br>`['owsDiscreteIO2OutputState']`<br>`['owsDiscreteIO3OutputState']`<br>`['owsDiscreteIO4OutputState']`<br>`['owsDiscreteIO5OutputState']`<br>`['owsDiscreteIO6OutputState']`<br>`['owsDiscreteIO7OutputState']`<br>`['owsDiscreteIO8OutputState']` |
 | Sensors: | EDS0090 [W] |
 | Notes: | |
 | *Discrete IO Output Value* |
-| XML | `<DiscreteIO1OutputValue>` |
-| XML | `<DiscreteIO2OutputValue>` |
-| XML | `<DiscreteIO3OutputValue>` |
-| XML | `<DiscreteIO4OutputValue>` |
-| XML | `<DiscreteIO5OutputValue>` |
-| XML | `<DiscreteIO6OutputValue>` |
-| XML | `<DiscreteIO7OutputValue>` |
-| XML | `<DiscreteIO8OutputValue>` |
-| State | `['owsDiscreteIO1OutputValue']` |
-| State | `['owsDiscreteIO2OutputValue']` |
-| State | `['owsDiscreteIO3OutputValue']` |
-| State | `['owsDiscreteIO4OutputValue']` |
-| State | `['owsDiscreteIO5OutputValue']` |
-| State | `['owsDiscreteIO6OutputValue']` |
-| State | `['owsDiscreteIO7OutputValue']` |
-| State | `['owsDiscreteIO8OutputValue']` |
+| XML | `<DiscreteIO1OutputValue>`<br>`<DiscreteIO2OutputValue>`<br>`<DiscreteIO3OutputValue>`<br>`<DiscreteIO4OutputValue>`<br>`<DiscreteIO5OutputValue>`<br>`<DiscreteIO6OutputValue>`<br>`<DiscreteIO7OutputValue>`<br>`<DiscreteIO8OutputValue>` |
+| State | `['owsDiscreteIO1OutputValue']`<br>`['owsDiscreteIO2OutputValue']`<br>`['owsDiscreteIO3OutputValue']`<br>`['owsDiscreteIO4OutputValue']`<br>`['owsDiscreteIO5OutputValue']`<br>`['owsDiscreteIO6OutputValue']`<br>`['owsDiscreteIO7OutputValue']`<br>`['owsDiscreteIO8OutputValue']` |
 | Sensors: | EDS0090 |
 | Notes: | |
 | *Discrete IO PulldownState* |
-| XML | `<DiscreteIO1PulldownState>` |
-| XML | `<DiscreteIO2PulldownState>` |
-| XML | `<DiscreteIO3PulldownState>` |
-| XML | `<DiscreteIO4PulldownState>` |
-| XML | `<DiscreteIO5PulldownState>` |
-| XML | `<DiscreteIO6PulldownState>` |
-| XML | `<DiscreteIO7PulldownState>` |
-| XML | `<DiscreteIO8PulldownState>` |
-| State | `['owsDiscreteIO1PulldownState']` |
-| State | `['owsDiscreteIO2PulldownState']` |
-| State | `['owsDiscreteIO3PulldownState']` |
-| State | `['owsDiscreteIO4PulldownState']` |
-| State | `['owsDiscreteIO5PulldownState']` |
-| State | `['owsDiscreteIO6PulldownState']` |
-| State | `['owsDiscreteIO7PulldownState']` |
-| State | `['owsDiscreteIO8PulldownState']` |
+| XML | `<DiscreteIO1PulldownState>`<br>`<DiscreteIO2PulldownState>`<br>`<DiscreteIO3PulldownState>`<br>`<DiscreteIO4PulldownState>`<br>`<DiscreteIO5PulldownState>`<br>`<DiscreteIO6PulldownState>`<br>`<DiscreteIO7PulldownState>`<br>`<DiscreteIO8PulldownState>` |
+| State | `['owsDiscreteIO1PulldownState']`<br>`['owsDiscreteIO2PulldownState']`<br>`['owsDiscreteIO3PulldownState']`<br>`['owsDiscreteIO4PulldownState']`<br>`['owsDiscreteIO5PulldownState']`<br>`['owsDiscreteIO6PulldownState']`<br>`['owsDiscreteIO7PulldownState']`<br>`['owsDiscreteIO8PulldownState']` |
 | Sensors: | EDS0090 [W] |
 | Notes: | |
 | *Discrete IO Pulldown Value* |
-| XML | `<DiscreteIO1PulldownValue>` |
-| XML | `<DiscreteIO2PulldownValue>` |
-| XML | `<DiscreteIO3PulldownValue>` |
-| XML | `<DiscreteIO4PulldownValue>` |
-| XML | `<DiscreteIO5PulldownValue>` |
-| XML | `<DiscreteIO6PulldownValue>` |
-| XML | `<DiscreteIO7PulldownValue>` |
-| XML | `<DiscreteIO8PulldownValue>` |
-| State | `['owsDiscreteIO1PulldownValue']` |
-| State | `['owsDiscreteIO2PulldownValue']` |
-| State | `['owsDiscreteIO3PulldownValue']` |
-| State | `['owsDiscreteIO4PulldownValue']` |
-| State | `['owsDiscreteIO5PulldownValue']` |
-| State | `['owsDiscreteIO6PulldownValue']` |
-| State | `['owsDiscreteIO7PulldownValue']` |
-| State | `['owsDiscreteIO8PulldownValue']` |
+| XML | `<DiscreteIO1PulldownValue>`<br>`<DiscreteIO2PulldownValue>`<br>`<DiscreteIO3PulldownValue>`<br>`<DiscreteIO4PulldownValue>`<br>`<DiscreteIO5PulldownValue>`<br>`<DiscreteIO6PulldownValue>`<br>`<DiscreteIO7PulldownValue>`<br>`<DiscreteIO8PulldownValue>` |
+| State | `['owsDiscreteIO1PulldownValue']`<br>`['owsDiscreteIO2PulldownValue']`<br>`['owsDiscreteIO3PulldownValue']`<br>`['owsDiscreteIO4PulldownValue']`<br>`['owsDiscreteIO5PulldownValue']`<br>`['owsDiscreteIO6PulldownValue']`<br>`['owsDiscreteIO7PulldownValue']`<br>`['owsDiscreteIO8PulldownValue']` |
 | Sensors: | EDS0090 |
 | Notes: | |
 | *Discrete IO Pulse Counter* |
-| XML | `<DiscreteIO1PulseCounter>` |
-| XML | `<DiscreteIO2PulseCounter>` |
-| State | `['owsDiscreteIO1PulseCounter']` |
-| State | `['owsDiscreteIO2PulseCounter']` |
+| XML | `<DiscreteIO1PulseCounter>`<br>`<DiscreteIO2PulseCounter>` |
+| State | `['owsDiscreteIO1PulseCounter']`<br>`['owsDiscreteIO2PulseCounter']` |
 | Sensors: | EDS0090 |
 | Notes: | |
 | *Discrete IO Pulse Counter Reset* |
-| XML | `<DiscreteIO1PulseCounterReset>` |
-| XML | `<DiscreteIO2PulseCounterReset>` |
-| State | `['owsDiscreteIO1PulseCounterReset']` |
-| State | `['owsDiscreteIO2PulseCounterReset']` |
+| XML | `<DiscreteIO1PulseCounterReset>`<br>`<DiscreteIO2PulseCounterReset>` |
+| State | `['owsDiscreteIO1PulseCounterReset']`<br>`['owsDiscreteIO2PulseCounterReset']` |
 | Sensors: | EDS0090 |
 | Notes: | |
 | *Family* |
@@ -821,225 +705,89 @@ Sensors and /or devices supporting variable.[W if writable]
 | Notes: | |
 | *0 to 10 Volt Input High Alarm State (1-4) or (1-8) (Volts)* |
 | XML | `<v0to10VoltInput1HighAlarmState>`<br>`<v0to10VoltInput2HighAlarmState>`<br>`<v0to10VoltInput3HighAlarmState>`<br>`<v0to10VoltInput4HighAlarmState>`<br>`<v0to10VoltInput5HighAlarmState>`<br>`<v0to10VoltInput6HighAlarmState>`<br>`<v0to10VoltInput7HighAlarmState>`<br>`<v0to10VoltInput8HighAlarmState>` |
-| State | `['owsv0to10VoltInput1HighAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput2HighAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3HighAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3HighAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3HighAlarmState']` (1-8)<br>`['owsv0to10VoltInput3HighAlarmState']` (1-8)<br>`['owsv0to10VoltInput3HighAlarmState']` (1-8)<br>`['owsv0to10VoltInput3HighAlarmState']` (1-8)
+| State | `['owsv0to10VoltInput1HighAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput2HighAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3HighAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput4HighAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput5HighAlarmState']` (1-8)<br>`['owsv0to10VoltInput6HighAlarmState']` (1-8)<br>`['owsv0to10VoltInput7HighAlarmState']` (1-8)<br>`['owsv0to10VoltInput8HighAlarmState']` (1-8)
 | Sensors: | EDS0082<br>EDS0085 |
 | Notes: | |
 | *0 to 10 Volt Input High Alarm Value (1-4) or (1-8)* |
 | XML | `<v0to10VoltInput1HighAlarmValue>`<br>`<v0to10VoltInput2HighAlarmValue>`<br>`<v0to10VoltInput3HighAlarmValue>`<br>`<v0to10VoltInput4HighAlarmValue>`<br>`<v0to10VoltInput5HighAlarmValue>`<br>`<v0to10VoltInput6HighAlarmValue>`<br>`<v0to10VoltInput7HighAlarmValue>`<br>`<v0to10VoltInput8HighAlarmValue>` |
-| State | `['owsv0to10VoltInput1HighAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput2HighAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput3HighAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput3HighAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput3HighAlarmValue']` (1-8)<br>`['owsv0to10VoltInput3HighAlarmValue']` (1-8)<br>`['owsv0to10VoltInput3HighAlarmValue']` (1-8)<br>`['owsv0to10VoltInput3HighAlarmValue']` (1-8)
+| State | `['owsv0to10VoltInput1HighAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput2HighAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput3HighAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput4HighAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput5HighAlarmValue']` (1-8)<br>`['owsv0to10VoltInput6HighAlarmValue']` (1-8)<br>`['owsv0to10VoltInput7HighAlarmValue']` (1-8)<br>`['owsv0to10VoltInput8HighAlarmValue']` (1-8)
 | Sensors: | EDS0082 [W], EDS0085 [W] |
 | Notes: | Alarms are programmed as signed integers. |
 | *0 to 10 Volt Input High Conditional Search State (1-4) or (1-8) (Volts)* |
 | XML | `<v0to10VoltInput1HighConditionalSearchState>`<br>`<v0to10VoltInput2HighConditionalSearchState>`<br>`<v0to10VoltInput3HighConditionalSearchState>`<br>`<v0to10VoltInput4HighConditionalSearchState>`<br>`<v0to10VoltInput5HighConditionalSearchState>`<br>`<v0to10VoltInput6HighConditionalSearchState>`<br>`<v0to10VoltInput7HighConditionalSearchState>`<br>`<v0to10VoltInput8HighConditionalSearchState>`
-| State | `['owsv0to10VoltInput1HighConditionalSearchState']` (1-8) (1-4)<br>`['owsv0to10VoltInput2HighConditionalSearchState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3HighConditionalSearchState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3HighConditionalSearchState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3HighConditionalSearchState']` (1-8)<br>`['owsv0to10VoltInput3HighConditionalSearchState']` (1-8)<br>`['owsv0to10VoltInput3HighConditionalSearchState']` (1-8)<br>`['owsv0to10VoltInput3HighConditionalSearchState']` (1-8)
+| State | `['owsv0to10VoltInput1HighConditionalSearchState']` (1-8) (1-4)<br>`['owsv0to10VoltInput2HighConditionalSearchState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3HighConditionalSearchState']` (1-8) (1-4)<br>`['owsv0to10VoltInput4HighConditionalSearchState']` (1-8) (1-4)<br>`['owsv0to10VoltInput5HighConditionalSearchState']` (1-8)<br>`['owsv0to10VoltInput6HighConditionalSearchState']` (1-8)<br>`['owsv0to10VoltInput7HighConditionalSearchState']` (1-8)<br>`['owsv0to10VoltInput8HighConditionalSearchState']` (1-8)
 | Sensors: | EDS0082 [W], EDS0085 [W] |
 | Notes: | |
 | *0 to 10 Volt Input Low Alarm State (1-4) or (1-8)* |
 | XML | `<v0to10VoltInput1LowAlarmState>`<br>`<v0to10VoltInput2LowAlarmState>`<br>`<v0to10VoltInput3LowAlarmState>`<br>`<v0to10VoltInput4LowAlarmState>`<br>`<v0to10VoltInput5LowAlarmState>`<br>`<v0to10VoltInput6LowAlarmState>`<br>`<v0to10VoltInput7LowAlarmState>`<br>`<v0to10VoltInput8LowAlarmState>`
-| State | `['owsv0to10VoltInput1LowAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput2LowAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3LowAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3LowAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3LowAlarmState']` (1-8)<br>`['owsv0to10VoltInput3LowAlarmState']` (1-8)<br>`['owsv0to10VoltInput3LowAlarmState']` (1-8)<br>`['owsv0to10VoltInput3LowAlarmState']` (1-8)
+| State | `['owsv0to10VoltInput1LowAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput2LowAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3LowAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput4LowAlarmState']` (1-8) (1-4)<br>`['owsv0to10VoltInput5LowAlarmState']` (1-8)<br>`['owsv0to10VoltInput6LowAlarmState']` (1-8)<br>`['owsv0to10VoltInput7LowAlarmState']` (1-8)<br>`['owsv0to10VoltInput8LowAlarmState']` (1-8)
 | Sensors: | EDS0082, EDS0085 |
 | Notes: | |
 | *0 to 10 Volt Input Low Alarm Value (1-4) or (1-8) (Volts)*
 | XML | `<v0to10VoltInput1LowAlarmValue>`<br>`<v0to10VoltInput2LowAlarmValue>`<br>`<v0to10VoltInput3LowAlarmValue>`<br>`<v0to10VoltInput4LowAlarmValue>`<br>`<v0to10VoltInput5LowAlarmValue>`<br>`<v0to10VoltInput6LowAlarmValue>`<br>`<v0to10VoltInput7LowAlarmValue>`<br>`<v0to10VoltInput8LowAlarmValue>` |
-| State | `['owsv0to10VoltInput1LowAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput2LowAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput3LowAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput3LowAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput3LowAlarmValue']` (1-8)<br>`['owsv0to10VoltInput3LowAlarmValue']` (1-8)<br>`['owsv0to10VoltInput3LowAlarmValue']` (1-8)<br>`['owsv0to10VoltInput3LowAlarmValue']` (1-8)
-| Sensors: | EDS0082 [W]
-EDS0085 [W]
-Alarms are programmed as signed integers.
-| Notes: | |
-| *0 to 10 Volt Input Low Conditional Search State (1-4) or (1-8) (Volts)* |
-| XML | `<v0to10VoltInput1LowConditionalSearchState>` |
-| XML | `<v0to10VoltInput2LowConditionalSearchState>` |
-| XML | `<v0to10VoltInput3LowConditionalSearchState>` |
-| XML | `<v0to10VoltInput4LowConditionalSearchState>` |
-| XML | `<v0to10VoltInput5LowConditionalSearchState>` |
-| XML | `<v0to10VoltInput6LowConditionalSearchState>` |
-| XML | `<v0to10VoltInput7LowConditionalSearchState>` |
-| XML | `<v0to10VoltInput8LowConditionalSearchState>` |
-| State | `['owsv0to10VoltInput1LowConditionalSearchState']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput2LowConditionalSearchState']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput3LowConditionalSearchState']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput3LowConditionalSearchState']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput3LowConditionalSearchState']` (1-8)
-| State | `['owsv0to10VoltInput3LowConditionalSearchState']` (1-8)
-| State | `['owsv0to10VoltInput3LowConditionalSearchState']` (1-8)
-| State | `['owsv0to10VoltInput3LowConditionalSearchState']` (1-8)
-| Sensors: | EDS0082 [W]
-EDS0085 [W]
+| State | `['owsv0to10VoltInput1LowAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput2LowAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput3LowAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput4LowAlarmValue']` (1-8) (1-4)<br>`['owsv0to10VoltInput5LowAlarmValue']` (1-8)<br>`['owsv0to10VoltInput6LowAlarmValue']` (1-8)<br>`['owsv0to10VoltInput7LowAlarmValue']` (1-8)<br>`['owsv0to10VoltInput8LowAlarmValue']` (1-8)
+| Sensors: | EDS0082 [W], EDS0085 [W] |
+| Notes: | Alarms are programmed as signed integers. |
+| *0 to 10 Volt Input Low Conditional Search State (1-4) or (1-8) (Volts)* | |
+| XML | `<v0to10VoltInput1LowConditionalSearchState>`<br>`<v0to10VoltInput2LowConditionalSearchState>`<br>`<v0to10VoltInput3LowConditionalSearchState>`<br>`<v0to10VoltInput4LowConditionalSearchState>`<br>`<v0to10VoltInput5LowConditionalSearchState>`<br>`<v0to10VoltInput6LowConditionalSearchState>`<br>`<v0to10VoltInput7LowConditionalSearchState>`<br>`<v0to10VoltInput8LowConditionalSearchState>` |
+| State | `['owsv0to10VoltInput1LowConditionalSearchState']` (1-8) (1-4)<br>`['owsv0to10VoltInput2LowConditionalSearchState']` (1-8) (1-4)<br>`['owsv0to10VoltInput3LowConditionalSearchState']` (1-8) (1-4)<br>`['owsv0to10VoltInput4LowConditionalSearchState']` (1-8) (1-4)<br>`['owsv0to10VoltInput5LowConditionalSearchState']` (1-8)<br>`['owsv0to10VoltInput6LowConditionalSearchState']` (1-8)<br>`['owsv0to10VoltInput7LowConditionalSearchState']` (1-8)<br>`['owsv0to10VoltInput8LowConditionalSearchState']` (1-8)
+| Sensors: | EDS0082 [W], EDS0085 [W] |
 | Notes: | |
 | *0 to 10 Volt Input Instant (1-4) or (1-8) (Volts)* |
-| XML | `<v0to10VoltInput1Instant>` |
-| XML | `<v0to10VoltInput2Instant>` |
-| XML | `<v0to10VoltInput3Instant>` |
-| XML | `<v0to10VoltInput4Instant>` |
-| XML | `<v0to10VoltInput5Instant>` |
-| XML | `<v0to10VoltInput6Instant>` |
-| XML | `<v0to10VoltInput7Instant>` |
-| XML | `<v0to10VoltInput8Instant>` |
-| State | `['owsv0to10VoltInput1Instant']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput2Instant']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput3Instant']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput3Instant']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput3Instant']` (1-8)
-| State | `['owsv0to10VoltInput3Instant']` (1-8)
-| State | `['owsv0to10VoltInput3Instant']` (1-8)
-| State | `['owsv0to10VoltInput3Instant']` (1-8)
-| Sensors: | EDS0082
-EDS0085
+| XML | `<v0to10VoltInput1Instant>`<br>`<v0to10VoltInput2Instant>`<br>`<v0to10VoltInput3Instant>`<br>`<v0to10VoltInput4Instant>`<br>`<v0to10VoltInput5Instant>`<br>`<v0to10VoltInput6Instant>`<br>`<v0to10VoltInput7Instant>`<br>`<v0to10VoltInput8Instant>` |
+| State | `['owsv0to10VoltInput1Instant']` (1-8) (1-4)<br>`['owsv0to10VoltInput2Instant']` (1-8) (1-4)<br>`['owsv0to10VoltInput3Instant']` (1-8) (1-4)<br>`['owsv0to10VoltInput4Instant']` (1-8) (1-4)<br>`['owsv0to10VoltInput5Instant']` (1-8)<br>`['owsv0to10VoltInput6Instant']` (1-8)<br>`['owsv0to10VoltInput7Instant']` (1-8)<br>`['owsv0to10VoltInput8Instant']` (1-8)
+| Sensors: | EDS0082, EDS0085 |
 | Notes: | |
 | *0 to 10 Volt Input Maximum (1-4) or (1-8) (Volts)* |
-| XML | `<v0to10VoltInput1Maximum>` |
-| XML | `<v0to10VoltInput2Maximum>` |
-| XML | `<v0to10VoltInput3Maximum>` |
-| XML | `<v0to10VoltInput4Maximum>` |
-| XML | `<v0to10VoltInput5Maximum>` |
-| XML | `<v0to10VoltInput6Maximum>` |
-| XML | `<v0to10VoltInput7Maximum>` |
-| XML | `<v0to10VoltInput8Maximum>` |
-| State | `['owsv0to10VoltInput1Maximum']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput2Maximum']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput3Maximum']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput3Maximum']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput3Maximum']` (1-8)
-| State | `['owsv0to10VoltInput3Maximum']` (1-8)
-| State | `['owsv0to10VoltInput3Maximum']` (1-8)
-| State | `['owsv0to10VoltInput3Maximum']` (1-8)
-| Sensors: | EDS0082
-EDS0085
+| XML | `<v0to10VoltInput1Maximum>`<br>`<v0to10VoltInput2Maximum>`<br>`<v0to10VoltInput3Maximum>`<br>`<v0to10VoltInput4Maximum>`<br>`<v0to10VoltInput5Maximum>`<br>`<v0to10VoltInput6Maximum>`<br>`<v0to10VoltInput7Maximum>`<br>`<v0to10VoltInput8Maximum>` |
+| State | `['owsv0to10VoltInput1Maximum']` (1-8) (1-4)<br>`['owsv0to10VoltInput2Maximum']` (1-8) (1-4)<br>`['owsv0to10VoltInput3Maximum']` (1-8) (1-4)<br>`['owsv0to10VoltInput4Maximum']` (1-8) (1-4)<br>`['owsv0to10VoltInput5Maximum']` (1-8)<br>`['owsv0to10VoltInput6Maximum']` (1-8)<br>`['owsv0to10VoltInput7Maximum']` (1-8)<br>`['owsv0to10VoltInput8Maximum']` (1-8)
+| Sensors: | EDS0082, EDS0085 |
 | Notes: | |
 | *0 to 10 Volt Input Minimum (1-4) or (1-8) (Volts)* |
-| XML | `<v0to10VoltInput1Minimum>` |
-| XML | `<v0to10VoltInput2Minimum>` |
-| XML | `<v0to10VoltInput3Minimum>` |
-| XML | `<v0to10VoltInput4Minimum>` |
-| XML | `<v0to10VoltInput5Minimum>` |
-| XML | `<v0to10VoltInput6Minimum>` |
-| XML | `<v0to10VoltInput7Minimum>` |
-| XML | `<v0to10VoltInput8Minimum>` |
-| State | `['owsv0to10VoltInput1Minimum']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput2Minimum']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput3Minimum']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput3Minimum']` (1-8) (1-4)
-| State | `['owsv0to10VoltInput3Minimum']` (1-8)
-| State | `['owsv0to10VoltInput3Minimum']` (1-8)
-| State | `['owsv0to10VoltInput3Minimum']` (1-8)
-| State | `['owsv0to10VoltInput3Minimum']` (1-8)
-| Sensors: | EDS0082
-EDS0085
+| XML | `<v0to10VoltInput1Minimum>`<br>`<v0to10VoltInput2Minimum>`<br>`<v0to10VoltInput3Minimum>`<br>`<v0to10VoltInput4Minimum>`<br>`<v0to10VoltInput5Minimum>`<br>`<v0to10VoltInput6Minimum>`<br>`<v0to10VoltInput7Minimum>`<br>`<v0to10VoltInput8Minimum>` |
+| State | `['owsv0to10VoltInput1Minimum']` (1-8) (1-4)<br>`['owsv0to10VoltInput2Minimum']` (1-8) (1-4)<br>`['owsv0to10VoltInput3Minimum']` (1-8) (1-4)<br>`['owsv0to10VoltInput4Minimum']` (1-8) (1-4)<br>`['owsv0to10VoltInput5Minimum']` (1-8)<br>`['owsv0to10VoltInput6Minimum']` (1-8)<br>`['owsv0to10VoltInput7Minimum']` (1-8)<br>`['owsv0to10VoltInput8Minimum']` (1-8)
+| Sensors: | EDS0082, EDS0085 |
 | Notes: | |
 | *4 to 20 Milliamp High Alarm State (1-4) or (1-8) (Milliamps)* |
-| XML | `<v4to20mAInput1HighAlarmState>` (1-8) (1-4)
-| XML | `<v4to20mAInput2HighAlarmState>` (1-8) (1-4)
-| XML | `<v4to20mAInput3HighAlarmState>` (1-8) (1-4)
-| XML | `<v4to20mAInput4HighAlarmState>` (1-8) (1-4)
-| XML | `<v4to20mAInput5HighAlarmState>` (1-8)
-| XML | `<v4to20mAInput6HighAlarmState>` (1-8)
-| XML | `<v4to20mAInput7HighAlarmState>` (1-8)
-| XML | `<v4to20mAInput8HighAlarmState>` (1-8)
-| Sensors: | EDS0080 (1-8)
-EDS0083 (1-4)
+| XML | `<v4to20mAInput1HighAlarmState>` (1-8) (1-4)<br>`<v4to20mAInput2HighAlarmState>` (1-8) (1-4)<br>`<v4to20mAInput3HighAlarmState>` (1-8) (1-4)<br>`<v4to20mAInput4HighAlarmState>` (1-8) (1-4)<br>`<v4to20mAInput5HighAlarmState>` (1-8)<br>`<v4to20mAInput6HighAlarmState>` (1-8)<br>`<v4to20mAInput7HighAlarmState>` (1-8)<br>`<v4to20mAInput8HighAlarmState>` (1-8)
+| Sensors: | EDS0080 (1-8), EDS0083 (1-4) |
 | Notes: | |
 | *4 to 20 Milliamp High Alarm Value (1-4) or (1-8) (Milliamps)* |
-| XML | `<v4to20mAInput1HighAlarmValue>` (1-8) (1-4)
-| XML | `<v4to20mAInput2HighAlarmValue>` (1-8) (1-4)
-| XML | `<v4to20mAInput3HighAlarmValue>` (1-8) (1-4)
-| XML | `<v4to20mAInput4HighAlarmValue>` (1-8) (1-4)
-| XML | `<v4to20mAInput5HighAlarmValue>` (1-8)
-| XML | `<v4to20mAInput6HighAlarmValue>` (1-8)
-| XML | `<v4to20mAInput7HighAlarmValue>` (1-8)
-| XML | `<v4to20mAInput8HighAlarmValue>` (1-8)
-| Sensors: | EDS0080 (1-8)
-EDS0083 (1-4)
-Alarms are programmed as signed integers.
-| Notes: | |
+| XML | `<v4to20mAInput1HighAlarmValue>` (1-8) (1-4)<br>`<v4to20mAInput2HighAlarmValue>` (1-8) (1-4)<br>`<v4to20mAInput3HighAlarmValue>` (1-8) (1-4)<br>`<v4to20mAInput4HighAlarmValue>` (1-8) (1-4)<br>`<v4to20mAInput5HighAlarmValue>` (1-8)<br>`<v4to20mAInput6HighAlarmValue>` (1-8)<br>`<v4to20mAInput7HighAlarmValue>` (1-8)<br>`<v4to20mAInput8HighAlarmValue>` (1-8)
+| Sensors: | EDS0080 (1-8), EDS0083 (1-4) |
+| Notes: | Alarms are programmed as signed integers. |
 | *4 to 20 Milliamp High Conditional Search State (1-4) or (1-8) (Milliamps)* |
-| XML | `<v4to20mAInput1HighConditionalSearchState>` (1-8) (1-4)
-| XML | `<v4to20mAInput2HighConditionalSearchState>` (1-8) (1-4)
-| XML | `<v4to20mAInput3HighConditionalSearchState>` (1-8) (1-4)
-| XML | `<v4to20mAInput4HighConditionalSearchState>` (1-8) (1-4)
-| XML | `<v4to20mAInput5HighConditionalSearchState>` (1-8)
-| XML | `<v4to20mAInput6HighConditionalSearchState>` (1-8)
-| XML | `<v4to20mAInput7HighConditionalSearchState>` (1-8)
-| XML | `<v4to20mAInput8HighConditionalSearchState>` (1-8)
-| Sensors: | EDS0080 [W] (1-8)
-EDS0083 [W] (1-4)
+| XML | `<v4to20mAInput1HighConditionalSearchState>` (1-8) (1-4)<br>`<v4to20mAInput2HighConditionalSearchState>` (1-8) (1-4)<br>`<v4to20mAInput3HighConditionalSearchState>` (1-8) (1-4)<br>`<v4to20mAInput4HighConditionalSearchState>` (1-8) (1-4)<br>`<v4to20mAInput5HighConditionalSearchState>` (1-8)<br>`<v4to20mAInput6HighConditionalSearchState>` (1-8)<br>`<v4to20mAInput7HighConditionalSearchState>` (1-8)<br>`<v4to20mAInput8HighConditionalSearchState>` (1-8)
+| Sensors: | EDS0080 [W] (1-8), EDS0083 [W] (1-4) |
 | Notes: | |
 | *4 to 20 Milliamp Input Instant (1-4) or (1-8) (Milliamps)* |
-| XML | `<v4to20mAInput1Instant>` (1-8) (1-4)
-| XML | `<v4to20mAInput2Instant>` (1-8) (1-4)
-| XML | `<v4to20mAInput3Instant>` (1-8) (1-4)
-| XML | `<v4to20mAInput4Instant>` (1-8) (1-4)
-| XML | `<v4to20mAInput5Instant>` (1-8)
-| XML | `<v4to20mAInput6Instant>` (1-8)
-| XML | `<v4to20mAInput7Instant>` (1-8)
-| XML | `<v4to20mAInput8Instant>` (1-8)
-| Sensors: | EDS0080 (1-8)
-EDS0083 (1-4)
+| XML | `<v4to20mAInput1Instant>` (1-8) (1-4)<br>`<v4to20mAInput2Instant>` (1-8) (1-4)<br>`<v4to20mAInput3Instant>` (1-8) (1-4)<br>`<v4to20mAInput4Instant>` (1-8) (1-4)<br>`<v4to20mAInput5Instant>` (1-8)<br>`<v4to20mAInput6Instant>` (1-8)<br>`<v4to20mAInput7Instant>` (1-8)<br>`<v4to20mAInput8Instant>` (1-8)
+| Sensors: | EDS0080 (1-8), EDS0083 (1-4) |
 | Notes: | |
 | *4 to 20 Milliamp Low Alarm State (1-4) or (1-8) (Milliamps)* |
-| XML | `<v4to20mAInput1LowAlarmState>` (1-8) (1-4)
-| XML | `<v4to20mAInput2LowAlarmState>` (1-8) (1-4)
-| XML | `<v4to20mAInput3LowAlarmState>` (1-8) (1-4)
-| XML | `<v4to20mAInput4LowAlarmState>` (1-8) (1-4)
-| XML | `<v4to20mAInput5LowAlarmState>` (1-8)
-| XML | `<v4to20mAInput6LowAlarmState>` (1-8)
-| XML | `<v4to20mAInput7LowAlarmState>` (1-8)
-| XML | `<v4to20mAInput8LowAlarmState>` (1-8)
-| Sensors: | EDS0080 (1-8)
-EDS0083 (1-4)
+| XML | `<v4to20mAInput1LowAlarmState>` (1-8) (1-4)<br>`<v4to20mAInput2LowAlarmState>` (1-8) (1-4)<br>`<v4to20mAInput3LowAlarmState>` (1-8) (1-4)<br>`<v4to20mAInput4LowAlarmState>` (1-8) (1-4)<br>`<v4to20mAInput5LowAlarmState>` (1-8)<br>`<v4to20mAInput6LowAlarmState>` (1-8)<br>`<v4to20mAInput7LowAlarmState>` (1-8)<br>`<v4to20mAInput8LowAlarmState>` (1-8)
+| Sensors: | EDS0080 (1-8), EDS0083 (1-4) |
 | Notes: | |
 | *4 to 20 Milliamp Low Alarm Value (1-4) or (1-8) (Milliamps)* |
-| XML | `<v4to20mAInput1LowAlarmValue>` (1-8) (1-4)
-| XML | `<v4to20mAInput2LowAlarmValue>` (1-8) (1-4)
-| XML | `<v4to20mAInput3LowAlarmValue>` (1-8) (1-4)
-| XML | `<v4to20mAInput4LowAlarmValue>` (1-8) (1-4)
-| XML | `<v4to20mAInput5LowAlarmValue>` (1-8)
-| XML | `<v4to20mAInput6LowAlarmValue>` (1-8)
-| XML | `<v4to20mAInput7LowAlarmValue>` (1-8)
-| XML | `<v4to20mAInput8LowAlarmValue>` (1-8)
-| Sensors: | EDS0080 (1-8) [W]
-EDS0083 (1-4) [W]
-Alarms are programmed as signed integers.
-| Notes: | |
+| XML | `<v4to20mAInput1LowAlarmValue>` (1-8) (1-4)<br>`<v4to20mAInput2LowAlarmValue>` (1-8) (1-4)<br>`<v4to20mAInput3LowAlarmValue>` (1-8) (1-4)<br>`<v4to20mAInput4LowAlarmValue>` (1-8) (1-4)<br>`<v4to20mAInput5LowAlarmValue>` (1-8)<br>`<v4to20mAInput6LowAlarmValue>` (1-8)<br>`<v4to20mAInput7LowAlarmValue>` (1-8)<br>`<v4to20mAInput8LowAlarmValue>` (1-8)
+| Sensors: | EDS0080 (1-8) [W], EDS0083 (1-4) [W] |
+| Notes: | Alarms are programmed as signed integers. |
 | *4 to 20 Milliamp Low Conditional Search State (1-4) or (1-8) (Milliamps)* |
-| XML | `<v4to20mAInput1LowConditionalSearchState>` (1-8) (1-4)
-| XML | `<v4to20mAInput2LowConditionalSearchState>` (1-8) (1-4)
-| XML | `<v4to20mAInput3LowConditionalSearchState>` (1-8) (1-4)
-| XML | `<v4to20mAInput4LowConditionalSearchState>` (1-8) (1-4)
-| XML | `<v4to20mAInput5LowConditionalSearchState>` (1-8)
-| XML | `<v4to20mAInput6LowConditionalSearchState>` (1-8)
-| XML | `<v4to20mAInput7LowConditionalSearchState>` (1-8)
-| XML | `<v4to20mAInput8LowConditionalSearchState>` (1-8)
-| Sensors: | EDS0080 [W] (1-8)
-EDS0083 [W] (1-4)
+| XML | `<v4to20mAInput1LowConditionalSearchState>` (1-8) (1-4)<br>`<v4to20mAInput2LowConditionalSearchState>` (1-8) (1-4)<br>`<v4to20mAInput3LowConditionalSearchState>` (1-8) (1-4)<br>`<v4to20mAInput4LowConditionalSearchState>` (1-8) (1-4)<br>`<v4to20mAInput5LowConditionalSearchState>` (1-8)<br>`<v4to20mAInput6LowConditionalSearchState>` (1-8)<br>`<v4to20mAInput7LowConditionalSearchState>` (1-8)<br>`<v4to20mAInput8LowConditionalSearchState>` (1-8)
+| Sensors: | EDS0080 [W] (1-8), EDS0083 [W] (1-4) |
 | Notes: | |
 | *4 to 20 Milliamp Input Maximum (1-4) or (1-8) (Milliamps)* |
-| XML | `<v4to20mAInput1Maximum>` (1-8) (1-4)
-| XML | `<v4to20mAInput2Maximum>` (1-8) (1-4)
-| XML | `<v4to20mAInput3Maximum>` (1-8) (1-4)
-| XML | `<v4to20mAInput4Maximum>` (1-8) (1-4)
-| XML | `<v4to20mAInput5Maximum>` (1-8)
-| XML | `<v4to20mAInput6Maximum>` (1-8)
-| XML | `<v4to20mAInput7Maximum>` (1-8)
-| XML | `<v4to20mAInput8Maximum>` (1-8)
-| Sensors: | EDS0080 (1-8)
-EDS0083 (1-4)
+| XML | `<v4to20mAInput1Maximum>` (1-8) (1-4)<br>`<v4to20mAInput2Maximum>` (1-8) (1-4)<br>`<v4to20mAInput3Maximum>` (1-8) (1-4)<br>`<v4to20mAInput4Maximum>` (1-8) (1-4)<br>`<v4to20mAInput5Maximum>` (1-8)<br>`<v4to20mAInput6Maximum>` (1-8)<br>`<v4to20mAInput7Maximum>` (1-8)<br>`<v4to20mAInput8Maximum>` (1-8)
+| Sensors: | EDS0080 (1-8), EDS0083 (1-4) |
 | Notes: | |
 | *4 to 20 Milliamp Input Minimum (1-4) or (1-8) (Milliamps)* |
-| XML | `<v4to20mAInput1Minimum>` (1-8) (1-4)
-| XML | `<v4to20mAInput2Minimum>` (1-8) (1-4)
-| XML | `<v4to20mAInput3Minimum>` (1-8) (1-4)
-| XML | `<v4to20mAInput4Minimum>` (1-8) (1-4)
-| XML | `<v4to20mAInput5Minimum>` (1-8)
-| XML | `<v4to20mAInput6Minimum>` (1-8)
-| XML | `<v4to20mAInput7Minimum>` (1-8)
-| XML | `<v4to20mAInput8Minimum>` (1-8)
-| Sensors: | EDS0080 (1-8)
-EDS0083 (1-4)
+| XML | `<v4to20mAInput1Minimum>` (1-8) (1-4)<br>`<v4to20mAInput2Minimum>` (1-8) (1-4)<br>`<v4to20mAInput3Minimum>` (1-8) (1-4)<br>`<v4to20mAInput4Minimum>` (1-8) (1-4)<br>`<v4to20mAInput5Minimum>` (1-8)<br>`<v4to20mAInput6Minimum>` (1-8)<br>`<v4to20mAInput7Minimum>` (1-8)<br>`<v4to20mAInput8Minimum>` (1-8)
+| Sensors: | EDS0080 (1-8), EDS0083 (1-4) |
 | Notes: | |
 | *Vad (Millivolts)* |
 | XML | `<Vad>` |
 | State | `['owsVad']` |
-| Sensors: | DS2438
+| Sensors: | DS2438 |
 | Notes: | |
 | *VCC Control* |
 | XML | `<VCCControl>` |
@@ -1049,86 +797,74 @@ EDS0083 (1-4)
 | *Vcc Power Status* |
 | XML | `<VccPowerStatus>` |
 | State | `['owsVccPowerStatus']` |
-| Sensors: | DS2408
+| Sensors: | DS2408 |
 | Notes: | |
 | *Vdd (Volts)* |
 | XML | `<Vdd>` |
 | State | `['owsVdd']` |
-| Sensors: | DS2438
+| Sensors: | DS2438 |
 | Notes: | |
 | *Version* |
 | XML | `<Version>` |
 | State | `['owsVersion']` |
-| Sensors: | EDS0064
-EDS0065
-EDS0066
-EDS0067
-EDS0068
-EDS0070
-EDS0071
-EDS0080
-EDS0082
-EDS0085
-EDS0090
+| Sensors: | EDS0064, EDS0065, EDS0066, EDS0067, EDS0068, EDS0070, EDS0071, EDS0080, EDS0082, EDS0085, EDS0090 |
 | Notes: | |
 | *Vibration High Alarm State (units?)* |
 | XML | `<VibrationHighAlarmState>` |
 | State | `['owsVibrationHighAlarmState']` |
-| Sensors: | EDS0070
+| Sensors: | EDS0070 |
 | Notes: | |
 | *Vibration High Alarm Value (units?)* |
-Range:Min: 0 Max: 1023 
+| Range | Min: 0 Max: 1023 | 
 | XML | `<VibrationHighAlarmValue>` |
 | State | `['owsVibrationHighAlarmValue']` |
-| Sensors: | EDS0070
-Alarms are programmed as signed integers.
-| Notes: | |
+| Sensors: | EDS0070 |
+| Notes: | Alarms are programmed as signed integers. |
 | *Vibration High Conditional Search State (units?)* |
 | XML | `<VibrationHighConditionalSearchState>` |
 | State | `['owsVibrationHighConditionalSearchState']` |
-| Sensors: | EDS0070 [W]
+| Sensors: | EDS0070 [W] |
 | Notes: | |
 | *Vibration Instant (units?)* |
 | XML | `<VibrationInstant>` |
 | State | `['owsVibrationInstant']` |
-| Sensors: | EDS0070
+| Sensors: | EDS0070 |
 | Notes: | |
 | *Vibration Low Alarm State (units?)* |
 | XML | `<VibrationLowAlarmState>` |
 | State | `['owsVibrationLowAlarmState']` |
-| Sensors: | EDS0070
+| Sensors: | EDS0070 |
 | Notes: | |
 | *Vibration Low Alarm Value (units?)* |
-Range:Min: 0 Max: 1023
+| Range | Min: 0 Max: 1023 |
 | XML | `<VibrationLowAlarmValue>` |
 | State | `['owsVibrationLowAlarmValue']` |
-| Sensors: | EDS0070
-Alarms are programmed as signed integers. 
-| Notes: | |
+| Sensors: | EDS0070  |
+| Notes: | Alarms are programmed as signed integers. |
 | *Vibration Low Conditional Search State (units?)* |
 | XML | `<VibrationLowConditionalSearchState>` |
 | State | `['owsVibrationLowConditionalSearchState']` |
-| Sensors: | EDS0070 [W]
+| Sensors: | EDS0070 [W] |
 | Notes: | |
 | *Vibration Maximum- (units?)* |
 | XML | `<VibrationMaximum>` |
 | State | `['owsVibrationMaximum']` |
-| Sensors: | EDS0070
+| Sensors: | EDS0070 |
 | Notes: | |
 | *Vibration Minimum (units?)* |
 | XML | `<VibrationMinimum>` |
 | State | `['owsVibrationMinimum']` |
-| Sensors: | EDS0070
+| Sensors: | EDS0070 |
 | Notes: | |
 | *Vibration Peak (units?)* |
 | XML | `<VibrationPeak>` |
 | State | `['owsVibrationPeak']` |
-| Sensors: | EDS0070
+| Sensors: | EDS0070 |
 | Notes: | |
 | *Vsense (Millivolts)* |
 | XML | `<Vsense>` |
 | State | `['owsVsense']` |
-| Sensors: | DS2438
+| Sensors: | DS2438 |
 | Notes: | |
 | *Voltage Channel (1-3)* |
 | XML | `<VoltageChannel1>` |
@@ -1137,15 +873,13 @@ Alarms are programmed as signed integers.
 | State | `['owsVoltageChannel2']` |
 | XML | `<VoltageChannel3>` |
 | State | `['owsVoltageChannel3']` |
-| Sensors: | OWSERVER-ENET2
-OWServer_v2G-WiFi
+| Sensors: | OWSERVER-ENET2, OWServer_v2G-WiFi |
 | Notes: | |
 | *Voltage Power* |
 | XML | `<VoltagePower>` |
 | State | `['owsVoltagePower']` |
-| Sensors: | OWSERVER-ENET2
-OWServer_v2G-WiFi
-The voltage of the power supply
+| Sensors: | OWSERVER-ENET2, OWServer_v2G-WiFi |
+| Notes: | The voltage of the power supply |
 
 - *HA7Net:*
 Under development.
