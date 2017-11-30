@@ -2,7 +2,6 @@
 [actions](https://github.com/DaveL17/OWServer/wiki/actions)  
 [bug reports](https://github.com/DaveL17/OWServer/wiki/features_and_bugs)  
 [configuration](https://github.com/DaveL17/OWServer/wiki/configuration)  
-[control pages](https://github.com/DaveL17/OWServer/wiki/control_pages)  
 [devices](https://github.com/DaveL17/OWServer/wiki/devices)  
 [dictionary](https://github.com/DaveL17/OWServer/wiki/dictionary)  
 [download](https://github.com/DaveL17/OWServer/releases)  
