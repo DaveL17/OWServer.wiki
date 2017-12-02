@@ -16,11 +16,10 @@ alarm value) is both desirable and possible with the OWServer Sensor
 Command Framework. There are essentially three ways that you can 
 accomplish this:
 
-1) You can use the OWServer Plugin Settings Menu to initiate a one-
-time command to a sensor. From the Plugin Settings Menu select 
-Send Command to 1-Wire Device. A dialog box will appear that 
-will facilitate the operation. You will need to know four pieces 
-of information:
+1) You can use the OWServer Plugin Settings Menu to initiate a one-time 
+command to a sensor. From the Plugin Settings Menu select Send Command 
+to 1-Wire Device. A dialog box will appear that will facilitate the 
+operation. You will need to know four pieces of information:
 
     1) the IP address of the server where the sensor resides,  
     1) the ROM ID address of the sensor itself,  

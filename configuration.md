@@ -7,15 +7,15 @@ these in turn.
 ![Plugin Configuration Dialog](img/img_pluginConfigDialog.png)
 
 - *Server Settings*  
-  The OWServer Plugin is designed to automatically detect your OWS as 
-long as it’s installed on your network in a place where Indigo can 
-see it (if you have more than one server, the plugin should be able 
-to detect all of them.) To enable automatic detection, tick the Auto 
-Detect Servers? checkbox. This will invoke a process whereby the 
-plugin will call-out to your network and ask all OWS servers to 
-identify themselves. If this operation is successful, the plugin 
-will automatically manage communication with all of your server 
-instances. If you add an additional server to your network, the 
+  The OWServer Plugin is designed to automatically detect your EDS 
+server as long as it’s installed on your network in a place where 
+Indigo can  see it (if you have more than one server, the plugin 
+should be able to detect all of them.) To enable automatic detection, 
+tick the Auto Detect Servers? checkbox. This will invoke a process 
+whereby the plugin will call-out to your network and ask all OWS 
+servers to identify themselves. If this operation is successful, 
+the plugin will automatically manage communication with all of your 
+server instances. If you add an additional server to your network, the 
 plugin is designed to automatically make it available. If for some 
 reason the automatic detection is unsuccessful, or if you’d rather 
 manually identify your servers, you can enter the IP address(es) of 

@@ -7,8 +7,11 @@ the use of Arduino boards for example, but these sensors are not
 necessarily compatible with the OWS. Your safest bet is to refer 
 to the EDS website which lists all of the the sensors that the 
 OWS officially supports. Fortunately, the OWServer Plugin supports 
-many device types natively within the Indigo environment. Each 
-device type has a custom-tailored configuration dialog that 
+many device types natively within the Indigo environment. 
+
+![Sensors Supported by the Plugin](img/img_supportedDevices.png)
+
+Each device type has a custom-tailored configuration dialog that 
 contains settings specific to the OWS implementation for that 
 individual type of sensor. As usual, we start by creating a new 
 Indigo device, selecting OWServer as the Device Type. Next, select 
@@ -40,16 +43,18 @@ Presently, the plugin contains functionality for many 1-Wire devices
 including:
 
 - *EDS 1-Wire Server (OW-SERVER-ENET 1, 2 and WiFi)*  
-There is an OWServer Plugin device type that represents OWS units. 
+There is an OWServer Plugin device type that represents OWS server units. 
 By creating a Server Device and selecting the relevant IP address, 
 you will be presented with a device that shows information regarding 
 the server itself including health, power, number of connected 
 sensors and so on. One use for a Server Device type is to help 
 identify communication errors on your network. Each server reports 
 device communication errors—separately by communication channel if 
-so equipped—which can help isolate trouble. If you see owsDataErrors 
-or owsDataErrorsChannelx, these are errors in your 1-Wire network, 
+so equipped—which can help isolate trouble. If you see `owsDataErrors` 
+or `owsDataErrorsChannelx`, these are errors in your 1-Wire network, 
 not in the plugin or the communication between the plugin and the OWS.
+A low number of 1-wire network errors are fairly normal and can be
+safely ignored. 
 
 - *Dallas DS18B20 Temperature Sensor*  
 ![DS18B20](img/img_ds18b20.png)
