@@ -51,16 +51,16 @@ from configuration dialog boxes, but they are writeable from several
 other places via the OWServer Sensor Command Framework (see 
 Communicating Directly with 1-Wire Devices.)
 
-
-    pluginId = com.fogbert.indigoplugin.OWServer  
-    plugin = indigo.server.getPlugin(pluginId)  
-    props = {"server": "10.0.1.2",  
-             "romId": "5D000003C74F4528",  
-             "variable": "clearAlarms",
-             "value": "0"}  
-    if plugin.isEnabled():  
-        plugin.executeAction("sendToServerAction", props)
-
+```python
+pluginId = com.fogbert.indigoplugin.OWServer
+plugin = indigo.server.getPlugin(pluginId)
+props = {"server": "10.0.1.2", 
+         "romId": "5D000003C74F4528", 
+         "variable": "clearAlarms", 
+         "value": "0"}
+if plugin.isEnabled():
+    plugin.executeAction("sendToServerAction", props)
+```
 
 - *Activity Latch Reset*  
 [Possible Values: 0, 1] - Resets the Activity Latch. Writing a 1 to 
