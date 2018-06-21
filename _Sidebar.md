@@ -10,6 +10,7 @@
 [faqs](https://github.com/DaveL17/OWServer/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/OWServer/wiki/installation)  
 [menu items](https://github.com/DaveL17/OWServer/wiki/menu_items)  
+[privacy](https://github.com/DaveL17/OWServer/wiki/privacy)  
 [requirements](https://github.com/DaveL17/OWServer/wiki/requirements)  
 [scripting](https://github.com/DaveL17/OWServer/wiki/scripting)  
 [triggers](https://github.com/DaveL17/OWServer/wiki/triggers)  
