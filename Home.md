@@ -1,4 +1,4 @@
-![OWServer Plugin Logo](img/img_OWServerLogo.png)
+![OWServer Plugin Logo](img/img_owserver_logo.png)
 
 The OWServer Plugin for the Indigo Home Control Server (Indigo) is 
 used to provide a bridge between the OW-SERVER line of products from 

@@ -1,6 +1,6 @@
 There are many functions that can be accessed through the OWServer 
 Plugin Menu.
-![Plugin Menu Items](img/img_pluginMenuItems.png)
+![Plugin Menu Items](img/img_plugin_menu_items.png)
 
 - *Enable/Disable*  
   Depending on the state of the plugin, either option will allow you

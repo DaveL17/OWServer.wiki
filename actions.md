@@ -1,6 +1,6 @@
 There are two action items defined within the plugin:
 
-![Plugin Action Items](img/img_pluginActionItems.png)
+![Plugin Action Items](img/img_plugin_action_items.png)
 
 - *Refresh All Sensors*  
 Select the Refresh All Sensors Action Item to cause every 1-Wire 

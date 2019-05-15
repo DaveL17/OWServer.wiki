@@ -4,7 +4,7 @@ sections: Server Settings, Display Settings, Plugin Update
 Notification Settings, and Debug Settings. Let’s look at each of 
 these in turn.
 
-![Plugin Configuration Dialog](img/img_pluginConfigDialog.png)
+![Plugin Configuration Dialog](img/img_plugin_config_dialog.png)
 
 - *Server Settings*  
   The OWServer Plugin is designed to automatically detect your EDS 

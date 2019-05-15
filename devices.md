@@ -9,7 +9,7 @@ to the EDS website which lists all of the the sensors that the
 OWS officially supports. Fortunately, the OWServer Plugin supports 
 many device types natively within the Indigo environment. 
 
-![Sensors Supported by the Plugin](img/img_supportedDevices.png)
+![Sensors Supported by the Plugin](img/img_supported_devices.png)
 
 Each device type has a custom-tailored configuration dialog that 
 contains settings specific to the OWS implementation for that 
