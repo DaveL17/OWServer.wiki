@@ -1,5 +1,5 @@
 There are many functions that can be accessed through the OWServer 
-Plugin Menu.
+Plugin Menu.  
 ![Plugin Menu Items](img/img_plugin_menu_items.png)
 
 - *Enable/Disable*  
@@ -25,7 +25,7 @@ not need to use this option.
 
 - *Configure*  
   Selecting the configure menu option will cause the [plugin 
-configuration](configuration.md) dialog to open. 
+configuration](https://github.com/DaveL17/OWServer/wiki/configuration) dialog to open. 
 
 - *Enable/Disable All OWServer Devices*  
   Selecting either of these two menu items will turn communication on 
