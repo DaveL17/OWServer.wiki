@@ -6,7 +6,7 @@ these in turn.
 
 ![Plugin Configuration Dialog](img/img_plugin_config_dialog.png)
 
-- *Server Settings*  
+#### *Server Settings*  
   The OWServer Plugin is designed to automatically detect your EDS 
 server as long as it’s installed on your network in a place where 
 Indigo can  see it (if you have more than one server, the plugin 
@@ -38,7 +38,7 @@ wait forever either. Select your preferred wait time in the Server
 Timeout drop-down menu. This will close the socket that has been 
 opened to the OWS if it doesn’t reply by the chosen timeout.
 
-- *Display Settings*  
+#### *Display Settings*  
   OWServer Plugin Display Settings control how information is visually 
 displayed throughout Indigo. First, select whether you prefer 
 temperatures to be displayed in Fahrenheit or Celsius using the 
@@ -53,14 +53,6 @@ Results Logging checkbox. Checking this box will minimize the number
 of messages sent to the log; however, occasional general messages 
 and all error messages will still be displayed.
 
-- *Plugin Update Notifications*  
-  If you would like to be notified via email when updates to the 
-plugin become available, tick the box next to Email Plugin Update 
-Notifications and enter a valid email address. Note: this requires 
-that you also have Indigo configured to send email messages as the 
-plugin interfaces with that facility rather than sending emails on 
-its own. I won’t know what information you enter here (I don’t 
-collect any information on your use of the plugin whatsoever) unless 
-you send it to me in a debug log for troubleshooting purposes. This 
-communication occurs solely between your Indigo installation and your 
-email provider.
+##### Debugging (optional)
+  Use this menu to control the types of logging messages the
+  plugin will print to the Indigo Events Log.

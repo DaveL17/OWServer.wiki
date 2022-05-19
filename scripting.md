@@ -1,5 +1,5 @@
-This plugin is designed to work with Indigo 6.0 and above and is 
-therefore compatible with Python 2.6. I will do my best to account 
+This plugin is designed to work with Indigo 2022.1 and above and is 
+therefore compatible with Python 3.10. I will do my best to account 
 for other implementations where possible, but sometimes I will not 
 be able to do that when it would cause a loss of functionality or 
 break existing frameworks. I will also work to continue to keep 
