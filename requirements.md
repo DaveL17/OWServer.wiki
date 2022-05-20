@@ -3,12 +3,12 @@
   versions of the resources listed below, but I will do my best to keep on top of any changes to 
   macOS or Indigo that might affect the plugin's operation going forward.
 
-| Resource | Version                                                                                                                                        |
-|:--------:|------------------------------------------------------------------------------------------------------------------------------------------------|
-|  Indigo  | The plugin requires Indigo 2022.1. It is not compatible with prior versions of Indigo.  Legacy versions of the plugin are available on GitHub. |
-| Internet | The plugin requires LAN/WAN access to obtain sensor data.                                                                                      |
-|  macOS   | High Sierra (10.13) or later.                                                                                                                  |
-|  Python  | The plugin requires v3.10.                                                                                                                     |
+| Resource | Version                                                                                              |
+|:--------:|------------------------------------------------------------------------------------------------------|
+|  Indigo  | The plugin currently requires Indigo 2022.1+. Legacy versions of the plugin are available on GitHub. |
+| Internet | The plugin requires LAN/WAN access.                                                                  |                                                              
+|  macOS   | High Sierra (10.13) or later. While earlier versions of macOS may work, they are not guaranteed.     |
+|  Python  | The plugin requires Python v3.10.                                                                    |
 
 #### Framework
   The framework of the entire plugin as it relates to Indigo is very 
