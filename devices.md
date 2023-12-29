@@ -34,7 +34,9 @@ errors—separately by communication channel if so equipped—which can help iso
 `owsDataErrorsChannelx`, these are errors in your 1-Wire network, not in the plugin or the communication between the
 plugin and the OWS. A low number of 1-wire network errors are fairly normal and can be safely ignored.
 
-- *Dallas DS18B20 Temperature Sensor* ![DS18B20](img/img_ds18b20.png) The DS18B20 is a simple 9-bit to 12-bit
+- *Dallas DS18B20 Temperature Sensor*  
+![DS18B20](img/img_ds18b20.png)  
+The DS18B20 is a simple 9-bit to 12-bit
 temperature sensor. It reports little beyond temperature. Select the relevant IP address from the Server IP drop-down
 menu. Likewise, select the relevant ROM ID for your sensor using the Sensor ID drop-down menu. Lastly, you can set an
 optional temperature offset to account for the possibility that your sensor isn’t reporting temperature accurately. In
@@ -48,7 +50,9 @@ box, but they are writeable from several other places via the OWServer Sensor Co
 Because the sensor reports little beyond temperature, there is no need to provide any alternatives for a Primary Sensor
 Value (unlike most of the other devices below.)
 
-- *Dallas DS18S20 Temperature Sensor* ![DS18S20](img/img_ds18s20.png) The DS18S20 is a simple temperature sensor. It
+- *Dallas DS18S20 Temperature Sensor*  
+![DS18S20](img/img_ds18s20.png)  
+The DS18S20 is a simple temperature sensor. It
 reports little beyond temperature. Select the relevant IP address from the Server IP drop-down menu. Likewise, select
 the relevant ROM ID for your sensor using the Sensor ID drop-down menu. Lastly, you can set an optional temperature
 offset to account for the possibility that your sensor isn’t reporting temperature accurately. In most cases, you won’t
@@ -62,7 +66,9 @@ from several other places via the OWServer Sensor Command Framework. More on tha
 little beyond temperature, there is no need to provide any alternatives for a Primary Sensor Value (unlike most of the
 other devices below.)
 
-- *Dallas DS2406 Dual Switch Plus Memory* ![DS2406](img/img_ds2406.png) The DS2406 is a dual switch that also contains a
+- *Dallas DS2406 Dual Switch Plus Memory*  
+![DS2406](img/img_ds2406.png)  
+The DS2406 is a dual switch that also contains a
 memory function. The DS2406 Dual Addressable Switch Plus Memory offers a simple way to remotely control a pair of open
 drain transistors and to monitor the logic level at each transistor’s output via the 1-Wire bus for closed loop control.
 The sensor reports several pieces of information about the states of the transistors in the form of Input Level, Flip
@@ -73,7 +79,9 @@ Select the relevant IP address from the Server IP drop-down menu. Likewise, sele
 using the Sensor ID drop-down menu. There are a couple options for Primary Sensor Value: Input A or Input B. There are
 settings to set the operational state of the Flip Flop A and Flip Flop B—to either off (the default) or on (conducting.)
 
-- *Dallas DS2408 8-Channel Addressable Switch* ![DS2408](img/img_ds2408.png) The DS2408 is an 8-channel, Programmable
+- *Dallas DS2408 8-Channel Addressable Switch*  
+![DS2408](img/img_ds2408.png)  
+The DS2408 is an 8-channel, Programmable
 Input/Output (PIO) 1-Wire chip. PIO outputs are configured as open-drain and provide an on resistance of 100Ω max. A
 robust PIO channel-access communication protocol ensures that PIO output-setting changes occur error-free. A data-valid
 strobe output can be used to latch PIO logic states into external circuitry such as a D/A converter (DAC) or
@@ -89,7 +97,9 @@ source.
   values are not writeable from this interface. Additionally, you can configure the Power On Reset Latch to either reset
   state (or not as the case may be) on loss of power.
 
-- *Dallas DS2423 Ram with Counters* ![DS2423](img/img_ds2423.png) The DS2423 is a simple four channel counter—two of
+- *Dallas DS2423 Ram with Counters*  
+![DS2423](img/img_ds2423.png)  
+The DS2423 is a simple four channel counter—two of
 which have external trigger inputs called A and B. Each of the counters is associated with a memory page. A counter
 without external trigger input increments each time data is written to the page it is associated with (write cycle
 counter). The counters triggered by inputs A and B, respectively, increment with every low-going pulse on their input.
@@ -99,7 +109,9 @@ All counters are read only. They are automatically cleared after power loss.
   using the Sensor ID drop-down menu. For now, there is only one Primary Sensor Value custom setting, which allows for
   display of the Channel A or Channel B counter.
 
-- *Dallas DS2438 Smart Battery Monitor* ![DS2438](img/img_ds2438.png) The DS2438 Smart Battery Monitor provides several
+- *Dallas DS2438 Smart Battery Monitor*  
+![DS2438](img/img_ds2438.png)  
+The DS2438 Smart Battery Monitor provides several
 functions that are desirable to carry in a battery pack: a means of tagging a battery pack with a unique serial number,
 a direct-to-digital temperature sensor which eliminates the need for thermistors in the battery pack, an A/D converter
 which measures the battery voltage and current, an integrated current accumulator which keeps a running total of all
@@ -112,7 +124,9 @@ of important parameters such as battery chemistry, battery capacity, charging me
   Vsense and Humidity could be added. Humidity is tricky because the DS2438 doesn’t report “actual” humidity and
   calculating actual humidity is somewhat of a black art.
 
-- *Dallas DS2450 Quad Converter* ![DS2450](img/img_ds2450.png) The DS2450 1-Wire Quad A/D Converter is based on a
+- *Dallas DS2450 Quad Converter*  
+![DS2450](img/img_ds2450.png)  
+The DS2450 1-Wire Quad A/D Converter is based on a
 successive- approximation analog to digital converter with a four to one analog multiplexer. Each input channel has its
 own register set to store the input voltage range, resolution, and alarm threshold values as well as flags to enable
 participation of the device in the conditional search if the input voltage leaves the specified range. Two alarm flags
@@ -141,7 +155,9 @@ master the need to restore the device settings before the regular operation can 
   display read-only information regarding writeable variables, the current value of each variable and, where appropriate
   a button to enable or disable Output and Output Control.
 
-- *EDS0064 Temperature Sensor with Counter* ![EDS0064](img/img_eds0064.png) The EDS0064 Temperature Sensor with Counter
+- *EDS0064 Temperature Sensor with Counter*  
+![EDS0064](img/img_eds0064.png)  
+The EDS0064 Temperature Sensor with Counter
 is a part of the EDS OW-ENV line of environmental sensors (EDS0064-EDS0068). The 32-bit counters (there are two) will
 increment approximately once per second and will reset upon power loss. The device is also offered with an optional
 relay. The optional relay is a latching relay; it will retain its state when power is lost. The states of the LED and
@@ -175,7 +191,9 @@ the relay are nonvolatile; their states will be restored at power-up.
   Clicking this button will set all alarm variables for the device to zero (no alarm) and will apply the change to the
   requesting device only.
 
-- *EDS0065 Temperature and Humidity Sensor* ![EDS0065](img/img_eds0065.png) The EDS0065 Temperature and Humidity Sensor
+- *EDS0065 Temperature and Humidity Sensor*  
+![EDS0065](img/img_eds0065.png)  
+The EDS0065 Temperature and Humidity Sensor
 is a part of the EDS OW-ENV line of environmental sensors (EDS0064-EDS0068). The Temperature and Humidity Sensor’s
 primary sensors allow the reporting of Counter 1, Counter 2, Dewpoint, Humidity, Heat Index, Humidex, LED, Relay (if so
 equipped) or Temperature, The 32-bit counters will increment approximately once per second and will reset upon power
@@ -203,7 +221,9 @@ power-up.
   OWServer Plugin. Clicking this button will set all alarm variables for the device to zero (no alarm) and will apply
   the change to the requesting device only.
 
-- *EDS0066 Temperature and Barometric Pressure Sensor* ![EDS0066](img/img_eds0066.png) The EDS0066 Temperature and
+- *EDS0066 Temperature and Barometric Pressure Sensor*  
+![EDS0066](img/img_eds0066.png)  
+The EDS0066 Temperature and
 Barometric Pressure Sensor is a part of the EDS OW-ENV line of environmental sensors (EDS0064-EDS0068). The Temperature
 and Barometric Pressure Sensor’s primary sensors allow the reporting of Counter 1, Counter 2, Barometric Pressure (Hg),
 Barometric Pressure (Mb), LED, Relay (if so equipped) or Temperature, The 32-bit counters will increment approximately
@@ -232,7 +252,9 @@ their states will be restored at power-up.
   is not an option within the OWServer Plugin. Clicking this button will set all alarm variables for the device to zero
   (no alarm) and will apply the change to the requesting device only.
 
-- *EDS0067 Temperature and Light* ![EDS0067](img/img_eds0067.png) The EDS0067 Temperature and Light Sensor is a part of
+- *EDS0067 Temperature and Light*  
+![EDS0067](img/img_eds0067.png)  
+The EDS0067 Temperature and Light Sensor is a part of
 the EDS OW-ENV line of environmental sensors (EDS0064-EDS0068). It provides sensors for temperature and light, an LED
 and an optional relay. The optional relay is a latching relay; it will retain its state when power is lost. The states
 of the LED and the relay are nonvolatile; their states will be restored at power-up. The OWServer Plugin provides
@@ -262,7 +284,9 @@ facilities to interact with each of these sensors as well as the LED and relay.
   is not an option within the OWServer Plugin. Clicking this button will set all alarm variables for the device to zero
   (no alarm) and will apply the change to the requesting device only.
 
-- *EDS0068 Temperature, Humidity, Pressure, Light* ![EDS0068](img/img_eds0068.png) The EDS0068 is currently the most
+- *EDS0068 Temperature, Humidity, Pressure, Light*  
+![EDS0068](img/img_eds0068.png)  
+The EDS0068 is currently the most
 comprehensive combination sensor that EDS offers. The EDS0068 is a part of the EDS OW-ENV line of environmental sensors
 (EDS0064-EDS0068). It provides sensors for temperature, humidity, barometric pressure and illumination, an LED indicator
 and an optional relay. The optional relay is a latching relay; it will retain its state when power is lost. The states
@@ -289,7 +313,9 @@ a temperature device and a humidity device (for example.)
   individual alarms so this is not an option within the OWServer Plugin. Clicking this button will set all alarm
   variables for the device to zero (no alarm) and will apply the change to the requesting device only.
 
-- *EDS0070 Vibration Sensor* ![EDS0070](img/img_eds0070.png) The EDS0070 Vibration Sensor senses relative vibration,
+- *EDS0070 Vibration Sensor*  
+![EDS0070](img/img_eds0070.png)  
+The EDS0070 Vibration Sensor senses relative vibration,
 reports minimum, maximum, peak and alarm values. In addition, the sensor is available with an optional relay. The LED
 may be controlled independently or by alarm state. The sensor outputs a value of 0 to 1023 (representing a relative
 vibration level.) The sensor includes a counter (the counter resets on power up and is incremented approximately once
@@ -319,7 +345,9 @@ and the relay are nonvolatile; their states will be restored at power-up.
   individual alarms so this is not an option within the OWServer Plugin. Clicking this button will set all alarm
   variables for the device to zero (no alarm) and will apply the change to the requesting device only.
 
-- *EDS0071 RTD Interface, 4 wire* ![EDS0071](img/img_eds0071.png) The EDS0071 Resistance Temperature Detector (RTD)
+- *EDS0071 RTD Interface, 4 wire*  
+![EDS0071](img/img_eds0071.png)  
+The EDS0071 Resistance Temperature Detector (RTD)
 Transmitter line offers a highly accurate way to monitor and control temperature throughout a wider temperature range
 than previously possible with 1-Wire networks. Each variation of the RTD Transmitter includes a highly accurate RTD
 sensor input, an LED, conditional search support, and optional relay.
@@ -350,7 +378,9 @@ sensor input, an LED, conditional search support, and optional relay.
 
 - *EDS0072 RTD transmitter 3-Wire* The EDS0072 is not yet supported by the OWServer Plugin.
 
-- *EDS0080 Octal 4-20 Milliamp Input* ![EDS0080](img/img_eds0080.png) The EDS0080 4 to 20 mA Analog Input Device
+- *EDS0080 Octal 4-20 Milliamp Input*  
+![EDS0080](img/img_eds0080.png)  
+The EDS0080 4 to 20 mA Analog Input Device
 monitors up to 8 analog inputs. In addition to the current reading, each input maintains a minimum value and a maximum
 value.
 
@@ -378,7 +408,9 @@ value.
   is not an option within the OWServer Plugin. Clicking this button will set all alarm variables for the device to zero
   (no alarm) and will apply the change to the requesting device only.
 
-- *EDS0082 Octal Current Input* ![EDS0082](img/img_eds0082.png) The 1-Wire Octal (8 channel) Discrete I/O device
+- *EDS0082 Octal Current Input*  
+![EDS0082](img/img_eds0082.png)  
+The 1-Wire Octal (8 channel) Discrete I/O device
 monitors and controls up to 8 digital channels. Each channel includes an activity latch, a programmable pulled-down
 resistor and programmable high and low alarms. Channels 1 & 2 include 32 bit pulse counters. The Octal Discrete I/O also
 includes an LED and an optional latching relay.
@@ -406,7 +438,9 @@ includes an LED and an optional latching relay.
   individual alarms so this is not an option within the OWServer Plugin. Clicking this button will set all alarm
   variables for the device to zero (no alarm) and will apply the change to the requesting device only.
 
-- *EDS0083 Quad 4-20 Milliamp Input* ![EDS0083](img/img_eds0083.png) The 1-Wire Quad (4 Channel) Input device offers a
+- *EDS0083 Quad 4-20 Milliamp Input*  
+![EDS0083](img/img_eds0083.png)  
+The 1-Wire Quad (4 Channel) Input device offers a
 way to monitor up to 4 analog points. In addition to the current reading, each point maintains a minimum value, a
 maximum value, and a peak value. Furthermore, high and low alarms may be set independently for each input. The 1-Wire
 Quad Input also includes an LED.
@@ -434,7 +468,9 @@ Quad Input also includes an LED.
   is not an option within the OWServer Plugin. Clicking this button will set all alarm variables for the device to zero
   (no alarm) and will apply the change to the requesting device only.
 
-- *EDS0085 Quad 0-10 Volt Input* ![EDS0085](img/img_eds0085.png) The 1-Wire Quad (4 Channel) Input device offers a way
+- *EDS0085 Quad 0-10 Volt Input*  
+![EDS0085](img/img_eds0085.png)  
+The 1-Wire Quad (4 Channel) Input device offers a way
 to monitor up to 4 analog points. In addition to the current reading, each point maintains a minimum value, a maximum
 value, and a peak value. Furthermore, high and low alarms may be set independently for each input. The 1-Wire Quad Input
 also includes an LED.
@@ -462,7 +498,9 @@ also includes an LED.
   individual alarms so this is not an option within the OWServer Plugin. Clicking this button will set all alarm
   variables for the device to zero (no alarm) and will apply the change to the requesting device only.
 
-- *EDS0090 Octal Discrete IO* ![EDS0090](img/img_eds0090.png) The 1-Wire Octal (8 channel) Discrete I/O device monitors
+- *EDS0090 Octal Discrete IO*  
+![EDS0090](img/img_eds0090.png)  
+The 1-Wire Octal (8 channel) Discrete I/O device monitors
 and controls up to 8 digital channels. Each channel includes an activity latch, a programmable pulled-down resistor and
 programmable high and low alarms. Channels 1 & 2 include 32 bit pulse counters. The Octal Discrete I/O also includes an
 LED and an optional latching relay.
