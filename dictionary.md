@@ -1,20 +1,19 @@
-The dictionary is a repository of information regarding various server and device information. 
-This is the information that the plugin uses to communicate with servers and sensors to read their 
-current states, to write values to the server and sensors that support writable values, and to
-cause certain actions to take place (for example, toggling device LEDs or relays).
+The dictionary is a repository of information regarding various server and device information. This is the information 
+that the plugin uses to communicate with servers and sensors to read their current states, to write values to the 
+server and sensors that support writable values, and to cause certain actions to take place (for example, toggling 
+device LEDs or relays).
 
-Some of this information was taken directly from the XML returned from actual devices, some was 
-taken directly from EDS documentation, and some was taken from online searches for others' 
-posted XML data. If you have XML data to share that is not reflected below, please consider 
-pushing an update to this page or sending me a copy of your data so that I can add it to the 
-list.
+Some of this information was taken directly from the XML returned from actual devices, some was taken directly from EDS 
+documentation, and some was taken from online searches for others' posted XML data. If you have XML data to share that 
+is not reflected below, please consider pushing an update to this page or sending me a copy of your data so that I can 
+add it to the list.
 
 Read URL: `http://IP-ADDRESS/details.xml`  
 Write URL: `http://IP-ADDRESS/devices.htm?rom=ROM-ID-NUMBER&variable=VARIABLE-NAME&value=VALUE-TO-WRITE`
  
 ***ROM*** — the ROM ID of the device to modify, alpha characters must be upper case  
-***VARIABLE*** — the name of the variable to modify. The name is the same as the XML field name, only XML 
-fields with attributes of ‘Writable=”True”’ may be written, (e.g., `<UserByte1>`)  
+***VARIABLE*** — the name of the variable to modify. The name is the same as the XML field name, only XML fields with 
+attributes of ‘Writable=”True”’ may be written, (e.g., `<UserByte1>`)  
 ***VALUE*** — the new decimal value to write to the 1-Wire device
 
 #### Servers:

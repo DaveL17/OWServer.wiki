@@ -1,7 +1,6 @@
-  The OWServer plugin requires system resources that should be available with newer macOS
-  installations and should run "out of the box". I can't guarantee compatibility with older 
-  versions of the resources listed below, but I will do my best to keep on top of any changes to 
-  macOS or Indigo that might affect the plugin's operation going forward.
+  The OWServer plugin requires system resources that should be available with newer macOS installations and should run 
+  "out of the box". I can't guarantee compatibility with older versions of the resources listed below, but I will do my 
+  best to keep on top of any changes to macOS or Indigo that might affect the plugin's operation going forward.
 
 | Resource | Version                                                                                              |
 |:--------:|------------------------------------------------------------------------------------------------------|
@@ -11,10 +10,7 @@
 |  Python  | The plugin requires Python v3.10.                                                                    |
 
 #### Framework
-  The framework of the entire plugin as it relates to Indigo is very 
-  straightforward. The plugin communicates with EDS 1-Wire servers to 
-  obtain data for connected sensors. Communication is bidirectional, and 
-  presently happens through routine calls using common Python communication 
-  protocols. Plugin users choose a predefined polling interval. The 
-  plugin interprets the results and presents the information in plugin 
-  devices.
+  The framework of the entire plugin as it relates to Indigo is very straightforward. The plugin communicates with EDS 
+  1-Wire servers to obtain data for connected sensors. Communication is bidirectional, and presently happens through 
+  routine calls using common Python communication protocols. Plugin users choose a predefined polling interval. The 
+  plugin interprets the results and presents the information in plugin devices.
