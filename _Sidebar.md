@@ -7,7 +7,7 @@
 [download](https://github.com/DaveL17/OWServer/releases)  
 [feature requests](https://github.com/DaveL17/OWServer/wiki/features_and_bugs)  
 [forum](http://forums.indigodomo.com/viewforum.php?f=150)  
-[faqs](https://github.com/DaveL17/OWServer/wiki/frequently_asked_questions)  
+[frequently asked questions](https://github.com/DaveL17/OWServer/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/OWServer/wiki/installation)  
 [menu items](https://github.com/DaveL17/OWServer/wiki/menu_items)  
 [privacy](https://github.com/DaveL17/OWServer/wiki/privacy)  
