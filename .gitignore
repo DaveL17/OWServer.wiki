@@ -1,1 +1,7 @@
-/.idea/
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# PyCharm / JetBrains
+.idea/
