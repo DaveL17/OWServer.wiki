@@ -2,8 +2,8 @@ OWServer devices are where most of the plugin’s magic happens. There are myria
 support—but be forewarned, the OWS (and therefore the OWServer Plugin) does not directly support all the possible 1-Wire
 devices that you might come across. You will see some using 1-Wire sensors with great success through the use of Arduino
 boards for example, but these sensors are not necessarily compatible with the OWS. Your safest bet is to refer to the
-EDS website which lists all of the the sensors that the OWS officially supports. Fortunately, the OWServer Plugin
-supports many device types natively within the Indigo environment.
+EDS website which lists all the sensors that the OWS officially supports. Fortunately, the OWServer Plugin supports 
+many device types natively within the Indigo environment.
 
 ![Sensors Supported by the Plugin](img/img_supported_devices.png)
 
@@ -15,7 +15,7 @@ sensors is arranged by model number for easy identification (Maxim/Dallas model 
 In order to get the most out of the plugin, you should select the sensor device that’s most appropriate to the device
 that you have connected to your 1-Wire network. Unsurprisingly, some of the EDS sensors are based on Maxim/Dallas chips
 that the plugin also supports natively. In those instances, you should always select the EDS model number and not the
-Maxim/Dallas number. That way, you can be sure that you are getting all of the supports for the additional features of
+Maxim/Dallas number. That way, you can be sure that you are getting all the supports for the additional features of
 the EDS sensor (like LED, optional relay, etc.) Once you have selected the appropriate device type, you should select
 Edit Device Settings…
 
@@ -307,7 +307,7 @@ a temperature device and a humidity device (for example.)
   the button will turn it on (and vice versa.)
 
   There are eight sensor information blocks that contain information and controls for each of the various sensors. They
-  display read- only information regarding writeable variables, the current value of each variable and, where
+  display read-only information regarding writeable variables, the current value of each variable and, where
   appropriate a button to clear conditional search states. (See Conditional Search States for More Information.)
   Finally, there is a Clear Sensor Alarms button which will clear all sensor alarms. It is not possible to clear
   individual alarms so this is not an option within the OWServer Plugin. Clicking this button will set all alarm
@@ -432,7 +432,7 @@ includes an LED and an optional latching relay.
   the button will turn it on (and vice versa.)
 
   There are eight input information blocks that contain information and controls for each of the various inputs. They
-  display read- only information regarding writeable variables, the current value of each variable and, where
+  display read-only information regarding writeable variables, the current value of each variable and, where
   appropriate a button to clear Conditional Search States. (See Conditional Search States for More Information.)
   Finally, there is a Clear Sensor Alarms button which will clear all sensor alarms. It is not possible to clear
   individual alarms so this is not an option within the OWServer Plugin. Clicking this button will set all alarm
@@ -492,7 +492,7 @@ also includes an LED.
   the button will turn it on (and vice versa.)
 
   There are four input information blocks that contain information and controls for each of the various inputs. They
-  display read- only information regarding writeable variables, the current value of each variable and, where
+  display read-only information regarding writeable variables, the current value of each variable and, where
   appropriate a button to clear Conditional Search States. (See Conditional Search States for More Information.)
   Finally, there is a Clear Sensor Alarms button which will clear all sensor alarms. It is not possible to clear
   individual alarms so this is not an option within the OWServer Plugin. Clicking this button will set all alarm
@@ -534,9 +534,9 @@ LED and an optional latching relay.
 - *EDS0092 Quad Relay Output* The EDS0092 is not yet supported by the OWServer Plugin.
 
 - *Optional Relays* Many of the EDS devices are provided with an option to include a latching relay. In many control
-dialogs, you will be presented with relay controls whether or not a relay exists in your instance of the device. It is a
+dialogs, you will be presented with relay controls whether a relay exists in your instance of the device. It is a
 future enhancement plan to exclude those controls unless a user specifically indicates that the relay is present on the
-device. There is no concern however if you don’t have a relay. The OWS will simply send out the relay command and it
+device. There is no concern however if you don’t have a relay. The OWS will simply send out the relay command, which
 will fall on deaf ears. When the relay function is populated on the EDS Sensors there will be a 4 Channel screw-down
 terminal. The individual connections (C, NO, NC, GND) will be labeled on the PCB Board. Since the relay is a latching
 relay NO and NC terminals have the opposing states. The screw-down labeled C is the connection for the power source of

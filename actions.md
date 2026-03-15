@@ -10,9 +10,9 @@ Select Send Command to 1-Wire Device to send a custom command to the 1-Wire devi
 item, you will be presented with a configuration dialog that will require four pieces of information to be entered:
 
 1) the IP address of the server where the sensor resides,
-1) the ROM ID address of the sensor itself,
-1) the name of the variable that you want to adjust, and
-1) the value that you want to write to the variable.
+2) the ROM ID address of the sensor itself,
+3) the name of the variable that you want to adjust, and
+4) the value that you want to write to the variable.
 
 > [!CAUTION]
 > There is little to no evaluation of the values written to the device; the plugin will require the value to be a numeric 

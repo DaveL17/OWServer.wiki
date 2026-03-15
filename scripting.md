@@ -15,19 +15,19 @@ Menu select Send Command to 1-Wire Device. A dialog box will appear that will fa
 to know four pieces of information:
 
     1) the IP address of the server where the sensor resides,  
-    1) the ROM ID address of the sensor itself,  
-    1) the name of the variable that you want to adjust, and  
-    1) the value that you want to write to the variable.  
+    2) the ROM ID address of the sensor itself,  
+    3) the name of the variable that you want to adjust, and  
+    4) the value that you want to write to the variable.  
 
-1) You can send a command to a sensor on a routine basis by initiating an Indigo Action Item. An example of this would 
+2) You can send a command to a sensor on a routine basis by initiating an Indigo Action Item. An example of this would 
 be by using an Indigo Trigger.
 
     1) Create a new Indigo Trigger 
-    1) Set the Trigger and the Condition(s) like you normally would for any Trigger.
-    1) Select the Action “Send Command to 1-Wire Device.”  
-    1) Complete the Send Command to 1-Wire Device communication dialog as described in item 1 above.
+    2) Set the Trigger and the Condition(s) like you normally would for any Trigger.
+    3) Select the Action “Send Command to 1-Wire Device.”  
+    4) Complete the Send Command to 1-Wire Device communication dialog as described in item 1 above.
 
-1) You can send a command to a sensor using a Python script. You’re on your own with respect to writing the script as a 
+3) You can send a command to a sensor using a Python script. You’re on your own with respect to writing the script as a 
 whole, but here is the helpful block of code that you will need to interface with the OWServer Sensor Command 
 Framework. You need the same four pieces of information, only now you send them as a part of a payload dictionary.
 

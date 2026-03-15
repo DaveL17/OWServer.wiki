@@ -21,11 +21,11 @@ doesn’t really matter what you choose as long as you stick with it.
 
 My wiring schema is:
 
-| Wire | Color |
-|:---:|:---:|
-| Positive | Orange |
-| Ground | Blue |
-| Data | Blue with White Stripe |
+|   Wire   |         Color          |
+|:--------:|:----------------------:|
+| Positive |         Orange         |
+|  Ground  |          Blue          |
+|   Data   | Blue with White Stripe |
 
 The most important thing to keep in mind is that you need to leave the wires twisted, and to always keep the ground wire 
 and the data wire in the same twisted pair. On the server end of your wiring, you will need an RJ-12 jack (which I 
@@ -33,7 +33,7 @@ sourced from Monoprice.) Note: the RJ-12 schema in the image below is seen with 
 looking at the end the wire goes into. 
 
 In reading about 1-Wire networks online, you may read about a need for a pull-down resistor  that some 1-Wire networks 
-may require; if you choose to use the OWS, it has this feature built-in so you needn't worry  about that.
+may require; if you choose to use the OWS, it has this feature built-in, so you needn't worry  about that.
 
 ![](img/img_connections.png)
 
@@ -102,8 +102,8 @@ Make a map of your sensor network or place labels at each sensor location that d
 
 I chose to assign the three channels so that they would correspond to “levels” within my house:
 
-| Channel | Description |
-|:---:|:---:|
+|  Channel  |       Description       |
+|:---------:|:-----------------------:|
 | Channel 3 | Second Floor and Attics |
-| Channel 2 | First Floor |
-| Channel 1 | Basement and Outdoors |
+| Channel 2 |       First Floor       |
+| Channel 1 |  Basement and Outdoors  |
