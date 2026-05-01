@@ -1,9 +1,9 @@
 OWServer devices are where most of the plugin’s magic happens. There are myriad device types that the OWS will
-support—but be forewarned, the OWS (and therefore the OWServer Plugin) does not directly support all the possible 1-Wire
-devices that you might come across. You will see some using 1-Wire sensors with great success through the use of Arduino
-boards for example, but these sensors are not necessarily compatible with the OWS. Your safest bet is to refer to the
-EDS website which lists all the sensors that the OWS officially supports. Fortunately, the OWServer Plugin supports 
-many device types natively within the Indigo environment.
+support—but be forewarned, the OWS (and therefore the OWServer Plugin) does not directly support all the possible
+1-Wire devices that you might come across. You will see some using 1-Wire sensors with great success through the use
+of Arduino boards for example, but these sensors are not necessarily compatible with the OWS. Your safest bet is to
+refer to the EDS website which lists all the sensors that the OWS officially supports. Fortunately, the OWServer
+Plugin supports many device types natively within the Indigo environment.
 
 ![Sensors Supported by the Plugin](img/img_supported_devices.png)
 
@@ -19,10 +19,10 @@ Maxim/Dallas number. That way, you can be sure that you are getting all the supp
 the EDS sensor (like LED, optional relay, etc.) Once you have selected the appropriate device type, you should select
 Edit Device Settings…
 
-Selecting the Edit Device Settings… button will cause the device’s custom-tailored configuration dialog to appear. The
-available options will vary based on the type of device selected. Sometimes, options will appear that may not be present
-on your specific device. For example, relay settings may appear even though you have a device without the optional
-relay. The following devices are presently supported in the OWServer Plugin:
+Selecting the Edit Device Settings… button will cause the device’s custom-tailored configuration dialog to appear.
+The available options will vary based on the type of device selected. Sometimes, options will appear that may not be
+present on your specific device. For example, relay settings may appear even though you have a device without the
+optional relay. The following devices are presently supported in the OWServer Plugin:
 
 Presently, the plugin contains functionality for many 1-Wire devices including:
 
@@ -30,8 +30,8 @@ Presently, the plugin contains functionality for many 1-Wire devices including:
 units. By creating a Server Device and selecting the relevant IP address, you will be presented with a device that shows
 information regarding the server itself including health, power, number of connected sensors and so on. One use for a
 Server Device type is to help identify communication errors on your network. Each server reports device communication
-errors—separately by communication channel if so equipped—which can help isolate trouble. If you see `owsDataErrors` or
-`owsDataErrorsChannelx`, these are errors in your 1-Wire network, not in the plugin or the communication between the
+errors—separately by communication channel if so equipped—which can help isolate trouble. If you see `owsDataErrors`
+or `owsDataErrorsChannelx`, these are errors in your 1-Wire network, not in the plugin or the communication between the
 plugin and the OWS. A low number of 1-wire network errors are fairly normal and can be safely ignored.
 
 - *Dallas DS18B20 Temperature Sensor*  
@@ -43,10 +43,11 @@ optional temperature offset to account for the possibility that your sensor isn�
 most cases, you won’t need to use this feature; however, it’s provided as a convenience. The adjustment factor is in
 degrees Celsius. If you are reporting temperatures in Celsius, simply add a positive or negative value to adjust the
 temperature up or down (for example, -0.5 or +1.0). If you are reporting values in Fahrenheit, for every 1 degree
-Celsius temperature adjustment, your temperature will be adjusted 1.8° F. Enter the adjustment factor in the Temperature
-Adjustment textfield. Lastly, there are two writeable variable values `[UserByte1]` and `[UserByte2]`. These two fields
-are two bit registers, and they are non-volatile. Note: these values are not writeable from the configuration dialog
-box, but they are writeable from several other places via the OWServer Sensor Command Framework. More on that later.
+Celsius temperature adjustment, your temperature will be adjusted 1.8° F. Enter the adjustment factor in the
+Temperature Adjustment textfield. Lastly, there are two writeable variable values `[UserByte1]` and `[UserByte2]`.
+These two fields are two bit registers, and they are non-volatile. Note: these values are not writeable from the
+configuration dialog box, but they are writeable from several other places via the OWServer Sensor Command Framework.
+More on that later.
 Because the sensor reports little beyond temperature, there is no need to provide any alternatives for a Primary Sensor
 Value (unlike most of the other devices below.)
 
@@ -55,29 +56,31 @@ Value (unlike most of the other devices below.)
 The DS18S20 is a simple temperature sensor. It
 reports little beyond temperature. Select the relevant IP address from the Server IP drop-down menu. Likewise, select
 the relevant ROM ID for your sensor using the Sensor ID drop-down menu. Lastly, you can set an optional temperature
-offset to account for the possibility that your sensor isn’t reporting temperature accurately. In most cases, you won’t
-need to use this feature; however, it’s provided as a convenience. The adjustment factor is in degrees Celsius. If you
-are reporting temperatures in Celsius, simply add a positive or negative value to adjust the temperature up or down (for
-example, -0.5 or +1.0). If you are reporting values in Fahrenheit, for every 1 degree Celsius temperature adjustment,
-your temperature will be adjusted 1.8° F. Enter the adjustment factor in the Temperature Adjustment textfield. Lastly,
-there are two writeable variable values `[UserByte1]` and `[UserByte2]`. These two fields are two bit registers, and
-they are non-volatile. Note: these values are not writeable from the configuration dialog box, but they are writeable
-from several other places via the OWServer Sensor Command Framework. More on that later. Because the sensor reports
-little beyond temperature, there is no need to provide any alternatives for a Primary Sensor Value (unlike most of the
-other devices below.)
+offset to account for the possibility that your sensor isn’t reporting temperature accurately. In most cases, you
+won’t need to use this feature; however, it’s provided as a convenience. The adjustment factor is in degrees
+Celsius. If you are reporting temperatures in Celsius, simply add a positive or negative value to adjust the
+temperature up or down (for example, -0.5 or +1.0). If you are reporting values in Fahrenheit, for every 1 degree
+Celsius temperature adjustment, your temperature will be adjusted 1.8° F. Enter the adjustment factor in the
+Temperature Adjustment textfield. Lastly, there are two writeable variable values `[UserByte1]` and `[UserByte2]`.
+These two fields are two bit registers, and they are non-volatile. Note: these values are not writeable from the
+configuration dialog box, but they are writeable from several other places via the OWServer Sensor Command Framework.
+More on that later. Because the sensor reports little beyond temperature, there is no need to provide any alternatives
+for a Primary Sensor Value (unlike most of the other devices below.)
 
 - *Dallas DS2406 Dual Switch Plus Memory*  
 ![DS2406](img/img_ds2406.png)  
 The DS2406 is a dual switch that also contains a
 memory function. The DS2406 Dual Addressable Switch Plus Memory offers a simple way to remotely control a pair of open
-drain transistors and to monitor the logic level at each transistor’s output via the 1-Wire bus for closed loop control.
-The sensor reports several pieces of information about the states of the transistors in the form of Input Level, Flip
+drain transistors and to monitor the logic level at each transistor’s output via the 1-Wire bus for closed loop
+control. The sensor reports several pieces of information about the states of the transistors in the form of Input
+Level, Flip
 Flop, Activity Latch, and will respond to an Activity Latch Reset command. In addition, according to Maxim, individual
 devices will respond to a Conditional Search command if they qualify for certain user-specified conditions, which
 include the state of the output transistor, the static logic level or a voltage transition at the transistor’s output.
 Select the relevant IP address from the Server IP drop-down menu. Likewise, select the relevant ROM ID for your sensor
 using the Sensor ID drop-down menu. There are a couple options for Primary Sensor Value: Input A or Input B. There are
-settings to set the operational state of the Flip Flop A and Flip Flop B—to either off (the default) or on (conducting.)
+settings to set the operational state of the Flip Flop A and Flip Flop B—to either off (the default) or on
+(conducting.)
 
 - *Dallas DS2408 8-Channel Addressable Switch*  
 ![DS2408](img/img_ds2408.png)  
@@ -225,10 +228,11 @@ power-up.
 ![EDS0066](img/img_eds0066.png)  
 The EDS0066 Temperature and
 Barometric Pressure Sensor is a part of the EDS OW-ENV line of environmental sensors (EDS0064-EDS0068). The Temperature
-and Barometric Pressure Sensor’s primary sensors allow the reporting of Counter 1, Counter 2, Barometric Pressure (Hg),
-Barometric Pressure (Mb), LED, Relay (if so equipped) or Temperature, The 32-bit counters will increment approximately
-once per second and will reset upon power loss. The device is also offered with an optional relay. The optional relay is
-a latching relay; it will retain its state when power is lost. The states of the LED and the relay are nonvolatile;
+and Barometric Pressure Sensor’s primary sensors allow the reporting of Counter 1, Counter 2, Barometric Pressure
+(Hg), Barometric Pressure (Mb), LED, Relay (if so equipped) or Temperature, The 32-bit counters will increment
+approximately once per second and will reset upon power loss. The device is also offered with an optional relay. The
+optional relay is a latching relay; it will retain its state when power is lost. The states of the LED and the relay
+are nonvolatile;
 their states will be restored at power-up.
 
   The Primary Sensor Value will control what is shown in the Indigo Item List. All other sensor values are retained and

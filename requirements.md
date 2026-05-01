@@ -5,7 +5,7 @@
 | Resource | Version                                                                                              |
 |:--------:|------------------------------------------------------------------------------------------------------|
 |  Indigo  | The plugin currently requires Indigo 2022.1+. Legacy versions of the plugin are available on GitHub. |
-| Internet | The plugin requires LAN/WAN access.                                                                  |                                                              
+| Internet | The plugin requires LAN access to your OW-SERVER hardware. WAN access is not supported.              |
 |  macOS   | High Sierra (10.13) or later. While earlier versions of macOS may work, they are not guaranteed.     |
 |  Python  | The plugin requires Python v3.10.                                                                    |
 

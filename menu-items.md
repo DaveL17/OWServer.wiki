@@ -25,7 +25,7 @@ There are many functions that can be accessed through the OWServer Plugin Menu.
   Select this option to navigate to the Indigo Plugin Store page for the OWServer plugin.
 
 #### Copy Plugin ID
-  Select this option ot obtain a copy of the Indigo Plugin ID which is `com.fogbert.indigoplugin.OWServer`.
+  Select this option to obtain a copy of the Indigo Plugin ID which is `com.fogbert.indigoplugin.OWServer`.
 
 #### About OWServer Version
   Select this option to navigate to this wiki.

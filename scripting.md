@@ -27,8 +27,8 @@ be by using an Indigo Trigger.
     3) Select the Action “Send Command to 1-Wire Device.”  
     4) Complete the Send Command to 1-Wire Device communication dialog as described in item 1 above.
 
-3) You can send a command to a sensor using a Python script. You’re on your own with respect to writing the script as a 
-whole, but here is the helpful block of code that you will need to interface with the OWServer Sensor Command 
+3) You can send a command to a sensor using a Python script. You’re on your own with respect to writing the script as
+a whole, but here is the helpful block of code that you will need to interface with the OWServer Sensor Command
 Framework. You need the same four pieces of information, only now you send them as a part of a payload dictionary.
 
 As noted above, you can write values to individual sensor parameters to cause various things to take place. Below 
@@ -84,8 +84,8 @@ For example: (When the sensor temperature exceeds 50 °C, an alarm will be tripp
 
 - *Clear Alarms* [Possible Values: 0, 1] - Sending the Clear Alarms command will reset all alarms associated with the
 device (it’s not presently possible in the 1-Wire framework to be able to clear individual alarms.) To send a clear
-alarms command, either select “Clear Sensor Alarms” within a device’s configuration dialog, or by sending a sensor’s
-[ClearAlarms] variable.
+alarms command, either select “Clear Sensor Alarms” within a device’s configuration dialog, or by sending a
+sensor’s `[ClearAlarms]` variable.
 
   Clearing alarms has the ability to affect relay state and LED state depending on how they are configured. Additional
   information on the possible effects is available in Relay and LED and/or Conditional Search sections of the manual.
@@ -95,19 +95,19 @@ performs a search with all devices participating. The alarm or conditional searc
 the devices that are in some sort of alarm state. This reduces the search pool to quickly respond to devices that need
 attention.
 
-  The OWServer Plugin does not currently support conditional searches natively, but that is hopefully that I’ll be able
-  to add in a future enhancement. Until then, the OWServer Plugin does report conditional search states and provides a
-  facility to clear conditional search states if desired. To clear conditional search states, either open a device’s
-  configuration dialog and select “Clear [High/Low] Conditional Search State”.
+  The OWServer Plugin does not currently support conditional searches natively, but that is a feature I hope to add in
+  a future enhancement. Until then, the OWServer Plugin does report conditional search states and provides a facility to
+  clear conditional search states if desired. To clear conditional search states, either open a device’s configuration
+  dialog and select “Clear [High/Low] Conditional Search State”.
 
 - *Conversion Range* [Possible Values: ] - Conversion Range information coming soon.
 
 - *Conversion Resolution* [Possible Values: ] - Conversion Resolution information coming soon.
 
 - *Flip Flops* [Possible Values: 0, 1] - The channel flip-flops are accessible through the OWServer Plugin. The power-on
-default for the conditional search settings and the channel flip-flops is all 1’s. Setting a channel flip-flop to 0 will
-make the associated PIO-transistor conducting or on; setting the flip-flop to 1 will switch the transistor off, which
-is identical to the power-on default.
+default for the conditional search settings and the channel flip-flops is all 1’s. Setting a channel flip-flop to 0
+will make the associated PIO-transistor conducting or on; setting the flip-flop to 1 will switch the transistor off,
+which is identical to the power-on default.
 
 - *LED Function* [Possible Values: 0, 1, 2, 3] - The LED Function Value controls the operation of the LED (if so
 equipped.) There are four possible settings:
@@ -120,18 +120,19 @@ non-volatile memory and is restored at power-up. Since the relay is latching, it
 power is removed.
 
 - *Output Enable* [Possible Values: 0, 1] - Output Control (OC) and Output Enable (OE) control the alternate use of a
-channel as output. For normal operation as analog input the OE bit of a channel needs to be 0, rendering the OC bit to a
-don’t care. With OE set to 1, a 0 for OC will make the channel’s output transistor conducting, a 1 for OC will switch
+channel as output. For normal operation as analog input the OE bit of a channel needs to be 0, rendering the OC bit to
+a don’t care. With OE set to 1, a 0 for OC will make the channel’s output transistor conducting, a 1 for OC will
+switch
 the transistor off. With a pullup resistor to a positive voltage, for example, the OC bit will directly translate into
 the voltage equivalent of its logic state. Enabling the output does not disable the analog input. Conversions remain
 possible, but will result in values close to 0 if the transistor is conducting.
 
 - *Output Control* [Possible Values: 0, 1] - Output Control (OC) and Output Enable (OE) control the alternate use of a
-channel as output. For normal operation as analog input the OE bit of a channel needs to be 0, rendering the OC bit to a
-don’t care. With OE set to 1, a 0 for OC will make the channel’s output transistor conducting, a 1 for OC will switch
-the transistor off. With a pullup resistor to a positive voltage, for example, the OC bit will directly translate into
-the voltage equivalent of its logic state. Enabling the output does not disable the analog input. Conversions remain
-possible, but will result in values close to 0 if the transistor is conducting.
+channel as output. For normal operation as analog input the OE bit of a channel needs to be 0, rendering the OC bit to
+a don’t care. With OE set to 1, a 0 for OC will make the channel’s output transistor conducting, a 1 for OC will
+switch the transistor off. With a pullup resistor to a positive voltage, for example, the OC bit will directly
+translate into the voltage equivalent of its logic state. Enabling the output does not disable the analog input.
+Conversions remain possible, but will result in values close to 0 if the transistor is conducting.
 
 - *Output State* [Possible Values: 0, 1] - Outputs are open collector MOSFET transistors with unidirectional overvoltage
 TVS diodes (48 volt). When the output state is high, the transistor is off. If there is pull-up current (such as a
@@ -140,14 +141,13 @@ read low. Note that if there is no pull-up current, the output may be off, but a
 
 - *PIO Activity Latch State* [Possible Values: 0-255] - The PIO Activity Latch State contains a value that represents
 the activity latch state of each of the DS2408’s 8 I/O channels. The OWServer Plugin takes the single value between
-0-255 and imputes the activity latch state of each I/O (Note: this state is not available as of v0.8.00 of the plugin.
-It will be available in a future version of the plugin.)
+0-255 and imputes the activity latch state of each I/O.
 
 - *PIO Output Latch State* [Possible Values: 0-255] - The PIO Output Latch State contains a value that represents the
 state of each of the DS2408’s 8 I/O channels. The OWServer Plugin takes the single value between 0-255 and imputes the
 state of each I/O.
 
-- *Power On Reset* [Possible Values: 0, 1] - Sets the sensor to reset after poser loss (once power has been restored.)
+- *Power On Reset* [Possible Values: 0, 1] - Sets the sensor to reset after power loss (once power has been restored.)
 To set the sensor to reset after power loss, write a value of [1] to this variable.
 
 - *Power On Reset Latch* [Possible Values: 0, 1] - Resets the latch state upon power loss. When power is restored, the
@@ -241,10 +241,10 @@ non-volatile.
 #### Framework
 The framework of the entire plugin environment as it relates to Indigo is very straightforward. Indigo talks through 
 the plugin to the OWS which in turn talks to the 1-Wire network. Communication is bidirectional, and presently happens 
-through routine calls to the OWS via [HTTP Get] commands. This communication via Indigo doesn’t preclude communication 
-with the 1-Wire network by other means (such as via a direct browser session.) Users choose a predefined polling 
-interval through the plugin, the plugin reaches out to the OWS and either requests data from it or sends data to it, 
-interprets the results and passes the results back to user-defined OWServer devices (Indigo Custom Devices.) The plugin 
+through routine calls to the OWS via [HTTP Get] commands. This communication via Indigo doesn’t preclude communication
+with the 1-Wire network by other means (such as via a direct browser session.) Users choose a predefined polling
+interval through the plugin, the plugin reaches out to the OWS and either requests data from it or sends data to it,
+interprets the results and passes the results back to user-defined OWServer devices (Indigo Custom Devices.) The plugin
 is also scriptable.
 
 Under construction.
