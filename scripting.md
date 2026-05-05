@@ -1,3 +1,5 @@
+# Scripting
+
 This plugin is designed to work with Indigo 2022.1 and above and is therefore compatible with Python 3.10. I will 
 do my best to account for other implementations where possible, but sometimes I will not be able to do that when it 
 would cause a loss of functionality or break existing frameworks. I will also work to continue to keep the plugin 
@@ -56,7 +58,7 @@ if plugin.isEnabled():
 usually (always?) High and Low Alarm Values. The purpose of the alarm is to alert you when a condition (high or low) 
 has been exceeded. You can set alarm values for sensors that support them by sending a 1-Wire Command to the sensor. 
 For example: (When the sensor temperature exceeds 50 °C, an alarm will be tripped. When writing to a sensor, omit the 
-`[‘ and ‘]`.)
+`[` and `]`.)
 
 <table style="text-align:center">
   <tr>
@@ -112,8 +114,10 @@ which is identical to the power-on default.
 - *LED Function* [Possible Values: 0, 1, 2, 3] - The LED Function Value controls the operation of the LED (if so
 equipped.) There are four possible settings:
 
-1) On with alarms / off with no alarms. [0] 1) On with alarms / off with clear alarms command. [1] 1) On / off under
-command. [2] 1) Always off. [3]
+1) On with alarms / off with no alarms. [0]
+2) On with alarms / off with clear alarms command. [1]
+3) On / off under command. [2]
+4) Always off. [3]
 
 - *LED State* [Possible Values: 0, 1] - The current state of the LED (off [0], on [1]) The state of the LED is stored in
 non-volatile memory and is restored at power-up. Since the relay is latching, its state remains the same, even when
@@ -166,8 +170,10 @@ write a value of [1] to this variable.
 - *Relay Function* [Possible Values: 0, 1, 2, 3] - The Relay Function Value controls the operation of the Relay (if so
 equipped.) There are four possible settings:
 
-1) On with alarms / off with no alarms. [0] 1) On with alarms / off with clear alarms command. [1] 1) On / off under
-command. [2] 1) Always off. [3]
+1) On with alarms / off with no alarms. [0]
+2) On with alarms / off with clear alarms command. [1]
+3) On / off under command. [2]
+4) Always off. [3]
 
 - *Relay State* [Possible Values: 0, 1] - The current state of the relay (unlatched [0], latched [1]) The state of the
 Relay is stored in non-volatile memory and is restored at power-up. Since the relay is latching, its state remains the

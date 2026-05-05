@@ -1,3 +1,5 @@
+# Devices
+
 OWServer devices are where most of the plugin’s magic happens. There are myriad device types that the OWS will
 support—but be forewarned, the OWS (and therefore the OWServer Plugin) does not directly support all the possible
 1-Wire devices that you might come across. You will see some using 1-Wire sensors with great success through the use
@@ -72,9 +74,7 @@ for a Primary Sensor Value (unlike most of the other devices below.)
 The DS2406 is a dual switch that also contains a
 memory function. The DS2406 Dual Addressable Switch Plus Memory offers a simple way to remotely control a pair of open
 drain transistors and to monitor the logic level at each transistor’s output via the 1-Wire bus for closed loop
-control. The sensor reports several pieces of information about the states of the transistors in the form of Input
-Level, Flip
-Flop, Activity Latch, and will respond to an Activity Latch Reset command. In addition, according to Maxim, individual
+control. The sensor reports several pieces of information about the states of the transistors in the form of Input Level, Flip Flop, Activity Latch, and will respond to an Activity Latch Reset command. In addition, according to Maxim, individual
 devices will respond to a Conditional Search command if they qualify for certain user-specified conditions, which
 include the state of the output transistor, the static logic level or a voltage transition at the transistor’s output.
 Select the relevant IP address from the Server IP drop-down menu. Likewise, select the relevant ROM ID for your sensor
@@ -176,8 +176,10 @@ the relay are nonvolatile; their states will be restored at power-up.
   The LED Function and Relay Function drop-down menus control how the sensor reacts to system inputs. There are four
   possible settings:
 
-  On with alarms / off with no alarms. [0] On with alarms / off with clear alarms command. [1] On / off under command.
-  [2] Always off. [3]
+  1) On with alarms / off with no alarms. [0]
+  2) On with alarms / off with clear alarms command. [1]
+  3) On / off under command. [2]
+  4) Always off. [3]
 
   The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is presently off, clicking
   the button will turn it on (and vice versa.)
@@ -212,8 +214,10 @@ power-up.
   The LED Function and Relay Function drop-down menus control how the sensor reacts to system inputs. There are four
   possible settings:
 
-  On with alarms / off with no alarms. [0] On with alarms / off with clear alarms command. [1] On / off under command.
-  [2] Always off. [3] The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is
+  1) On with alarms / off with no alarms. [0]
+  2) On with alarms / off with clear alarms command. [1]
+  3) On / off under command. [2]
+  4) Always off. [3] The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is
   presently off, clicking the button will turn it on (and vice versa.)
 
   There are five sensor information blocks that contain information and controls for each of the various sensors
@@ -243,8 +247,10 @@ their states will be restored at power-up.
   The LED Function and Relay Function drop-down menus control how the sensor reacts to system inputs. There are four
   possible settings:
 
-  On with alarms / off with no alarms. [0] On with alarms / off with clear alarms command. [1] On / off under command.
-  [2] Always off. [3]
+  1) On with alarms / off with no alarms. [0]
+  2) On with alarms / off with clear alarms command. [1]
+  3) On / off under command. [2]
+  4) Always off. [3]
 
   The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is presently off, clicking
   the button will turn it on (and vice versa.)
@@ -275,8 +281,10 @@ facilities to interact with each of these sensors as well as the LED and relay.
   The LED Function and Relay Function drop-down menus control how the sensor reacts to system inputs. There are four
   possible settings:
 
-  On with alarms / off with no alarms. [0] On with alarms / off with clear alarms command. [1] On / off under command.
-  [2] Always off. [3]
+  1) On with alarms / off with no alarms. [0]
+  2) On with alarms / off with clear alarms command. [1]
+  3) On / off under command. [2]
+  4) Always off. [3]
 
   The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is presently off, clicking
   the button will turn it on (and vice versa.)
@@ -304,8 +312,10 @@ a temperature device and a humidity device (for example.)
   The LED Function and Relay Function drop-down menus control how the sensor reacts to system inputs. There are four
   possible settings:
 
-  On with alarms / off with no alarms. [0] On with alarms / off with clear alarms command. [1] On / off under command.
-  [2] Always off. [3]
+  1) On with alarms / off with no alarms. [0]
+  2) On with alarms / off with clear alarms command. [1]
+  3) On / off under command. [2]
+  4) Always off. [3]
 
   The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is presently off, clicking
   the button will turn it on (and vice versa.)
@@ -336,8 +346,10 @@ and the relay are nonvolatile; their states will be restored at power-up.
   The LED Function and Relay Function drop-down menus control how the sensor reacts to system inputs. There are four
   possible settings:
 
-  On with alarms / off with no alarms. [0] On with alarms / off with clear alarms command. [1] On / off under command.
-  [2] Always off. [3]
+  1) On with alarms / off with no alarms. [0]
+  2) On with alarms / off with clear alarms command. [1]
+  3) On / off under command. [2]
+  4) Always off. [3]
 
   The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is presently off, clicking
   the button will turn it on (and vice versa.)
@@ -367,8 +379,10 @@ sensor input, an LED, conditional search support, and optional relay.
   The LED Function and Relay Function drop-down menus control how the sensor reacts to system inputs. There are four
   possible settings:
 
-  On with alarms / off with no alarms. [0] On with alarms / off with clear alarms command. [1] On / off under command.
-  [2] Always off. [3]
+  1) On with alarms / off with no alarms. [0]
+  2) On with alarms / off with clear alarms command. [1]
+  3) On / off under command. [2]
+  4) Always off. [3]
 
   The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is presently off, clicking
   the button will turn it on (and vice versa.)
@@ -399,8 +413,10 @@ value.
   The LED Function and Relay Function drop-down menus control how the sensor reacts to system inputs. There are four
   possible settings:
 
-  On with alarms / off with no alarms. [0] On with alarms / off with clear alarms command. [1] On / off under command.
-  [2] Always off. [3]
+  1) On with alarms / off with no alarms. [0]
+  2) On with alarms / off with clear alarms command. [1]
+  3) On / off under command. [2]
+  4) Always off. [3]
 
   The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is presently off, clicking
   the button will turn it on (and vice versa.)
@@ -429,8 +445,10 @@ includes an LED and an optional latching relay.
   The LED Function and Relay Function drop-down menus control how the sensor reacts to system inputs. There are four
   possible settings:
 
-  On with alarms / off with no alarms. [0] On with alarms / off with clear alarms command. [1] On / off under command.
-  [2] Always off. [3]
+  1) On with alarms / off with no alarms. [0]
+  2) On with alarms / off with clear alarms command. [1]
+  3) On / off under command. [2]
+  4) Always off. [3]
 
   The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is presently off, clicking
   the button will turn it on (and vice versa.)
@@ -459,8 +477,10 @@ Quad Input also includes an LED.
   The LED Function and Relay Function drop-down menus control how the sensor reacts to system inputs. There are four
   possible settings:
 
-  On with alarms / off with no alarms. [0] On with alarms / off with clear alarms command. [1] On / off under command.
-  [2] Always off. [3]
+  1) On with alarms / off with no alarms. [0]
+  2) On with alarms / off with clear alarms command. [1]
+  3) On / off under command. [2]
+  4) Always off. [3]
 
   The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is presently off, clicking
   the button will turn it on (and vice versa.)
@@ -489,8 +509,10 @@ also includes an LED.
   The LED Function and Relay Function drop-down menus control how the sensor reacts to system inputs. There are four
   possible settings:
 
-  On with alarms / off with no alarms. [0] On with alarms / off with clear alarms command. [1] On / off under command.
-  [2] Always off. [3]
+  1) On with alarms / off with no alarms. [0]
+  2) On with alarms / off with clear alarms command. [1]
+  3) On / off under command. [2]
+  4) Always off. [3]
 
   The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is presently off, clicking
   the button will turn it on (and vice versa.)
@@ -520,8 +542,10 @@ LED and an optional latching relay.
   The LED Function and Relay Function drop-down menus control how the sensor reacts to system inputs. There are four
   possible settings:
 
-  On with alarms / off with no alarms. [0] On with alarms / off with clear alarms command. [1] On / off under command.
-  [2] Always off. [3]
+  1) On with alarms / off with no alarms. [0]
+  2) On with alarms / off with clear alarms command. [1]
+  3) On / off under command. [2]
+  4) Always off. [3]
 
   The Toggle Sensor LED and Toggle Sensor Relay buttons work as you would expect. If the item is presently off, clicking
   the button will turn it on (and vice versa.)

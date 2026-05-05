@@ -1,3 +1,5 @@
+# Actions
+
 There are two action items defined within the plugin:
 
 ![Plugin Action Items](img/img_plugin_action_items.png)

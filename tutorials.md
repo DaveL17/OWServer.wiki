@@ -48,9 +48,8 @@ the sensor leads, isolated them electrically, and then covered the entire thing 
 be even fancier and create “modular” network topologies where they use RJ-12 connectors at every sensor terminus—
 which has the added bonus of making it easy to replace inline sensors should the need arise. Rather than use this
 approach, I chose to leave a bit of slack wire at each sensor so that there would be sufficient wire should I need to
-cut and replace a 
-sensor. I chose this approach primarily because I feel that this method makes the junctions less prone to lose 
-connections—-and helps to minimize data transmission errors. Place your sensor(s), insert the RJ-12 jack into the 
+cut and replace a sensor. I chose this approach primarily because I feel that this method makes the junctions less
+prone to lose connections—and helps to minimize data transmission errors. Place your sensor(s), insert the RJ-12 jack into the 
 appropriate channel jack on the OWS and apply power (this tutorial does not go into the steps to configure the OWS 
 itself; that information can be found in the OWS user manual). Head to your favorite browser and enter the following 
 URL: http://your_ows_server_ip/details.xml
