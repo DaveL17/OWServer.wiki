@@ -1,6 +1,6 @@
 All settings that affect the plugin’s overall operations are found in the Plugin Configuration dialog. The settings
-are divided into four sections: Server Settings, Display Settings, Plugin Update Notification Settings, and Debug
-Settings. Let’s look at each of these in turn.
+are divided into three sections: Server Settings, Display Settings, and Debug Settings. Let’s look at each of these
+in turn.
 
 ![Plugin Configuration Dialog](img/img_plugin_config_dialog.png)
 

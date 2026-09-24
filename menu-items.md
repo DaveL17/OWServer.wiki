@@ -38,6 +38,11 @@ There are many functions that can be accessed through the OWServer Plugin Menu.
   Selecting either of these two menu items will turn communication on or off for all OWServer devices at once. This is
   useful when trying to isolate problems. For example, making it easier to disable all and then re-enable one-by-one.
 
+#### *Display Plugin Information*  
+  Selecting this menu item will print a summary of the plugin's environment (plugin version, Indigo version, Python
+  version, and other diagnostic details) to the Indigo Events Log. This is useful information to include when
+  reporting a bug.
+
 ----
 
 #### *Refresh All Sensors Now*  
