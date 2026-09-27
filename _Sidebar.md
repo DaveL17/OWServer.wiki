@@ -14,5 +14,4 @@
 [requirements](https://github.com/DaveL17/OWServer/wiki/requirements)  
 [scripting](https://github.com/DaveL17/OWServer/wiki/scripting)  
 [triggers](https://github.com/DaveL17/OWServer/wiki/triggers)  
-[testimonials](https://github.com/DaveL17/OWServer/wiki/testimonials)  
 [tutorials](https://github.com/DaveL17/OWServer/wiki/tutorials)  
